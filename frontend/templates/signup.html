@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Sign Up - 알고먹자</title>
+
+
+    <style>
+
+        /* =====================================================
+           기본 (#FF8811 오렌지 / 크림 테마)
+        ===================================================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100%;
+        }
+
+
+        body {
+
+            font-family:
+                Arial,
+                "Noto Sans KR",
+                sans-serif;
+
+            min-height: 100vh;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            background:
+
+                radial-gradient(
+                    circle at 20% 20%,
+                    rgba(255, 136, 17, 0.14),
+                    transparent 35%
+                ),
+
+                radial-gradient(
+                    circle at 80% 80%,
+                    rgba(255, 248, 207, 0.5),
+                    transparent 35%
+                ),
+
+                #F8F5EC;
+
+            color: #1E1E1E;
+
+            overflow: hidden;
+
+            position: relative;
+        }
+
+
+
+        /* =====================================================
+           움직이는 배경
+        ===================================================== */
+
+        body::before {
+
+            content: "";
+
+            position: fixed;
+
+            width: 420px;
+            height: 420px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(255, 136, 17, 0.12);
+
+            filter: blur(80px);
+
+            top: -150px;
+            left: -120px;
+
+            animation:
+                backgroundFloat1
+                12s
+                ease-in-out
+                infinite;
+
+            pointer-events: none;
+        }
+
+
+        body::after {
+
+            content: "";
+
+            position: fixed;
+
+            width: 360px;
+            height: 360px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(255, 248, 207, 0.5);
+
+            filter: blur(80px);
+
+            bottom: -120px;
+            right: -100px;
+
+            animation:
+                backgroundFloat2
+                14s
+                ease-in-out
+                infinite;
+
+            pointer-events: none;
+        }
+
+
+
+        @keyframes backgroundFloat1 {
+
+            0%,
+            100% {
+                transform:
+                    translate(0, 0)
+                    scale(1);
+            }
+
+            50% {
+                transform:
+                    translate(80px, 50px)
+                    scale(1.15);
+            }
+        }
+
+
+        @keyframes backgroundFloat2 {
+
+            0%,
+            100% {
+                transform:
+                    translate(0, 0)
+                    scale(1);
+            }
+
+            50% {
+                transform:
+                    translate(-70px, -40px)
+                    scale(1.12);
+            }
+        }
+
+
+
+        /* =====================================================
+           떠다니는 음식
+        ===================================================== */
+
+        .food-background {
+
+            position: fixed;
+
+            inset: 0;
+
+            overflow: hidden;
+
+            z-index: 0;
+
+            pointer-events: none;
+        }
+
+
+        .food {
+
+            position: absolute;
+
+            font-size: 64px;
+
+            opacity: 0.10;
+
+            filter: blur(0.5px);
+
+            user-select: none;
+
+            animation:
+                foodFloat
+                12s
+                ease-in-out
+                infinite;
+        }
+
+
+        .food1 {
+            top: 8%;
+            left: 8%;
+            animation-duration: 13s;
+        }
+
+
+        .food2 {
+            top: 15%;
+            right: 10%;
+            animation-duration: 15s;
+            animation-delay: -3s;
+        }
+
+
+        .food3 {
+            top: 65%;
+            left: 5%;
+            animation-duration: 14s;
+            animation-delay: -6s;
+        }
+
+
+        .food4 {
+            bottom: 8%;
+            right: 12%;
+            animation-duration: 16s;
+            animation-delay: -2s;
+        }
+
+
+        .food5 {
+            top: 42%;
+            left: 2%;
+            animation-duration: 17s;
+            animation-delay: -8s;
+        }
+
+
+        .food6 {
+            top: 35%;
+            right: 3%;
+            animation-duration: 13s;
+            animation-delay: -5s;
+        }
+
+
+        .food7 {
+            bottom: 5%;
+            left: 20%;
+            animation-duration: 18s;
+            animation-delay: -4s;
+        }
+
+
+        .food8 {
+            top: 5%;
+            left: 45%;
+            animation-duration: 15s;
+            animation-delay: -7s;
+        }
+
+
+        @keyframes foodFloat {
+
+            0% {
+                transform:
+                    translateY(0)
+                    rotate(0deg)
+                    scale(1);
+            }
+
+            50% {
+                transform:
+                    translateY(-28px)
+                    rotate(8deg)
+                    scale(1.08);
+            }
+
+            100% {
+                transform:
+                    translateY(0)
+                    rotate(0deg)
+                    scale(1);
+            }
+        }
+
+
+
+        /* =====================================================
+           회원가입 전체
+        ===================================================== */
+
+        .profile-container {
+
+            position: relative;
+
+            z-index: 5;
+
+            width: 90%;
+
+            max-width: 430px;
+
+            padding: 46px 36px 34px;
+
+            background:
+                rgba(255, 255, 255, 0.88);
+
+            backdrop-filter:
+                blur(18px);
+
+            -webkit-backdrop-filter:
+                blur(18px);
+
+            border:
+                1px solid
+                rgba(255, 255, 255, 0.8);
+
+            border-radius: 30px;
+
+            box-shadow:
+                0 25px 70px
+                rgba(255, 136, 17, 0.14),
+
+                0 5px 20px
+                rgba(0, 0, 0, 0.05);
+
+            text-align: center;
+
+            animation:
+                cardAppear
+                0.7s
+                ease-out;
+        }
+
+
+        @keyframes cardAppear {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    translateY(25px)
+                    scale(0.97);
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0)
+                    scale(1);
+            }
+        }
+
+
+
+        /* =====================================================
+           로고
+        ===================================================== */
+
+        .logo-wrapper {
+
+            display: flex;
+
+            justify-content: center;
+
+            margin-bottom: 20px;
+        }
+
+
+        .logo {
+
+            position: relative;
+
+            width: 92px;
+            height: 92px;
+
+            border-radius: 27px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #FF8811,
+                    #E07000
+                );
+
+            box-shadow:
+                0 12px 28px
+                rgba(255, 136, 17, 0.30);
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            transition:
+                transform 0.35s ease,
+                box-shadow 0.35s ease;
+        }
+
+
+        .logo:hover {
+
+            transform:
+                translateY(-5px)
+                rotate(-3deg)
+                scale(1.05);
+
+            box-shadow:
+                0 18px 38px
+                rgba(255, 136, 17, 0.38);
+        }
+
+
+
+        /* 냉장고 */
+
+        .fridge {
+
+            width: 45px;
+            height: 57px;
+
+            background: white;
+
+            border-radius: 9px;
+
+            position: relative;
+
+            box-shadow:
+                0 5px 10px
+                rgba(0, 0, 0, 0.08);
+        }
+
+
+        .fridge::before {
+
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            right: 0;
+
+            top: 27px;
+
+            height: 2px;
+
+            background:
+                #E2DDD5;
+        }
+
+
+        .fridge::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 4px;
+            height: 14px;
+
+            border-radius: 3px;
+
+            background:
+                #FF8811;
+
+            right: 6px;
+
+            top: 8px;
+        }
+
+
+
+        /* 오렌지 잎 */
+
+        .leaf {
+
+            position: absolute;
+
+            width: 22px;
+            height: 13px;
+
+            background:
+                #FFF8CF;
+
+            border-radius:
+                100%
+                0
+                100%
+                0;
+
+            transform:
+                rotate(-35deg);
+
+            right: 9px;
+            top: 13px;
+
+            box-shadow:
+                0 3px 8px
+                rgba(255, 248, 207, 0.4);
+        }
+
+
+
+        /* 반짝이 */
+
+        .sparkle {
+
+            position: absolute;
+
+            width: 7px;
+            height: 7px;
+
+            background:
+                #FFF8CF;
+
+            border-radius: 50%;
+
+            top: 9px;
+            left: 10px;
+
+            box-shadow:
+                15px 4px 0
+                rgba(255, 248, 207, 0.8);
+
+            animation:
+                sparkleAnimation
+                2s
+                ease-in-out
+                infinite;
+        }
+
+
+        @keyframes sparkleAnimation {
+
+            0%,
+            100% {
+                opacity: 0.5;
+                transform: scale(0.8);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.3);
+            }
+        }
+
+
+
+        /* =====================================================
+           제목
+        ===================================================== */
+
+        h1 {
+
+            margin:
+                0 0 8px;
+
+            font-size: 32px;
+
+            font-weight: 800;
+
+            letter-spacing: -1px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #FF8811,
+                    #E07000,
+                    #E5D8A3
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color:
+                transparent;
+        }
+
+
+        .description {
+
+            margin:
+                0 0 30px;
+
+            color: #767676;
+
+            font-size: 14px;
+
+            line-height: 1.6;
+        }
+
+
+
+        /* =====================================================
+           카드
+        ===================================================== */
+
+        .profile-card {
+
+            text-align: left;
+        }
+
+
+
+        /* =====================================================
+           입력 그룹
+        ===================================================== */
+
+        .form-group {
+
+            margin-bottom: 20px;
+        }
+
+
+        label {
+
+            display: block;
+
+            margin-bottom: 8px;
+
+            font-size: 14px;
+
+            font-weight: 700;
+
+            color: #1E1E1E;
+        }
+
+
+        input {
+
+            width: 100%;
+
+            padding:
+                14px 15px;
+
+            border:
+                1px solid
+                #E2DDD5;
+
+            border-radius: 13px;
+
+            background:
+                rgba(255, 255, 255, 0.85);
+
+            color: #1E1E1E;
+
+            font-size: 15px;
+
+            outline: none;
+
+            transition:
+                border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                transform 0.25s ease;
+        }
+
+
+        input::placeholder {
+            color: #A1A7A1;
+        }
+
+
+        input:focus {
+
+            border-color:
+                #FF8811;
+
+            box-shadow:
+                0 0 0 4px
+                rgba(255, 136, 17, 0.15);
+
+            transform:
+                translateY(-1px);
+        }
+
+
+
+        /* =====================================================
+           회원가입 버튼
+        ===================================================== */
+
+        .save-button {
+
+            position: relative;
+
+            overflow: hidden;
+
+            width: 100%;
+
+            padding: 15px;
+
+            margin-top: 4px;
+
+            border: none;
+
+            border-radius: 13px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #FF8811,
+                    #E07000
+                );
+
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 8px 20px
+                rgba(255, 136, 17, 0.28);
+
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+        }
+
+
+        .save-button::before {
+
+            content: "";
+
+            position: absolute;
+
+            top: 0;
+            left: -120%;
+
+            width: 80%;
+            height: 100%;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    transparent,
+                    rgba(255,255,255,0.35),
+                    transparent
+                );
+
+            transform:
+                skewX(-20deg);
+
+            transition:
+                left 0.6s ease;
+        }
+
+
+        .save-button:hover {
+
+            transform:
+                translateY(-2px);
+
+            box-shadow:
+                0 12px 25px
+                rgba(255, 136, 17, 0.38);
+        }
+
+
+        .save-button:hover::before {
+
+            left: 130%;
+        }
+
+
+
+        /* =====================================================
+           Passkey 버튼
+        ===================================================== */
+
+        .passkey-button {
+
+            width: 100%;
+
+            padding: 14px;
+
+            margin-top: 12px;
+
+            border:
+                1.5px solid
+                #FF8811;
+
+            border-radius: 13px;
+
+            background:
+                rgba(255, 255, 255, 0.9);
+
+            color:
+                #FF8811;
+
+            font-size: 15px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition:
+                all 0.25s ease;
+        }
+
+
+        .passkey-button:hover {
+
+            background:
+                #FFF8CF;
+
+            transform:
+                translateY(-2px);
+
+            box-shadow:
+                0 8px 18px
+                rgba(255, 136, 17, 0.18);
+        }
+
+
+
+        /* =====================================================
+           로그인 링크
+        ===================================================== */
+
+        .login-link {
+
+            display: block;
+
+            margin-top: 22px;
+
+            text-align: center;
+
+            font-size: 13px;
+
+            color: #767676;
+
+            text-decoration: none;
+
+            transition:
+                color 0.2s ease;
+        }
+
+
+        .login-link strong {
+
+            color:
+                #FF8811;
+        }
+
+
+        .login-link:hover {
+
+            color:
+                #E07000;
+        }
+
+
+
+        /* =====================================================
+           모바일
+        ===================================================== */
+
+        @media (max-width: 480px) {
+
+            .profile-container {
+
+                width: calc(100% - 28px);
+
+                padding:
+                    38px 24px 28px;
+
+                border-radius: 26px;
+            }
+
+
+            .logo {
+
+                width: 82px;
+                height: 82px;
+            }
+
+
+            h1 {
+
+                font-size: 29px;
+            }
+
+
+            .food {
+
+                font-size: 48px;
+
+                opacity: 0.07;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+
+    <!-- =====================================================
+         움직이는 음식 배경
+    ===================================================== -->
+
+    <div class="food-background">
+
+        <div class="food food1">🥑</div>
+
+        <div class="food food2">🍊</div>
+
+        <div class="food food3">🍅</div>
+
+        <div class="food food4">🥬</div>
+
+        <div class="food food5">🥕</div>
+
+        <div class="food food6">🍋</div>
+
+        <div class="food food7">🍓</div>
+
+        <div class="food food8">🥚</div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         회원가입
+    ===================================================== -->
+
+    <div class="profile-container">
+
+
+        <!-- 로고 -->
+
+        <div class="logo-wrapper">
+
+            <div class="logo">
+
+                <div class="fridge"></div>
+
+                <div class="leaf"></div>
+
+                <div class="sparkle"></div>
+
+            </div>
+
+        </div>
+
+
+
+        <h1>알고먹자</h1>
+
+
+        <p class="description">
+
+            나에게 맞는 음식과 레시피를 추천받기 위해<br>
+            간단한 정보를 입력해주세요.
+
+        </p>
+
+
+
+        <div class="profile-card">
+
+
+            <!-- 닉네임 -->
+
+            <div class="form-group">
+
+                <label for="nickname">
+                    닉네임
+                </label>
+
+                <input
+                    type="text"
+                    id="nickname"
+                    placeholder="예: 우글러이"
+                    autocomplete="nickname"
+                >
+
+            </div>
+
+
+
+            <!-- PIN -->
+
+            <div class="form-group">
+
+                <label for="pin">
+                    6자리 PIN
+                </label>
+
+                <input
+                    type="password"
+                    id="pin"
+                    maxlength="6"
+                    inputmode="numeric"
+                    pattern="[0-9]*"
+                    placeholder="숫자 6자리"
+                    autocomplete="new-password"
+                >
+
+            </div>
+
+
+
+            <!-- 회원가입 -->
+
+            <button
+                class="save-button"
+                onclick="saveProfile()"
+            >
+
+                회원가입
+
+            </button>
+
+
+
+            <!-- 생체인증 -->
+
+            <button
+                class="passkey-button"
+                onclick="registerPasskey()"
+            >
+
+                🔐 생체인증 등록
+
+            </button>
+
+
+
+            <!-- 로그인으로 -->
+
+            <a
+                href="/login"
+                class="login-link"
+            >
+
+                이미 계정이 있나요?
+                <strong>로그인</strong>
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+
+
+    <script>
+
+
+        /* =====================================================
+           회원가입
+        ===================================================== */
+
+        async function saveProfile() {
+
+            const nickname =
+                document
+                    .getElementById("nickname")
+                    .value
+                    .trim();
+
+
+            const pin =
+                document
+                    .getElementById("pin")
+                    .value
+                    .trim();
+
+
+
+            if (!nickname) {
+
+                alert(
+                    "닉네임을 입력해주세요."
+                );
+
+                return;
+            }
+
+
+
+            if (!/^\d{6}$/.test(pin)) {
+
+                alert(
+                    "PIN은 숫자 6자리여야 합니다."
+                );
+
+                return;
+            }
+
+
+
+            const profile = {
+
+                nickname: nickname,
+
+                pin: pin
+
+            };
+
+
+
+            try {
+
+                const response =
+                    await fetch(
+                        "/api/signup",
+                        {
+                            method: "POST",
+
+                            headers: {
+                                "Content-Type":
+                                    "application/json"
+                            },
+
+                            body:
+                                JSON.stringify(profile)
+                        }
+                    );
+
+
+                const result =
+                    await response.json();
+
+
+
+                if (!response.ok) {
+
+                    alert(
+                        result.error ||
+                        "회원가입에 실패했습니다."
+                    );
+
+                    return;
+                }
+
+
+
+                localStorage.setItem(
+                    "algomeokja_user_id",
+                    result.user_id
+                );
+
+
+
+                alert(
+                    "회원가입이 완료되었습니다! 😊\n\n" +
+                    "이제 생체인증을 등록해주세요."
+                );
+
+
+            } catch (error) {
+
+                console.error(
+                    "회원가입 오류:",
+                    error
+                );
+
+
+                alert(
+                    "서버와 연결할 수 없습니다."
+                );
+            }
+
+        }
+
+
+
+        /* =====================================================
+           Passkey 등록
+        ===================================================== */
+
+        async function registerPasskey() {
+
+            try {
+
+                const response =
+                    await fetch(
+                        "/api/passkey/register/options",
+                        {
+                            method: "POST",
+
+                            headers: {
+                                "Content-Type":
+                                    "application/json"
+                            }
+                        }
+                    );
+
+
+                const result =
+                    await response.json();
+
+
+
+                if (!response.ok) {
+
+                    alert(
+                        result.error ||
+                        "Passkey 등록 옵션을 가져오지 못했습니다."
+                    );
+
+                    return;
+                }
+
+
+
+                const options =
+                    JSON.parse(
+                        result.options
+                    );
+
+
+                console.log(
+                    "WebAuthn options 객체:",
+                    options
+                );
+
+
+
+                options.challenge =
+                    base64urlToUint8Array(
+                        options.challenge
+                    );
+
+
+                options.user.id =
+                    base64urlToUint8Array(
+                        options.user.id
+                    );
+
+
+
+                const credential =
+                    await navigator.credentials.create({
+                        publicKey: options
+                    });
+
+
+                console.log(
+                    "생성된 Passkey:",
+                    credential
+                );
+
+
+
+                const credentialData = {
+
+                    id:
+                        credential.id,
+
+                    rawId:
+                        arrayBufferToBase64url(
+                            credential.rawId
+                        ),
+
+                    type:
+                        credential.type,
+
+                    response: {
+
+                        clientDataJSON:
+                            arrayBufferToBase64url(
+                                credential.response
+                                    .clientDataJSON
+                            ),
+
+                        attestationObject:
+                            arrayBufferToBase64url(
+                                credential.response
+                                    .attestationObject
+                            )
+                    }
+
+                };
+
+
+
+                const saveResponse =
+                    await fetch(
+                        "/api/passkey/register/complete",
+                        {
+                            method: "POST",
+
+                            headers: {
+                                "Content-Type":
+                                    "application/json"
+                            },
+
+                            body:
+                                JSON.stringify(
+                                    credentialData
+                                )
+                        }
+                    );
+
+
+                const saveResult =
+                    await saveResponse.json();
+
+
+
+                console.log(
+                    "Passkey 저장 결과:",
+                    saveResult
+                );
+
+
+
+                if (!saveResponse.ok) {
+
+                    alert(
+                        saveResult.error ||
+                        "Passkey 저장에 실패했습니다."
+                    );
+
+                    return;
+                }
+
+
+
+                alert(
+                    "생체인증 등록이 완료되었습니다! 🔐"
+                );
+
+
+                window.location.href =
+                    "/onboarding";
+
+
+            } catch (error) {
+
+                console.error(
+                    "Passkey 오류:",
+                    error
+                );
+
+
+                alert(
+                    "생체인증 등록 오류\n\n" +
+                    error.name +
+                    "\n" +
+                    error.message
+                );
+            }
+
+        }
+
+
+
+        /* =====================================================
+           Passkey 로그인
+        ===================================================== */
+
+        async function loginWithPasskey() {
+
+            try {
+
+                const optionResponse =
+                    await fetch(
+                        "/api/passkey/login/options",
+                        {
+                            method: "POST",
+
+                            headers: {
+                                "Content-Type":
+                                    "application/json"
+                            }
+                        }
+                    );
+
+
+                const optionResult =
+                    await optionResponse.json();
+
+
+
+                if (!optionResponse.ok) {
+
+                    alert(
+                        optionResult.error ||
+                        "로그인 옵션을 가져오지 못했습니다."
+                    );
+
+                    return;
+                }
+
+
+
+                const options =
+                    JSON.parse(
+                        optionResult.options
+                    );
+
+
+
+                options.challenge =
+                    base64urlToUint8Array(
+                        options.challenge
+                    );
+
+
+
+                if (options.allowCredentials) {
+
+                    options.allowCredentials =
+                        options.allowCredentials.map(
+                            credential => ({
+
+                                ...credential,
+
+                                id:
+                                    base64urlToUint8Array(
+                                        credential.id
+                                    )
+
+                            })
+                        );
+
+                }
+
+
+
+                const credential =
+                    await navigator.credentials.get({
+
+                        publicKey:
+                            options
+
+                    });
+
+
+
+                const credentialData = {
+
+                    id:
+                        credential.id,
+
+                    rawId:
+                        arrayBufferToBase64url(
+                            credential.rawId
+                        ),
+
+                    type:
+                        credential.type,
+
+                    response: {
+
+                        clientDataJSON:
+                            arrayBufferToBase64url(
+                                credential.response
+                                    .clientDataJSON
+                            ),
+
+                        authenticatorData:
+                            arrayBufferToBase64url(
+                                credential.response
+                                    .authenticatorData
+                            ),
+
+                        signature:
+                            arrayBufferToBase64url(
+                                credential.response
+                                    .signature
+                            ),
+
+                        userHandle:
+                            credential.response.userHandle
+                                ? arrayBufferToBase64url(
+                                    credential.response
+                                        .userHandle
+                                )
+                                : null
+
+                    }
+
+                };
+
+
+
+                const completeResponse =
+                    await fetch(
+                        "/api/passkey/login/complete",
+                        {
+                            method: "POST",
+
+                            headers: {
+                                "Content-Type":
+                                    "application/json"
+                            },
+
+                            body:
+                                JSON.stringify(
+                                    credentialData
+                                )
+                        }
+                    );
+
+
+
+                const result =
+                    await completeResponse.json();
+
+
+
+                if (!completeResponse.ok) {
+
+                    alert(
+                        result.error ||
+                        "Face ID 로그인에 실패했습니다."
+                    );
+
+                    return;
+                }
+
+
+
+                alert(
+                    "Face ID 로그인이 성공했습니다! 🔐"
+                );
+
+
+                window.location.href =
+                    "/";
+
+
+            } catch (error) {
+
+                console.error(
+                    "Face ID 로그인 오류:",
+                    error
+                );
+
+
+                alert(
+                    "Face ID 로그인 중 오류가 발생했습니다."
+                );
+            }
+
+        }
+
+
+
+        /* =====================================================
+           ArrayBuffer → Base64URL
+        ===================================================== */
+
+        function arrayBufferToBase64url(buffer) {
+
+            const bytes =
+                new Uint8Array(buffer);
+
+            let binary = "";
+
+
+            for (const byte of bytes) {
+
+                binary +=
+                    String.fromCharCode(byte);
+
+            }
+
+
+            return btoa(binary)
+
+                .replace(/\+/g, "-")
+
+                .replace(/\//g, "_")
+
+                .replace(/=+$/, "");
+        }
+
+
+
+        /* =====================================================
+           Base64URL → Uint8Array
+        ===================================================== */
+
+        function base64urlToUint8Array(base64url) {
+
+            const padding =
+                "=".repeat(
+                    (4 - base64url.length % 4) % 4
+                );
+
+
+            const base64 =
+                (base64url + padding)
+
+                    .replace(/-/g, "+")
+
+                    .replace(/_/g, "/");
+
+
+            const rawData =
+                atob(base64);
+
+
+            return Uint8Array.from(
+
+                [...rawData].map(
+                    char =>
+                        char.charCodeAt(0)
+                )
+
+            );
+
+        }
+
+
+
+        /* =====================================================
+           로그아웃
+        ===================================================== */
+
+        async function logout() {
+
+            try {
+
+                const response =
+                    await fetch(
+                        "/api/logout",
+                        {
+                            method: "POST"
+                        }
+                    );
+
+
+                const result =
+                    await response.json();
+
+
+
+                if (!response.ok) {
+
+                    alert(
+                        result.error ||
+                        "로그아웃에 실패했습니다."
+                    );
+
+                    return;
+                }
+
+
+
+                alert(
+                    "로그아웃되었습니다."
+                );
+
+
+                window.location.href =
+                    "/";
+
+
+            } catch (error) {
+
+                console.error(
+                    "로그아웃 오류:",
+                    error
+                );
+
+                alert(
+                    "서버와 연결할 수 없습니다."
+                );
+            }
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>

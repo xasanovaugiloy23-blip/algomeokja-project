@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>알고먹자 | 추천 레시피</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/recipe.css') }}"
+    >
+
+    <style>
+        /* ==========================================================================
+           알고먹자 프리미엄 디자인 시스템 (#FF8811 오렌지 & 모던 럭셔리 크림 테마)
+           ========================================================================== */
+        :root {
+            --primary: #FF8811;
+            --primary-grad: linear-gradient(135deg, #FF8811 0%, #E07000 100%);
+            --primary-light: rgba(255, 136, 17, 0.12);
+            --bg-body: #F8F5EC;
+            --bg-card: rgba(255, 255, 255, 0.72);
+            --text-main: #1E1E1E;
+            --text-sub: #6E6B7B;
+            --border-glass: rgba(255, 255, 255, 0.85);
+            --shadow-soft: 0 20px 40px rgba(255, 136, 17, 0.07);
+            --shadow-hover: 0 25px 50px rgba(255, 136, 17, 0.18);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Noto Sans KR", sans-serif;
+            background: 
+                radial-gradient(circle at 15% 15%, rgba(255, 136, 17, 0.15), transparent 45%),
+                radial-gradient(circle at 85% 85%, rgba(244, 208, 111, 0.3), transparent 45%),
+                var(--bg-body);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        /* ----------------------------------------------------
+           Header
+        ---------------------------------------------------- */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(248, 245, 236, 0.82);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(226, 221, 213, 0.6);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 48px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--text-main);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: var(--text-sub);
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: all 0.25s ease;
+            position: relative;
+            padding: 6px 0;
+        }
+
+        .nav a:hover,
+        .nav a.active {
+            color: var(--primary);
+        }
+
+        .nav a.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: var(--primary-grad);
+            border-radius: 4px;
+        }
+
+        .header-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.9);
+            border: 1.5px solid var(--primary);
+            color: var(--primary);
+            padding: 10px 22px;
+            border-radius: 30px;
+            font-weight: 800;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 4px 15px rgba(255, 136, 17, 0.12);
+        }
+
+        .header-button:hover {
+            background: var(--primary-grad);
+            color: #FFFFFF;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255, 136, 17, 0.3);
+        }
+
+        /* ----------------------------------------------------
+           Main Layout & Hero Section
+        ---------------------------------------------------- */
+        .recipe-page {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 48px 24px 90px;
+            width: 100%;
+        }
+
+        .recipe-hero {
+            position: relative;
+            background: var(--bg-card);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-radius: 36px;
+            padding: 52px 60px;
+            border: 1px solid var(--border-glass);
+            box-shadow: var(--shadow-soft);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 36px;
+            overflow: hidden;
+        }
+
+        .recipe-hero::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 220px;
+            height: 220px;
+            background: radial-gradient(circle, rgba(255, 136, 17, 0.15) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .eyebrow {
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: var(--primary);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .recipe-hero h1 {
+            font-size: 2.6rem;
+            font-weight: 900;
+            line-height: 1.25;
+            color: var(--text-main);
+            margin-bottom: 14px;
+            letter-spacing: -1px;
+        }
+
+        .recipe-hero h1 span {
+            background: var(--primary-grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-description {
+            color: var(--text-sub);
+            font-size: 1.05rem;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        .hero-icon {
+            font-size: 4.5rem;
+            background: rgba(255, 248, 207, 0.8);
+            width: 110px;
+            height: 110px;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 28px rgba(255, 136, 17, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+        }
+
+        /* ----------------------------------------------------
+           Search Bar Component
+        ---------------------------------------------------- */
+        .recipe-search-section {
+            margin-bottom: 40px;
+        }
+
+        .recipe-search-box {
+            display: flex;
+            align-items: center;
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1.5px solid var(--border-glass);
+            border-radius: 28px;
+            padding: 8px 10px 8px 28px;
+            box-shadow: var(--shadow-soft);
+            transition: all 0.3s ease;
+        }
+
+        .recipe-search-box:focus-within {
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .search-icon {
+            font-size: 1.3rem;
+            margin-right: 14px;
+            opacity: 0.6;
+        }
+
+        #recipe-search-input {
+            flex: 1;
+            border: none;
+            background: transparent;
+            font-size: 1.1rem;
+            color: var(--text-main);
+            outline: none;
+            padding: 10px 0;
+            font-weight: 600;
+        }
+
+        #recipe-search-input::placeholder {
+            color: #A5A2B0;
+            font-weight: 500;
+        }
+
+        #recipe-search-button {
+            background: var(--primary-grad);
+            color: #FFFFFF;
+            border: none;
+            padding: 16px 36px;
+            border-radius: 22px;
+            font-size: 1rem;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(255, 136, 17, 0.3);
+            transition: all 0.25s ease;
+        }
+
+        #recipe-search-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 25px rgba(255, 136, 17, 0.45);
+        }
+
+        /* ----------------------------------------------------
+           Categories Pill Container
+        ---------------------------------------------------- */
+        .recipe-category-section {
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 36px;
+            padding: 40px 48px;
+            border: 1px solid var(--border-glass);
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 40px;
+        }
+
+        .section-heading h2 {
+            font-size: 2.2rem;
+            font-weight: 900;
+            line-height: 1.3;
+            color: var(--text-main);
+            margin-top: 4px;
+            margin-bottom: 16px;
+            letter-spacing: -0.8px;
+        }
+
+        .section-heading h2 span {
+            color: var(--primary);
+        }
+
+        .recipe-category-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .recipe-category-button {
+            padding: 12px 24px;
+            border-radius: 20px;
+            border: 1.5px solid rgba(226, 221, 213, 0.8);
+            background: rgba(255, 255, 255, 0.85);
+            color: var(--text-main);
+            font-size: 0.95rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .recipe-category-button:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            background: rgba(255, 248, 207, 0.6);
+            transform: translateY(-3px);
+        }
+
+        .recipe-category-button.active {
+            background: var(--primary-grad);
+            color: #FFFFFF;
+            border-color: var(--primary);
+            box-shadow: 0 8px 20px rgba(255, 136, 17, 0.32);
+        }
+
+        /* ----------------------------------------------------
+           Filter & Count Header
+        ---------------------------------------------------- */
+        .filter-section {
+            margin-bottom: 28px;
+        }
+
+        .filter-section .section-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .recipe-count {
+            font-size: 1.05rem;
+            color: var(--text-sub);
+            font-weight: 600;
+        }
+
+        .recipe-count strong {
+            color: var(--primary);
+            font-size: 1.6rem;
+            font-weight: 900;
+        }
+
+        /* ----------------------------------------------------
+           Feedback States (Loading, Empty, Error)
+        ---------------------------------------------------- */
+        .recipe-loading {
+            text-align: center;
+            padding: 70px 24px;
+        }
+
+        .loading-spinner {
+            width: 48px;
+            height: 48px;
+            border: 4px solid var(--primary-light);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 0.9s linear infinite;
+            margin: 0 auto 18px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .recipe-loading p {
+            color: var(--primary);
+            font-weight: 800;
+            font-size: 1.05rem;
+        }
+
+        .recipe-empty,
+        .recipe-error {
+            text-align: center;
+            padding: 56px 28px;
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 32px;
+            border: 1.5px dashed rgba(255, 136, 17, 0.4);
+            margin: 24px 0;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .empty-icon, .error-icon {
+            font-size: 3.5rem;
+            margin-bottom: 14px;
+        }
+
+        .recipe-empty h3, .recipe-error h3 {
+            font-size: 1.4rem;
+            font-weight: 900;
+            color: var(--text-main);
+            margin-bottom: 10px;
+        }
+
+        .recipe-empty p, .recipe-error p {
+            color: var(--text-sub);
+            font-size: 1rem;
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+
+        .empty-button, .retry-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--primary-grad);
+            color: #FFFFFF;
+            padding: 14px 32px;
+            border-radius: 18px;
+            font-weight: 800;
+            font-size: 1rem;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(255, 136, 17, 0.3);
+            transition: all 0.25s ease;
+        }
+
+        .empty-button:hover, .retry-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(255, 136, 17, 0.42);
+        }
+
+        /* Modals */
+        .recipe-modal-content, .youtube-modal-content {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-radius: 36px;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.25);
+            border: 1.5px solid var(--border-glass);
+        }
+
+        .recipe-modal-close, .youtube-modal-close {
+            background: rgba(255, 248, 207, 0.8);
+            color: var(--primary);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+
+        .recipe-modal-close:hover, .youtube-modal-close:hover {
+            background: var(--primary);
+            color: #FFFFFF;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         Header
+    ========================== -->
+
+    <header class="header">
+
+        <a href="/" class="logo">
+            알고<span>먹자</span>
+        </a>
+
+        <nav class="nav">
+            <a href="/">홈</a>
+            <a href="/fridge">내 냉장고</a>
+            <a href="/recipe" class="active">추천 레시피</a>
+            <a href="/upload">재료 찾기</a>
+        </nav>
+
+        <a href="/fridge" class="header-button">
+            + 재료 관리
+        </a>
+
+    </header>
+
+
+    <!-- =========================
+         Main
+    ========================== -->
+
+    <main class="recipe-page">
+
+        <!-- Hero -->
+
+        <section class="recipe-hero">
+
+            <div>
+
+                <p class="eyebrow">
+                    ALL RECIPES
+                </p>
+
+                <h1>
+                    오늘은<br>
+                    <span>무엇을 먹을까요?</span>
+                </h1>
+
+                <p class="hero-description">
+                    다양한 레시피를 찾아보고
+                    원하는 요리를 선택해보세요.
+                </p>
+
+            </div>
+
+            <div class="hero-icon">
+                🍳
+            </div>
+
+        </section>
+
+        
+        <!-- =========================
+            레시피 검색
+        ========================= -->
+        <section class="recipe-search-section">
+            <div class="recipe-search-box">
+                <span class="search-icon">🔎</span>
+                <input
+                    type="text"
+                    id="recipe-search-input"
+                    placeholder="먹고 싶은 음식을 검색해보세요"
+                    autocomplete="off"
+                >
+                <button id="recipe-search-button" type="button">
+                    검색
+                </button>
+            </div>
+        </section>
+
+
+        <!-- =========================
+            레시피 카테고리
+        ========================= -->
+        <section class="recipe-category-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">CATEGORY</p>
+                    <h2>어떤 음식이 <span>먹고 싶나요?</span></h2>
+                </div>
+            </div>
+
+            <div class="recipe-category-buttons" id="recipe-category-buttons">
+
+                <button
+                    type="button"
+                    class="recipe-category-button active"
+                    data-category="all"
+                >
+                    전체
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="한식"
+                >
+                    한식
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="분식"
+                >
+                    분식
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="고기"
+                >
+                    고기
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="해산물"
+                >
+                    해산물
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="면"
+                >
+                    면
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="밥"
+                >
+                    밥
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="국/찌개"
+                >
+                    국/찌개
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="반찬"
+                >
+                    반찬
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="간편식"
+                >
+                    간편식
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="야식"
+                >
+                    야식
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="안주"
+                >
+                    안주
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="디저트"
+                >
+                    디저트
+                </button>
+
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="아침"
+                >
+                    아침
+                </button>
+
+                <!-- 외국식은 마지막 -->
+                <button
+                    type="button"
+                    class="recipe-category-button"
+                    data-category="외국식"
+                >
+                    외국식
+                </button>
+
+            </div>
+        </section>
+
+        <!-- =========================
+             Filter
+        ========================== -->
+
+        <section class="filter-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">
+                        DISCOVER
+                    </p>
+
+                    <h2>
+                        추천 <span>레시피 목록</span>
+                    </h2>
+                </div>
+
+                <div class="recipe-count">
+                    <strong id="recipe-count">0</strong>
+                    개의 레시피
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             Loading
+        ========================== -->
+
+        <div
+            id="recipe-loading"
+            class="recipe-loading"
+        >
+
+            <div class="loading-spinner"></div>
+
+            <p>
+                냉장고 재료를 분석하고 있어요...
+            </p>
+
+        </div>
+
+
+        <!-- =========================
+             Error
+        ========================== -->
+
+        <div
+            id="recipe-error"
+            class="recipe-error"
+            style="display: none;"
+        >
+
+            <div class="error-icon">
+                ⚠️
+            </div>
+
+            <h3>
+                레시피를 불러오지 못했어요
+            </h3>
+
+            <p id="recipe-error-message">
+                잠시 후 다시 시도해주세요.
+            </p>
+
+            <button
+                type="button"
+                id="retry-button"
+                class="retry-button"
+            >
+                다시 시도
+            </button>
+
+        </div>
+
+
+        <!-- =========================
+             Empty
+        ========================== -->
+
+        <div
+            id="recipe-empty"
+            class="recipe-empty"
+            style="display: none;"
+        >
+
+            <div class="empty-icon">
+                🥕
+            </div>
+
+            <h3>
+                냉장고에 재료가 없어요
+            </h3>
+
+            <p>
+                먼저 냉장고에 재료를 추가하면<br>
+                맞춤 레시피를 추천해드릴게요.
+            </p>
+
+            <a
+                href="/fridge"
+                class="empty-button"
+            >
+                재료 추가하기
+            </a>
+
+        </div>
+
+
+        <!-- =========================
+             Recipe Grid
+        ========================== -->
+
+        <section
+            id="recipe-grid"
+            class="recipe-grid"
+        >
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         Recipe Detail Modal
+    ========================== -->
+
+    <div
+        id="recipe-modal"
+        class="recipe-modal"
+    >
+
+        <div class="recipe-modal-overlay"></div>
+
+        <div class="recipe-modal-content">
+
+            <button
+                type="button"
+                id="recipe-modal-close"
+                class="recipe-modal-close"
+            >
+                ×
+            </button>
+
+            <div
+                id="recipe-detail"
+                class="recipe-detail"
+            >
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+        YouTube Video Modal
+    ========================== -->
+
+    <div
+        id="youtube-modal"
+        class="youtube-modal"
+    >
+
+        <div class="youtube-modal-overlay"></div>
+
+        <div class="youtube-modal-content">
+
+            <button
+                type="button"
+                id="youtube-modal-close"
+                class="youtube-modal-close"
+            >
+                ×
+            </button>
+
+            <div class="youtube-video-wrapper">
+
+                <iframe
+                    id="youtube-iframe"
+                    src=""
+                    title="YouTube 영상"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen
+                ></iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         JavaScript
+    ========================== -->
+
+    <script
+        src="{{ url_for('static', filename='js/recipe.js') }}"
+    ></script>
+
+</body>
+</html>

@@ -1,0 +1,1275 @@
+[
+    {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "session",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "CORS",
+        "importPath": "flask_cors",
+        "description": "flask_cors",
+        "isExtraImport": true,
+        "detail": "flask_cors",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "OpenAI",
+        "importPath": "openai",
+        "description": "openai",
+        "isExtraImport": true,
+        "detail": "openai",
+        "documentation": {}
+    },
+    {
+        "label": "generate_password_hash",
+        "importPath": "werkzeug.security",
+        "description": "werkzeug.security",
+        "isExtraImport": true,
+        "detail": "werkzeug.security",
+        "documentation": {}
+    },
+    {
+        "label": "check_password_hash",
+        "importPath": "werkzeug.security",
+        "description": "werkzeug.security",
+        "isExtraImport": true,
+        "detail": "werkzeug.security",
+        "documentation": {}
+    },
+    {
+        "label": "generate_registration_options",
+        "importPath": "webauthn",
+        "description": "webauthn",
+        "isExtraImport": true,
+        "detail": "webauthn",
+        "documentation": {}
+    },
+    {
+        "label": "verify_registration_response",
+        "importPath": "webauthn",
+        "description": "webauthn",
+        "isExtraImport": true,
+        "detail": "webauthn",
+        "documentation": {}
+    },
+    {
+        "label": "generate_authentication_options",
+        "importPath": "webauthn",
+        "description": "webauthn",
+        "isExtraImport": true,
+        "detail": "webauthn",
+        "documentation": {}
+    },
+    {
+        "label": "verify_authentication_response",
+        "importPath": "webauthn",
+        "description": "webauthn",
+        "isExtraImport": true,
+        "detail": "webauthn",
+        "documentation": {}
+    },
+    {
+        "label": "options_to_json",
+        "importPath": "webauthn",
+        "description": "webauthn",
+        "isExtraImport": true,
+        "detail": "webauthn",
+        "documentation": {}
+    },
+    {
+        "label": "base64url_to_bytes",
+        "importPath": "webauthn",
+        "description": "webauthn",
+        "isExtraImport": true,
+        "detail": "webauthn",
+        "documentation": {}
+    },
+    {
+        "label": "PublicKeyCredentialDescriptor",
+        "importPath": "webauthn.helpers.structs",
+        "description": "webauthn.helpers.structs",
+        "isExtraImport": true,
+        "detail": "webauthn.helpers.structs",
+        "documentation": {}
+    },
+    {
+        "label": "UserVerificationRequirement",
+        "importPath": "webauthn.helpers.structs",
+        "description": "webauthn.helpers.structs",
+        "isExtraImport": true,
+        "detail": "webauthn.helpers.structs",
+        "documentation": {}
+    },
+    {
+        "label": "sqlite3",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sqlite3",
+        "description": "sqlite3",
+        "detail": "sqlite3",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "base64",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "base64",
+        "description": "base64",
+        "detail": "base64",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "secrets",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "secrets",
+        "description": "secrets",
+        "detail": "secrets",
+        "documentation": {}
+    },
+    {
+        "label": "uuid",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid",
+        "description": "uuid",
+        "detail": "uuid",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "Counter",
+        "importPath": "collections",
+        "description": "collections",
+        "isExtraImport": true,
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "lldb",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "lldb",
+        "description": "lldb",
+        "detail": "lldb",
+        "documentation": {}
+    },
+    {
+        "label": "get_db",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def get_db():\n    conn = sqlite3.connect(DB_PATH)\n    conn.row_factory = sqlite3.Row\n    return conn\ndef init_db():\n    conn = get_db()\n    # ======================\n    # users 테이블\n    # ======================\n    conn.execute(\"\"\"",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "init_db",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def init_db():\n    conn = get_db()\n    # ======================\n    # users 테이블\n    # ======================\n    conn.execute(\"\"\"\n        CREATE TABLE IF NOT EXISTS users (\n            id INTEGER PRIMARY KEY AUTOINCREMENT,\n            username TEXT UNIQUE NOT NULL,\n            nickname TEXT,",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "days_left",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def days_left(expiration_date):\n    if not expiration_date:\n        return None\n    try:\n        today = datetime.now().date()\n        expiration = datetime.strptime(\n            expiration_date,\n            \"%Y-%m-%d\"\n        ).date()\n        return (expiration - today).days",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "get_status",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def get_status(days):\n    if days is None:\n        return \"unknown\"\n    if days < 0:\n        return \"expired\"\n    if days <= 3:\n        return \"urgent\"\n    if days <= 7:\n        return \"warning\"\n    return \"fresh\"",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "load_recipes",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def load_recipes():\n    path = os.path.join(\n        BASE_DIR,\n        \"recipes_all.json\"\n    )\n    with open(\n        path,\n        \"r\",\n        encoding=\"utf-8\"\n    ) as f:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "save_external_recipes",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def save_external_recipes(recipes):\n    path = os.path.join(\n        BASE_DIR,\n        \"recipes_external.json\"\n    )\n    with open(\n        path,\n        \"w\",\n        encoding=\"utf-8\"\n    ) as f:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "translate_ingredient",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def translate_ingredient(name):\n    if not name:\n        return None\n    name = name.strip().lower()\n    # 정확히 일치하는 경우\n    if name in INGREDIENT_KO:\n        return INGREDIENT_KO[name]\n    # 일부 문자열이 포함된 경우\n    for english, korean in INGREDIENT_KO.items():\n        if english in name:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "convert_meal",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def convert_meal(meal):\n    ingredients = []\n    for i in range(1, 21):\n        ingredient = meal.get(\n            f\"strIngredient{i}\",\n            \"\"\n        )\n        if not ingredient:\n            continue\n        ingredient = ingredient.strip()",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "get_processed_recipes",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def get_processed_recipes():\n    try:\n        base_url = (\n            \"https://www.themealdb.com/\"\n            \"api/json/v1/1/\"\n        )\n        # ==========================================\n        # 카테고리\n        # ==========================================\n        categories = [",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "recommend",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def recommend(user_ingredients):\n    recipes = load_recipes()\n    user_set = set(user_ingredients)\n    scored = []\n    for recipe in recipes:\n        recipe_set = set(\n            recipe[\"ingredients\"]\n        )\n        match = len(\n            user_set & recipe_set",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "check_api_key",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def check_api_key():\n    auth_header = request.headers.get(\n        \"Authorization\"\n    )\n    if not auth_header:\n        return False, \"No API key\"\n    token = auth_header.replace(\n        \"Bearer \",\n        \"\"\n    )",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "upload",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def upload():\n    ok, error = check_api_key()\n    if not ok:\n        return jsonify({\n            \"error\": error\n        }), 401\n    if \"image\" not in request.files:\n        return jsonify({\n            \"error\": \"no image\"\n        }), 400",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "analyze_expiration",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def analyze_expiration():\n    try:\n        data = request.get_json()\n        if not data or not data.get(\"image\"):\n            return jsonify({\n                \"success\": False,\n                \"message\": \"사진이 없습니다.\"\n            }), 400\n        image_data = data[\"image\"]\n        # ======================",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "urgent_reason",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def urgent_reason():\n    try:\n        data = request.get_json()\n        if not data:\n            return jsonify({\n                \"error\": \"입력 데이터가 없습니다.\"\n            }), 400\n        ingredients = data.get(\"ingredients\", [])\n        if not ingredients:\n            return jsonify({",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "get_ingredients",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def get_ingredients():\n    conn = get_db()\n    rows = conn.execute(\"\"\"\n        SELECT *\n        FROM ingredient\n        WHERE user_id = ?\n        ORDER BY\n            CASE\n                WHEN expiration_date = '' THEN 1\n                ELSE 0",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "add_ingredient",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def add_ingredient():\n    try:\n        data = request.get_json()\n        if not data:\n            return jsonify({\n                \"error\": \"입력 데이터가 없습니다.\"\n            }), 400\n        name = str(data.get(\"name\", \"\")).strip()\n        expiration_date = str(\n            data.get(\"expiration_date\", \"\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "delete_ingredient",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def delete_ingredient(\n    ingredient_id\n):\n    conn = get_db()\n    row = conn.execute(\"\"\"\n        SELECT *\n        FROM ingredient\n        WHERE id = ?\n        AND user_id = ?\n    \"\"\", (",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "decrease_ingredient",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def decrease_ingredient(ingredient_id):\n    user_id = get_current_user_id()\n    if not user_id:\n        return jsonify({\n            \"error\": \"로그인이 필요합니다.\"\n        }), 401\n    conn = get_db()\n    row = conn.execute(\"\"\"\n        SELECT quantity\n        FROM ingredient",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "recommend_recipes",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def recommend_recipes():\n    try:\n        # =====================================\n        # 1. 요청 데이터 받기\n        # =====================================\n        data = request.get_json() or {}\n        fridge_ingredients = data.get(\n            \"ingredients\",\n            []\n        )",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "get_all_recipes",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def get_all_recipes():\n    try:\n        # =================================\n        # recipes_all.json 읽기\n        # =================================\n        recipes_path = os.path.join(\n            os.path.dirname(__file__),\n            \"recipes_all.json\"\n        )\n        with open(",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "search_recipes",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def search_recipes():\n    try:\n        keyword = request.args.get(\"q\", \"\").strip().lower()\n        if not keyword:\n            return jsonify({\n                \"count\": 0,\n                \"recipes\": []\n            })\n        # ==========================================\n        # 검색용 재료 매칭",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "recommend_api",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def recommend_api():\n    data = request.get_json() or {}\n    ingredients = data.get(\n        \"ingredients\",\n        []\n    )\n    if not ingredients:\n        return jsonify([])\n    result = recommend(\n        ingredients",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "generate_recipe_instructions",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def generate_recipe_instructions():\n    try:\n        data = request.get_json() or {}\n        name = str(\n            data.get(\"name\", \"\")\n        ).strip()\n        ingredients = data.get(\n            \"ingredients\",\n            []\n        )",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "login_required",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def login_required():\n    return \"user_id\" in session\ndef get_current_user_id():\n    return session.get(\"user_id\")\n# ======================\n# WEB\n# ======================\n# ======================\n# WEB\n# ======================",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "get_current_user_id",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def get_current_user_id():\n    return session.get(\"user_id\")\n# ======================\n# WEB\n# ======================\n# ======================\n# WEB\n# ======================\n@app.route(\"/\")\ndef home():",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "home",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def home():\n    if \"user_id\" not in session:\n        return render_template(\"welcome.html\")\n    return render_template(\"index.html\")\n@app.route(\"/welcome\")\ndef welcome_page():\n    return render_template(\"welcome.html\")\n@app.route(\"/login\")\ndef login_page():\n    return render_template(\"login.html\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "welcome_page",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def welcome_page():\n    return render_template(\"welcome.html\")\n@app.route(\"/login\")\ndef login_page():\n    return render_template(\"login.html\")\n@app.route(\"/fridge\")\ndef fridge():\n    if not login_required():\n        return redirect(\"/login\")\n    return render_template(\"fridge.html\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "login_page",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def login_page():\n    return render_template(\"login.html\")\n@app.route(\"/fridge\")\ndef fridge():\n    if not login_required():\n        return redirect(\"/login\")\n    return render_template(\"fridge.html\")\n@app.route(\"/recipe\")\ndef recipe():\n    return render_template(\"recipes.html\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "fridge",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def fridge():\n    if not login_required():\n        return redirect(\"/login\")\n    return render_template(\"fridge.html\")\n@app.route(\"/recipe\")\ndef recipe():\n    return render_template(\"recipes.html\")\n@app.route(\"/recipes-all\")\ndef recipes_all():\n    return render_template(\"recipes_all.html\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "recipe",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def recipe():\n    return render_template(\"recipes.html\")\n@app.route(\"/recipes-all\")\ndef recipes_all():\n    return render_template(\"recipes_all.html\")\n@app.route(\"/upload\", methods=[\"GET\"])\ndef upload_page():\n    return render_template(\"upload.html\")\n@app.route(\"/barcode-test\")\ndef barcode_test():",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "recipes_all",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def recipes_all():\n    return render_template(\"recipes_all.html\")\n@app.route(\"/upload\", methods=[\"GET\"])\ndef upload_page():\n    return render_template(\"upload.html\")\n@app.route(\"/barcode-test\")\ndef barcode_test():\n    return render_template(\"barcode_test.html\")\n@app.route(\"/expiration-test\")\ndef expiration_test():",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "upload_page",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def upload_page():\n    return render_template(\"upload.html\")\n@app.route(\"/barcode-test\")\ndef barcode_test():\n    return render_template(\"barcode_test.html\")\n@app.route(\"/expiration-test\")\ndef expiration_test():\n    return render_template(\"expiration_test.html\")\n@app.route(\"/barcode-expiration-test\")\ndef barcode_expiration_test():",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "barcode_test",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def barcode_test():\n    return render_template(\"barcode_test.html\")\n@app.route(\"/expiration-test\")\ndef expiration_test():\n    return render_template(\"expiration_test.html\")\n@app.route(\"/barcode-expiration-test\")\ndef barcode_expiration_test():\n    return render_template(\"barcode_expiration_test.html\")\n# ======================\n# 바코드 → 제품명 조회",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "expiration_test",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def expiration_test():\n    return render_template(\"expiration_test.html\")\n@app.route(\"/barcode-expiration-test\")\ndef barcode_expiration_test():\n    return render_template(\"barcode_expiration_test.html\")\n# ======================\n# 바코드 → 제품명 조회\n# ======================\n# ==========================================\n# 바코드 → 식품안전나라 제품명 조회",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "barcode_expiration_test",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def barcode_expiration_test():\n    return render_template(\"barcode_expiration_test.html\")\n# ======================\n# 바코드 → 제품명 조회\n# ======================\n# ==========================================\n# 바코드 → 식품안전나라 제품명 조회\n# ==========================================\n# ==========================================\n# 바코드 → 식품안전나라 제품명 조회",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "get_product_by_barcode",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def get_product_by_barcode(barcode):\n    try:\n        # .env에서 인증키 가져오기\n        api_key = os.getenv(\"FOOD_SAFETY_API_KEY\")\n        if not api_key:\n            return jsonify({\n                \"success\": False,\n                \"message\": \"식품안전나라 API 인증키가 없습니다.\"\n            }), 500\n        # ==========================================",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "product_to_ingredient",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def product_to_ingredient():\n    try:\n        data = request.get_json()\n        if not data or not data.get(\"product_name\"):\n            return jsonify({\n                \"success\": False,\n                \"message\": \"상품명이 없습니다.\"\n            }), 400\n        product_name = data[\"product_name\"]\n        response = client.responses.create(",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "korean_recipe_test",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def korean_recipe_test():\n    try:\n        api_key = os.getenv(\"FOOD_SAFETY_API_KEY\")\n        if not api_key:\n            return jsonify({\n                \"success\": False,\n                \"message\": \"식품안전나라 API 인증키가 없습니다.\"\n            }), 500\n        url = (\n            f\"http://openapi.foodsafetykorea.go.kr/api/\"",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "profile",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def profile():\n    return render_template(\"profile.html\")\n@app.route(\"/signup\")\ndef signup():\n    return render_template(\"signup.html\")\n# ======================\n# PROFILE\n# ======================\n@app.route(\"/api/profile\", methods=[\"POST\"])\ndef save_profile():",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "signup",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def signup():\n    return render_template(\"signup.html\")\n# ======================\n# PROFILE\n# ======================\n@app.route(\"/api/profile\", methods=[\"POST\"])\ndef save_profile():\n    try:\n        data = request.get_json()\n        if not data:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "save_profile",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def save_profile():\n    try:\n        data = request.get_json()\n        if not data:\n            return jsonify({\n                \"error\": \"입력 데이터가 없습니다.\"\n            }), 400\n        nickname = str(\n            data.get(\"nickname\", \"\")\n        ).strip()",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "save_onboarding",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def save_onboarding():\n    try:\n        # 현재 로그인한 사용자 확인\n        user_id = get_current_user_id()\n        if not user_id:\n            return jsonify({\n                \"error\": \"로그인한 사용자를 찾을 수 없습니다.\"\n            }), 401\n        data = request.get_json()\n        if not data:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "onboarding",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def onboarding():\n    if not login_required():\n        return redirect(\"/login\")\n    return render_template(\"onboarding.html\")\n@app.route(\"/api/signup\", methods=[\"POST\"])\ndef signup_user():\n    try:\n        data = request.get_json()\n        if not data:\n            return jsonify({",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "signup_user",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def signup_user():\n    try:\n        data = request.get_json()\n        if not data:\n            return jsonify({\n                \"error\": \"입력 데이터가 없습니다.\"\n            }), 400\n        nickname = str(\n            data.get(\"nickname\", \"\")\n        ).strip()",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "passkey_register_options",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def passkey_register_options():\n    try:\n        conn = get_db()\n        user_id = session.get(\"signup_user_id\")\n        if not user_id:\n            return jsonify({\n                \"error\": \"회원가입한 사용자를 찾을 수 없습니다.\"\n            }), 400\n        user = conn.execute(\"\"\"\n            SELECT id, username, nickname",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "passkey_login_options",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def passkey_login_options():\n    try:\n        options = generate_authentication_options(\n            rp_id=\"below-input-systematic-lancaster.trycloudflare.com\",\n            user_verification=UserVerificationRequirement.PREFERRED\n        )\n        # 로그인용 challenge 저장\n        passkey_challenges[\"login\"] = options.challenge\n        return jsonify({\n            \"message\": \"로그인 옵션이 생성되었습니다.\",",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "passkey_login_complete",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def passkey_login_complete():\n    try:\n        data = request.get_json()\n        if not data:\n            return jsonify({\n                \"error\": \"로그인 데이터가 없습니다.\"\n            }), 400\n        # 로그인 challenge 가져오기\n        challenge = passkey_challenges.get(\"login\")\n        if not challenge:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "pin_login",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def pin_login():\n    try:\n        data = request.get_json()\n        pin = str(\n            data.get(\"pin\", \"\")\n        ).strip()\n        user_id = data.get(\"user_id\")\n        if not pin.isdigit() or len(pin) != 6:\n            return jsonify({\n                \"error\": \"PIN은 숫자 6자리여야 합니다.\"",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "logout",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def logout():\n    session.clear()\n    return jsonify({\n        \"message\": \"로그아웃되었습니다.\"\n    }), 200\n@app.route(\"/api/passkey/register/complete\", methods=[\"POST\"])\ndef passkey_register_complete():\n    try:\n        data = request.get_json()\n        if not data:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "passkey_register_complete",
+        "kind": 2,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "def passkey_register_complete():\n    try:\n        data = request.get_json()\n        if not data:\n            return jsonify({\n                \"error\": \"등록 데이터가 없습니다.\"\n            }), 400\n        # 회원가입 중인 사용자 ID\n        user_id = session.get(\"signup_user_id\")\n        if not user_id:",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "client",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "client = OpenAI(\n    api_key=os.getenv(\"OPENAI_API_KEY\")\n)\nSERVER_API_KEY = os.getenv(\"SERVER_API_KEY\", \"dev-key\")\n# ======================\n# Flask\n# ======================\nBASE_DIR = os.path.dirname(os.path.abspath(__file__))\nPROJECT_DIR = os.path.dirname(BASE_DIR)\nFRONTEND_DIR = os.path.join(PROJECT_DIR, \"frontend\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "SERVER_API_KEY",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "SERVER_API_KEY = os.getenv(\"SERVER_API_KEY\", \"dev-key\")\n# ======================\n# Flask\n# ======================\nBASE_DIR = os.path.dirname(os.path.abspath(__file__))\nPROJECT_DIR = os.path.dirname(BASE_DIR)\nFRONTEND_DIR = os.path.join(PROJECT_DIR, \"frontend\")\napp = Flask(\n    __name__,\n    template_folder=os.path.join(FRONTEND_DIR, \"templates\"),",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "BASE_DIR = os.path.dirname(os.path.abspath(__file__))\nPROJECT_DIR = os.path.dirname(BASE_DIR)\nFRONTEND_DIR = os.path.join(PROJECT_DIR, \"frontend\")\napp = Flask(\n    __name__,\n    template_folder=os.path.join(FRONTEND_DIR, \"templates\"),\n    static_folder=os.path.join(FRONTEND_DIR, \"static\"),\n    static_url_path=\"/static\"\n)\napp.secret_key = \"algomeokja-secret-key\"",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "PROJECT_DIR",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "PROJECT_DIR = os.path.dirname(BASE_DIR)\nFRONTEND_DIR = os.path.join(PROJECT_DIR, \"frontend\")\napp = Flask(\n    __name__,\n    template_folder=os.path.join(FRONTEND_DIR, \"templates\"),\n    static_folder=os.path.join(FRONTEND_DIR, \"static\"),\n    static_url_path=\"/static\"\n)\napp.secret_key = \"algomeokja-secret-key\"\npasskey_challenges = {}",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "FRONTEND_DIR",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "FRONTEND_DIR = os.path.join(PROJECT_DIR, \"frontend\")\napp = Flask(\n    __name__,\n    template_folder=os.path.join(FRONTEND_DIR, \"templates\"),\n    static_folder=os.path.join(FRONTEND_DIR, \"static\"),\n    static_url_path=\"/static\"\n)\napp.secret_key = \"algomeokja-secret-key\"\npasskey_challenges = {}\nCORS(app)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "app = Flask(\n    __name__,\n    template_folder=os.path.join(FRONTEND_DIR, \"templates\"),\n    static_folder=os.path.join(FRONTEND_DIR, \"static\"),\n    static_url_path=\"/static\"\n)\napp.secret_key = \"algomeokja-secret-key\"\npasskey_challenges = {}\nCORS(app)\nDB_PATH = os.path.join(BASE_DIR, \"fridge.db\")",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "app.secret_key",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "app.secret_key = \"algomeokja-secret-key\"\npasskey_challenges = {}\nCORS(app)\nDB_PATH = os.path.join(BASE_DIR, \"fridge.db\")\nprint(\"실제 DB 경로:\", DB_PATH)\n# ======================\n# DB\n# ======================\ndef get_db():\n    conn = sqlite3.connect(DB_PATH)",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "passkey_challenges",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "passkey_challenges = {}\nCORS(app)\nDB_PATH = os.path.join(BASE_DIR, \"fridge.db\")\nprint(\"실제 DB 경로:\", DB_PATH)\n# ======================\n# DB\n# ======================\ndef get_db():\n    conn = sqlite3.connect(DB_PATH)\n    conn.row_factory = sqlite3.Row",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "DB_PATH = os.path.join(BASE_DIR, \"fridge.db\")\nprint(\"실제 DB 경로:\", DB_PATH)\n# ======================\n# DB\n# ======================\ndef get_db():\n    conn = sqlite3.connect(DB_PATH)\n    conn.row_factory = sqlite3.Row\n    return conn\ndef init_db():",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "INGREDIENT_KO",
+        "kind": 5,
+        "importPath": "backend.app",
+        "description": "backend.app",
+        "peekOfCode": "INGREDIENT_KO = {\n    # =========================\n    # 계란 / 유제품\n    # =========================\n    \"egg\": \"계란\",\n    \"eggs\": \"계란\",\n    \"egg yolk\": \"계란\",\n    \"egg yolks\": \"계란\",\n    \"milk\": \"우유\",\n    \"cheese\": \"치즈\",",
+        "detail": "backend.app",
+        "documentation": {}
+    },
+    {
+        "label": "clean_text",
+        "kind": 2,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "def clean_text(text):\n    if not text:\n        return \"\"\n    text = str(text).lower()\n    # 괄호 안 내용 제거\n    text = re.sub(r\"\\([^)]*\\)\", \" \", text)\n    # 여러 공백 정리\n    text = re.sub(r\"\\s+\", \" \", text)\n    return text.strip()\n# =========================================================",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "keyword_score",
+        "kind": 2,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "def keyword_score(text, keywords):\n    score = 0\n    for keyword, weight in keywords:\n        if keyword in text:\n            score += weight\n    return score\n# =========================================================\n# 1. 분식\n# =========================================================\nSNACK_STRONG = [",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "old_category_score",
+        "kind": 2,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "def old_category_score(old_category, scores):\n    if old_category == \"반찬\":\n        scores[\"반찬\"] += 8\n    elif old_category == \"밥\":\n        scores[\"밥\"] += 10\n    elif old_category == \"국&찌개\":\n        scores[\"국/찌개\"] += 12\n    return scores\n# =========================================================\n# 레시피 분류",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "classify_recipe",
+        "kind": 2,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "def classify_recipe(recipe):\n    name = clean_text(\n        recipe.get(\"name\", \"\")\n    )\n    ingredients = clean_text(\n        recipe.get(\"ingredients_raw\", \"\")\n    )\n    old_category = clean_text(\n        recipe.get(\"category\", \"\")\n    )",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "INPUT_FILE",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "INPUT_FILE = \"recipes_korean_api.json\"\nOUTPUT_FILE = \"recipes_korean_categorized.json\"\n# =========================================================\n# 데이터 불러오기\n# =========================================================\nwith open(\n    INPUT_FILE,\n    \"r\",\n    encoding=\"utf-8\"\n) as f:",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "OUTPUT_FILE",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "OUTPUT_FILE = \"recipes_korean_categorized.json\"\n# =========================================================\n# 데이터 불러오기\n# =========================================================\nwith open(\n    INPUT_FILE,\n    \"r\",\n    encoding=\"utf-8\"\n) as f:\n    recipes = json.load(f)",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "SNACK_STRONG",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "SNACK_STRONG = [\n    (\"떡볶이\", 30),\n    (\"라볶이\", 30),\n    (\"김밥\", 30),\n    (\"순대\", 30),\n    (\"떡꼬치\", 30),\n    (\"김말이\", 25),\n    (\"어묵꼬치\", 25),\n    (\"떡강정\", 20),\n    (\"떡튀김\", 20),",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "NOODLE_STRONG",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "NOODLE_STRONG = [\n    (\"국수\", 30),\n    (\"칼국수\", 30),\n    (\"냉면\", 30),\n    (\"우동\", 30),\n    (\"쫄면\", 30),\n    (\"비빔면\", 30),\n    (\"파스타\", 30),\n    (\"스파게티\", 30),\n    (\"소면\", 25),",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "SOUP_STRONG",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "SOUP_STRONG = [\n    (\"찌개\", 35),\n    (\"전골\", 35),\n    (\"국\", 30),\n    (\"탕\", 30),\n    (\"육개장\", 35),\n    (\"김치찌개\", 35),\n    (\"된장찌개\", 35),\n    (\"순두부찌개\", 35),\n    (\"부대찌개\", 35),",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "RICE_STRONG",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "RICE_STRONG = [\n    (\"비빔밥\", 35),\n    (\"볶음밥\", 35),\n    (\"덮밥\", 35),\n    (\"주먹밥\", 35),\n    (\"김치밥\", 35),\n    (\"오므라이스\", 35),\n    (\"리조또\", 35),\n    (\"필라프\", 35),\n    (\"초밥\", 35),",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "SEAFOOD_NAME",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "SEAFOOD_NAME = [\n    (\"오징어\", 30),\n    (\"문어\", 30),\n    (\"낙지\", 30),\n    (\"주꾸미\", 30),\n    (\"새우\", 30),\n    (\"꽃게\", 30),\n    (\"게살\", 30),\n    (\"대게\", 30),\n    (\"굴\", 30),",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "MEAT_NAME",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "MEAT_NAME = [\n    (\"돼지고기\", 30),\n    (\"소고기\", 30),\n    (\"쇠고기\", 30),\n    (\"닭고기\", 30),\n    (\"양고기\", 30),\n    (\"삼겹살\", 35),\n    (\"목살\", 35),\n    (\"불고기\", 35),\n    (\"제육\", 35),",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "SIDE_DISH_STRONG",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "SIDE_DISH_STRONG = [\n    (\"무침\", 30),\n    (\"나물\", 30),\n    (\"조림\", 30),\n    (\"장조림\", 35),\n    (\"장아찌\", 35),\n    (\"겉절이\", 35),\n    (\"김치\", 25),\n    (\"소박이\", 30),\n    (\"볶음\", 20),",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "DESSERT_STRONG",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "DESSERT_STRONG = [\n    (\"케이크\", 35),\n    (\"쿠키\", 35),\n    (\"머핀\", 35),\n    (\"타르트\", 35),\n    (\"푸딩\", 35),\n    (\"젤리\", 35),\n    (\"아이스크림\", 35),\n    (\"빙수\", 35),\n    (\"약과\", 35),",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "OTHER_NAME",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "OTHER_NAME = [\n    (\"샌드위치\", 30),\n    (\"브런치\", 25),\n    (\"이유식\", 30),\n    (\"크로켓\", 25),\n    (\"포카치아\", 25),\n]\n# =========================================================\n# 기존 category를 참고\n# =========================================================",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "categorized_recipes",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "categorized_recipes = []\nfor recipe in recipes:\n    new_recipe = dict(recipe)\n    new_category = classify_recipe(\n        recipe\n    )\n    new_recipe[\"category\"] = new_category\n    categorized_recipes.append(\n        new_recipe\n    )",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "counter",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "counter = Counter(\n    recipe[\"category\"]\n    for recipe in categorized_recipes\n)\nprint()\nprint(\"=\" * 50)\nprint(\"레시피 자동 분류 완료\")\nprint(\"=\" * 50)\nprint()\nprint(",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "categories",
+        "kind": 5,
+        "importPath": "backend.categorize_korean_recipes",
+        "description": "backend.categorize_korean_recipes",
+        "peekOfCode": "categories = [\n    \"반찬\",\n    \"고기\",\n    \"해산물\",\n    \"디저트\",\n    \"밥\",\n    \"국/찌개\",\n    \"면\",\n    \"분식\",\n    \"기타\"",
+        "detail": "backend.categorize_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "check_recipe",
+        "kind": 2,
+        "importPath": "backend.check_categories",
+        "description": "backend.check_categories",
+        "peekOfCode": "def check_recipe(recipe):\n    name = str(\n        recipe.get(\"name\", \"\")\n    ).lower()\n    category = recipe.get(\n        \"category\",\n        \"\"\n    )\n    old_category = str(\n        recipe.get(\"category_original\", \"\")",
+        "detail": "backend.check_categories",
+        "documentation": {}
+    },
+    {
+        "label": "INPUT_FILE",
+        "kind": 5,
+        "importPath": "backend.check_categories",
+        "description": "backend.check_categories",
+        "peekOfCode": "INPUT_FILE = \"recipes_korean_categorized.json\"\n# =========================================================\n# 데이터 불러오기\n# =========================================================\nwith open(\n    INPUT_FILE,\n    \"r\",\n    encoding=\"utf-8\"\n) as f:\n    recipes = json.load(f)",
+        "detail": "backend.check_categories",
+        "documentation": {}
+    },
+    {
+        "label": "suspicious_recipes",
+        "kind": 5,
+        "importPath": "backend.check_categories",
+        "description": "backend.check_categories",
+        "peekOfCode": "suspicious_recipes = []\nfor recipe in recipes:\n    problems = check_recipe(recipe)\n    if problems:\n        suspicious_recipes.append({\n            \"name\": recipe.get(\"name\", \"\"),\n            \"category\": recipe.get(\"category\", \"\"),\n            \"problems\": problems\n        })\n# =========================================================",
+        "detail": "backend.check_categories",
+        "documentation": {}
+    },
+    {
+        "label": "URL",
+        "kind": 5,
+        "importPath": "backend.fetch_tomato",
+        "description": "backend.fetch_tomato",
+        "peekOfCode": "URL = \"https://www.themealdb.com/api/json/v1/1/filter.php?i=pasta\"\nresponse = requests.get(URL, timeout=10)\nresponse.raise_for_status()\ndata = response.json()\nmeals = data.get(\"meals\") or []\n# 처음 10개만\nmeals = meals[:200]\nrecipes = []\nfor meal in meals:\n    meal_id = meal[\"idMeal\"]",
+        "detail": "backend.fetch_tomato",
+        "documentation": {}
+    },
+    {
+        "label": "response",
+        "kind": 5,
+        "importPath": "backend.fetch_tomato",
+        "description": "backend.fetch_tomato",
+        "peekOfCode": "response = requests.get(URL, timeout=10)\nresponse.raise_for_status()\ndata = response.json()\nmeals = data.get(\"meals\") or []\n# 처음 10개만\nmeals = meals[:200]\nrecipes = []\nfor meal in meals:\n    meal_id = meal[\"idMeal\"]\n    # 상세 정보 가져오기",
+        "detail": "backend.fetch_tomato",
+        "documentation": {}
+    },
+    {
+        "label": "data",
+        "kind": 5,
+        "importPath": "backend.fetch_tomato",
+        "description": "backend.fetch_tomato",
+        "peekOfCode": "data = response.json()\nmeals = data.get(\"meals\") or []\n# 처음 10개만\nmeals = meals[:200]\nrecipes = []\nfor meal in meals:\n    meal_id = meal[\"idMeal\"]\n    # 상세 정보 가져오기\n    detail_url = (\n        \"https://www.themealdb.com/api/json/v1/1/lookup.php\"",
+        "detail": "backend.fetch_tomato",
+        "documentation": {}
+    },
+    {
+        "label": "meals",
+        "kind": 5,
+        "importPath": "backend.fetch_tomato",
+        "description": "backend.fetch_tomato",
+        "peekOfCode": "meals = data.get(\"meals\") or []\n# 처음 10개만\nmeals = meals[:200]\nrecipes = []\nfor meal in meals:\n    meal_id = meal[\"idMeal\"]\n    # 상세 정보 가져오기\n    detail_url = (\n        \"https://www.themealdb.com/api/json/v1/1/lookup.php\"\n        f\"?i={meal_id}\"",
+        "detail": "backend.fetch_tomato",
+        "documentation": {}
+    },
+    {
+        "label": "meals",
+        "kind": 5,
+        "importPath": "backend.fetch_tomato",
+        "description": "backend.fetch_tomato",
+        "peekOfCode": "meals = meals[:200]\nrecipes = []\nfor meal in meals:\n    meal_id = meal[\"idMeal\"]\n    # 상세 정보 가져오기\n    detail_url = (\n        \"https://www.themealdb.com/api/json/v1/1/lookup.php\"\n        f\"?i={meal_id}\"\n    )\n    detail_response = requests.get(",
+        "detail": "backend.fetch_tomato",
+        "documentation": {}
+    },
+    {
+        "label": "recipes",
+        "kind": 5,
+        "importPath": "backend.fetch_tomato",
+        "description": "backend.fetch_tomato",
+        "peekOfCode": "recipes = []\nfor meal in meals:\n    meal_id = meal[\"idMeal\"]\n    # 상세 정보 가져오기\n    detail_url = (\n        \"https://www.themealdb.com/api/json/v1/1/lookup.php\"\n        f\"?i={meal_id}\"\n    )\n    detail_response = requests.get(\n        detail_url,",
+        "detail": "backend.fetch_tomato",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "backend.fetch_tomato",
+        "description": "backend.fetch_tomato",
+        "peekOfCode": "BASE_DIR = os.path.dirname(\n    os.path.abspath(__file__)\n)\nFILE = os.path.join(\n    BASE_DIR,\n    \"recipes_external.json\"\n)\n# 기존 데이터 읽기\nif os.path.exists(FILE):\n    with open(",
+        "detail": "backend.fetch_tomato",
+        "documentation": {}
+    },
+    {
+        "label": "FILE",
+        "kind": 5,
+        "importPath": "backend.fetch_tomato",
+        "description": "backend.fetch_tomato",
+        "peekOfCode": "FILE = os.path.join(\n    BASE_DIR,\n    \"recipes_external.json\"\n)\n# 기존 데이터 읽기\nif os.path.exists(FILE):\n    with open(\n        FILE,\n        \"r\",\n        encoding=\"utf-8\"",
+        "detail": "backend.fetch_tomato",
+        "documentation": {}
+    },
+    {
+        "label": "existing_names",
+        "kind": 5,
+        "importPath": "backend.fetch_tomato",
+        "description": "backend.fetch_tomato",
+        "peekOfCode": "existing_names = {\n    recipe.get(\"name\", \"\").strip().lower()\n    for recipe in existing\n}\nadded = 0\nfor recipe in recipes:\n    name = recipe.get(\n        \"name\",\n        \"\"\n    ).strip().lower()",
+        "detail": "backend.fetch_tomato",
+        "documentation": {}
+    },
+    {
+        "label": "added",
+        "kind": 5,
+        "importPath": "backend.fetch_tomato",
+        "description": "backend.fetch_tomato",
+        "peekOfCode": "added = 0\nfor recipe in recipes:\n    name = recipe.get(\n        \"name\",\n        \"\"\n    ).strip().lower()\n    if not name:\n        continue\n    if name in existing_names:\n        continue",
+        "detail": "backend.fetch_tomato",
+        "documentation": {}
+    },
+    {
+        "label": "get_recipes",
+        "kind": 2,
+        "importPath": "backend.get_korean_recipes",
+        "description": "backend.get_korean_recipes",
+        "peekOfCode": "def get_recipes(start, end):\n    url = (\n        f\"http://openapi.foodsafetykorea.go.kr/api/\"\n        f\"{API_KEY}/COOKRCP01/json/{start}/{end}\"\n    )\n    print()\n    print(f\"📡 레시피 {start} ~ {end} 요청 중...\")\n    response = requests.get(\n        url,\n        timeout=30",
+        "detail": "backend.get_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "API_KEY",
+        "kind": 5,
+        "importPath": "backend.get_korean_recipes",
+        "description": "backend.get_korean_recipes",
+        "peekOfCode": "API_KEY = os.getenv(\"FOOD_SAFETY_API_KEY\")\nif not API_KEY:\n    print(\"❌ FOOD_SAFETY_API_KEY가 없습니다.\")\n    exit()\n# ==========================================\n# 설정\n# ==========================================\nTOTAL_COUNT = 1156\nBATCH_SIZE = 1000\nall_rows = []",
+        "detail": "backend.get_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "TOTAL_COUNT",
+        "kind": 5,
+        "importPath": "backend.get_korean_recipes",
+        "description": "backend.get_korean_recipes",
+        "peekOfCode": "TOTAL_COUNT = 1156\nBATCH_SIZE = 1000\nall_rows = []\n# ==========================================\n# API에서 레시피 가져오기\n# ==========================================\ndef get_recipes(start, end):\n    url = (\n        f\"http://openapi.foodsafetykorea.go.kr/api/\"\n        f\"{API_KEY}/COOKRCP01/json/{start}/{end}\"",
+        "detail": "backend.get_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "BATCH_SIZE",
+        "kind": 5,
+        "importPath": "backend.get_korean_recipes",
+        "description": "backend.get_korean_recipes",
+        "peekOfCode": "BATCH_SIZE = 1000\nall_rows = []\n# ==========================================\n# API에서 레시피 가져오기\n# ==========================================\ndef get_recipes(start, end):\n    url = (\n        f\"http://openapi.foodsafetykorea.go.kr/api/\"\n        f\"{API_KEY}/COOKRCP01/json/{start}/{end}\"\n    )",
+        "detail": "backend.get_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "all_rows",
+        "kind": 5,
+        "importPath": "backend.get_korean_recipes",
+        "description": "backend.get_korean_recipes",
+        "peekOfCode": "all_rows = []\n# ==========================================\n# API에서 레시피 가져오기\n# ==========================================\ndef get_recipes(start, end):\n    url = (\n        f\"http://openapi.foodsafetykorea.go.kr/api/\"\n        f\"{API_KEY}/COOKRCP01/json/{start}/{end}\"\n    )\n    print()",
+        "detail": "backend.get_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "rows",
+        "kind": 5,
+        "importPath": "backend.get_korean_recipes",
+        "description": "backend.get_korean_recipes",
+        "peekOfCode": "rows = get_recipes(\n    1,\n    1000\n)\nall_rows.extend(rows)\n# ==========================================\n# 1001 ~ 1156\n# ==========================================\nrows = get_recipes(\n    1001,",
+        "detail": "backend.get_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "rows",
+        "kind": 5,
+        "importPath": "backend.get_korean_recipes",
+        "description": "backend.get_korean_recipes",
+        "peekOfCode": "rows = get_recipes(\n    1001,\n    TOTAL_COUNT\n)\nall_rows.extend(rows)\nprint()\nprint(\"===================================\")\nprint(\"🍚 전체 가져오기 완료\")\nprint(\"📦 총 가져온 레시피:\", len(all_rows))\nprint(\"===================================\")",
+        "detail": "backend.get_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "recipes",
+        "kind": 5,
+        "importPath": "backend.get_korean_recipes",
+        "description": "backend.get_korean_recipes",
+        "peekOfCode": "recipes = []\nfor row in all_rows:\n    recipe_name = (\n        row.get(\"RCP_NM\") or \"\"\n    ).strip()\n    if not recipe_name:\n        continue\n    recipe = {\n        \"name\": recipe_name,\n        \"category\": (",
+        "detail": "backend.get_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "unique_recipes",
+        "kind": 5,
+        "importPath": "backend.get_korean_recipes",
+        "description": "backend.get_korean_recipes",
+        "peekOfCode": "unique_recipes = {}\nfor recipe in recipes:\n    name = recipe[\"name\"].strip()\n    if name not in unique_recipes:\n        unique_recipes[name] = recipe\nrecipes = list(\n    unique_recipes.values()\n)\n# ==========================================\n# JSON 저장",
+        "detail": "backend.get_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "recipes",
+        "kind": 5,
+        "importPath": "backend.get_korean_recipes",
+        "description": "backend.get_korean_recipes",
+        "peekOfCode": "recipes = list(\n    unique_recipes.values()\n)\n# ==========================================\n# JSON 저장\n# ==========================================\noutput_file = \"recipes_korean_api.json\"\nwith open(\n    output_file,\n    \"w\",",
+        "detail": "backend.get_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "output_file",
+        "kind": 5,
+        "importPath": "backend.get_korean_recipes",
+        "description": "backend.get_korean_recipes",
+        "peekOfCode": "output_file = \"recipes_korean_api.json\"\nwith open(\n    output_file,\n    \"w\",\n    encoding=\"utf-8\"\n) as f:\n    json.dump(\n        recipes,\n        f,\n        ensure_ascii=False,",
+        "detail": "backend.get_korean_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "load_json",
+        "kind": 2,
+        "importPath": "backend.merge_recipes",
+        "description": "backend.merge_recipes",
+        "peekOfCode": "def load_json(filename):\n    try:\n        with open(\n            filename,\n            \"r\",\n            encoding=\"utf-8\"\n        ) as f:\n            return json.load(f)\n    except FileNotFoundError:\n        print(f\"❌ 파일을 찾을 수 없습니다: {filename}\")",
+        "detail": "backend.merge_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "normalize_name",
+        "kind": 2,
+        "importPath": "backend.merge_recipes",
+        "description": "backend.merge_recipes",
+        "peekOfCode": "def normalize_name(name):\n    if not name:\n        return \"\"\n    return (\n        name\n        .strip()\n        .lower()\n        .replace(\" \", \"\")\n    )\n# ==========================================",
+        "detail": "backend.merge_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "local_recipes",
+        "kind": 5,
+        "importPath": "backend.merge_recipes",
+        "description": "backend.merge_recipes",
+        "peekOfCode": "local_recipes = load_json(\n    \"recipes.json\"\n)\nprint(\n    f\"🇰🇷 기존 recipes.json: {len(local_recipes)}개\"\n)\n# ==========================================\n# 2. 식품안전나라 한국 레시피\n# ==========================================\nkorean_api_recipes = load_json(",
+        "detail": "backend.merge_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "korean_api_recipes",
+        "kind": 5,
+        "importPath": "backend.merge_recipes",
+        "description": "backend.merge_recipes",
+        "peekOfCode": "korean_api_recipes = load_json(\n    \"recipes_korean_categorized.json\"\n)\nprint(\n    f\"🍚 분류된 한국 레시피: \"\n    f\"{len(korean_api_recipes)}개\"\n)\n# ==========================================\n# 3. 해외 레시피\n# ==========================================",
+        "detail": "backend.merge_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "external_recipes",
+        "kind": 5,
+        "importPath": "backend.merge_recipes",
+        "description": "backend.merge_recipes",
+        "peekOfCode": "external_recipes = load_json(\n    \"recipes_external.json\"\n)\nprint(\n    f\"🌎 해외 레시피: \"\n    f\"{len(external_recipes)}개\"\n)\nfor recipe in external_recipes:\n    recipe[\"cuisine\"] = \"foreign\"\n# ==========================================",
+        "detail": "backend.merge_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "all_recipes",
+        "kind": 5,
+        "importPath": "backend.merge_recipes",
+        "description": "backend.merge_recipes",
+        "peekOfCode": "all_recipes = []\nall_recipes.extend(\n    local_recipes\n)\nall_recipes.extend(\n    korean_api_recipes\n)\nall_recipes.extend(\n    external_recipes\n)",
+        "detail": "backend.merge_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "unique_recipes",
+        "kind": 5,
+        "importPath": "backend.merge_recipes",
+        "description": "backend.merge_recipes",
+        "peekOfCode": "unique_recipes = {}\nfor recipe in all_recipes:\n    name = recipe.get(\n        \"name\",\n        \"\"\n    ).strip()\n    if not name:\n        continue\n    key = normalize_name(name)\n    # 같은 이름이면 먼저 들어온 레시피 유지",
+        "detail": "backend.merge_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "final_recipes",
+        "kind": 5,
+        "importPath": "backend.merge_recipes",
+        "description": "backend.merge_recipes",
+        "peekOfCode": "final_recipes = list(\n    unique_recipes.values()\n)\n# ==========================================\n# 최종 파일 저장\n# ==========================================\noutput_file = \"recipes_all.json\"\nwith open(\n    output_file,\n    \"w\",",
+        "detail": "backend.merge_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "output_file",
+        "kind": 5,
+        "importPath": "backend.merge_recipes",
+        "description": "backend.merge_recipes",
+        "peekOfCode": "output_file = \"recipes_all.json\"\nwith open(\n    output_file,\n    \"w\",\n    encoding=\"utf-8\"\n) as f:\n    json.dump(\n        final_recipes,\n        f,\n        ensure_ascii=False,",
+        "detail": "backend.merge_recipes",
+        "documentation": {}
+    },
+    {
+        "label": "handle_new_rx_page",
+        "kind": 2,
+        "importPath": "fridge_project.ios.Flutter.ephemeral.flutter_lldb_helper",
+        "description": "fridge_project.ios.Flutter.ephemeral.flutter_lldb_helper",
+        "peekOfCode": "def handle_new_rx_page(frame: lldb.SBFrame, bp_loc, extra_args, intern_dict):\n    \"\"\"Intercept NOTIFY_DEBUGGER_ABOUT_RX_PAGES and touch the pages.\"\"\"\n    base = frame.register[\"x0\"].GetValueAsAddress()\n    page_len = frame.register[\"x1\"].GetValueAsUnsigned()\n    # Note: NOTIFY_DEBUGGER_ABOUT_RX_PAGES will check contents of the\n    # first page to see if handled it correctly. This makes diagnosing\n    # misconfiguration (e.g. missing breakpoint) easier.\n    data = bytearray(page_len)\n    data[0:8] = b'IHELPED!'\n    error = lldb.SBError()",
+        "detail": "fridge_project.ios.Flutter.ephemeral.flutter_lldb_helper",
+        "documentation": {}
+    }
+]

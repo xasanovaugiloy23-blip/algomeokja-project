@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>알고먹자 로그인</title>
+
+    <style>
+
+        /* =====================================================
+           기본 설정 (#FF8811 오렌지 테마)
+        ===================================================== */
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+
+            font-family:
+                Arial,
+                "Noto Sans KR",
+                sans-serif;
+
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background:
+                radial-gradient(
+                    circle at 20% 20%,
+                    rgba(255, 136, 17, 0.14),
+                    transparent 35%
+                ),
+                radial-gradient(
+                    circle at 80% 80%,
+                    rgba(255, 248, 207, 0.5),
+                    transparent 35%
+                ),
+                #F8F5EC;
+
+            overflow: hidden;
+
+            position: relative;
+        }
+
+
+        /* =====================================================
+           배경 장식
+        ===================================================== */
+
+        @keyframes floatBackground {
+
+            0%,
+            100% {
+                transform: translate(0, 0);
+            }
+
+            50% {
+                transform: translate(20px, -20px);
+            }
+
+        }
+
+
+        /* =====================================================
+           로그인 카드
+        ===================================================== */
+
+        .login-container {
+
+            position: relative;
+
+            z-index: 5;
+
+            width: 90%;
+            max-width: 430px;
+
+            padding: 48px 36px 38px;
+
+            background:
+                rgba(255,255,255,0.88);
+
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+
+            border-radius: 30px;
+
+            border: 1px solid rgba(255,255,255,0.8);
+
+            box-shadow:
+                0 25px 70px rgba(255, 136, 17, 0.14),
+                0 8px 25px rgba(0,0,0,0.04);
+
+            text-align: center;
+
+            animation: cardAppear 0.8s ease;
+
+        }
+
+
+        @keyframes cardAppear {
+
+            from {
+                opacity: 0;
+                transform: translateY(25px) scale(0.96);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+
+        }
+
+
+        /* =====================================================
+           로고 영역
+        ===================================================== */
+
+        .logo-wrapper {
+
+            display: flex;
+
+            justify-content: center;
+            align-items: center;
+
+            margin-bottom: 18px;
+
+        }
+
+
+        .logo {
+
+            position: relative;
+
+            width: 92px;
+            height: 92px;
+
+            border-radius: 27px;
+
+            display: flex;
+
+            justify-content: center;
+            align-items: center;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #FF8811,
+                    #E07000
+                );
+
+            box-shadow:
+                0 15px 30px rgba(255,136,17,0.28);
+
+            transition:
+                transform 0.45s cubic-bezier(.2,.8,.2,1),
+                box-shadow 0.45s ease;
+
+            cursor: pointer;
+
+        }
+
+
+        /* 마우스를 올리면 로고가 살아남 */
+
+        .logo:hover {
+
+            transform:
+                translateY(-8px)
+                rotate(-4deg)
+                scale(1.08);
+
+            box-shadow:
+                0 20px 45px rgba(255,136,17,0.38),
+                0 0 0 8px rgba(255,136,17,0.1);
+
+        }
+
+
+        /* =====================================================
+           냉장고 모양
+        ===================================================== */
+
+        .fridge {
+
+            width: 45px;
+            height: 57px;
+
+            border-radius: 9px;
+
+            background: white;
+
+            position: relative;
+
+            box-shadow:
+                0 4px 12px rgba(0,0,0,0.12);
+
+            transition: transform 0.4s ease;
+
+        }
+
+
+        .logo:hover .fridge {
+
+            transform: scale(1.05);
+
+        }
+
+
+        /* 냉장고 가운데 선 */
+
+        .fridge::before {
+
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+
+            top: 31px;
+
+            width: 100%;
+
+            height: 2px;
+
+            background: #E2DDD5;
+
+        }
+
+
+        /* 냉장고 손잡이 */
+
+        .fridge::after {
+
+            content: "";
+
+            position: absolute;
+
+            right: 6px;
+
+            top: 11px;
+
+            width: 3px;
+
+            height: 14px;
+
+            border-radius: 3px;
+
+            background: #FF8811;
+
+        }
+
+
+        /* =====================================================
+           잎사귀
+        ===================================================== */
+
+        .leaf {
+
+            position: absolute;
+
+            width: 22px;
+            height: 13px;
+
+            background: #FFF8CF;
+
+            border-radius: 100% 0 100% 0;
+
+            transform:
+                rotate(-35deg);
+
+            right: 9px;
+            top: 13px;
+
+            transition:
+                transform 0.5s ease,
+                background 0.5s ease;
+
+        }
+
+
+        .logo:hover .leaf {
+
+            transform:
+                rotate(15deg)
+                scale(1.15);
+
+            background: #FFFFFF;
+
+        }
+
+
+        /* 잎사귀 줄기 */
+
+        .leaf::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 13px;
+            height: 2px;
+
+            background: #E5D8A3;
+
+            left: -6px;
+            bottom: -4px;
+
+            transform: rotate(25deg);
+
+            border-radius: 3px;
+
+        }
+
+
+        /* =====================================================
+           AI 반짝이
+        ===================================================== */
+
+        .sparkle {
+
+            position: absolute;
+
+            width: 7px;
+            height: 7px;
+
+            background: #FFF8CF;
+
+            border-radius: 50%;
+
+            top: 9px;
+            left: 10px;
+
+            box-shadow:
+                0 0 12px rgba(255,248,207,0.9);
+
+            animation:
+                sparkleAnimation 2s ease-in-out infinite;
+
+        }
+
+
+        @keyframes sparkleAnimation {
+
+            0%,
+            100% {
+
+                transform:
+                    scale(0.7);
+
+                opacity: 0.5;
+
+            }
+
+            50% {
+
+                transform:
+                    scale(1.4);
+
+                opacity: 1;
+
+            }
+
+        }
+
+
+        /* =====================================================
+           브랜드 이름
+        ===================================================== */
+
+        h1 {
+
+            font-size: 30px;
+
+            font-weight: 800;
+
+            letter-spacing: -1.5px;
+
+            margin-bottom: 9px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #FF8811,
+                    #E07000,
+                    #E5D8A3
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+        }
+
+
+        .description {
+
+            color: #767676;
+
+            font-size: 14px;
+
+            line-height: 1.6;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        /* =====================================================
+           버튼 공통
+        ===================================================== */
+
+        .login-button {
+
+            position: relative;
+
+            width: 100%;
+
+            height: 55px;
+
+            border: none;
+
+            border-radius: 15px;
+
+            font-size: 15px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            overflow: hidden;
+
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+
+        }
+
+
+        .login-button:hover {
+
+            transform: translateY(-3px);
+
+        }
+
+
+        .login-button:active {
+
+            transform:
+                translateY(0)
+                scale(0.98);
+
+        }
+
+
+        /* =====================================================
+           Face ID 버튼
+        ===================================================== */
+
+        .passkey-button {
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #FF8811,
+                    #E07000
+                );
+
+            box-shadow:
+                0 10px 22px rgba(255,136,17,0.3);
+
+            margin-bottom: 13px;
+
+        }
+
+
+        .passkey-button:hover {
+
+            box-shadow:
+                0 15px 30px rgba(255,136,17,0.42);
+
+        }
+
+
+        /* 버튼 빛 효과 */
+
+        .passkey-button::before {
+
+            content: "";
+
+            position: absolute;
+
+            top: 0;
+            left: -120%;
+
+            width: 70%;
+            height: 100%;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    transparent,
+                    rgba(255,255,255,0.3),
+                    transparent
+                );
+
+            transform: skewX(-20deg);
+
+            transition: left 0.6s ease;
+
+        }
+
+
+        .passkey-button:hover::before {
+
+            left: 130%;
+
+        }
+
+
+        /* =====================================================
+           PIN 버튼
+        ===================================================== */
+
+        .pin-button {
+
+            background: white;
+
+            color: #1E1E1E;
+
+            border: 1.5px solid #E2DDD5;
+
+            box-shadow:
+                0 5px 15px rgba(0,0,0,0.04);
+
+        }
+
+
+        .pin-button:hover {
+
+            border-color: #FF8811;
+
+            color: #FF8811;
+
+            box-shadow:
+                0 10px 25px rgba(255,136,17,0.18);
+
+        }
+
+
+        /* =====================================================
+           아이콘
+        ===================================================== */
+
+        .button-icon {
+
+            display: inline-flex;
+
+            margin-right: 7px;
+
+            font-size: 17px;
+
+            vertical-align: -2px;
+
+        }
+
+
+        /* =====================================================
+           회원가입
+        ===================================================== */
+
+        .signup-link {
+
+            margin-top: 25px;
+
+            padding-top: 22px;
+
+            border-top: 1px solid #E2DDD5;
+
+            text-align: center;
+
+            font-size: 13px;
+
+            color: #767676;
+
+        }
+
+
+        .signup-link a {
+
+            margin-left: 5px;
+
+            color: #FF8811;
+
+            font-weight: 700;
+
+            text-decoration: none;
+
+            transition:
+                color 0.2s ease;
+
+        }
+
+
+        .signup-link a:hover {
+
+            color: #E07000;
+
+        }
+
+
+        /* =====================================================
+           메시지
+        ===================================================== */
+
+        .message {
+
+            margin-top: 15px;
+
+            color: #767676;
+
+            font-size: 13px;
+
+        }
+
+
+        /* =====================================================
+           하단 브랜드 문구
+        ===================================================== */
+
+        .brand-caption {
+
+            margin-top: 25px;
+
+            font-size: 11px;
+
+            letter-spacing: 1.5px;
+
+            color: #A1A7A1;
+
+        }
+
+
+        /* =====================================================
+           모바일
+        ===================================================== */
+
+        @media (max-width: 480px) {
+
+            .login-container {
+
+                padding:
+                    40px 25px 32px;
+
+                border-radius: 25px;
+
+            }
+
+            .logo {
+
+                width: 82px;
+                height: 82px;
+
+            }
+
+            h1 {
+
+                font-size: 27px;
+
+            }
+
+        }
+        /* =====================================================
+        알고먹자 - 떠다니는 식재료 배경
+        ===================================================== */
+
+        .food-background {
+
+            position: fixed;
+
+            inset: 0;
+
+            overflow: hidden;
+
+            z-index: 0;
+
+            pointer-events: none;
+
+        }
+
+
+        /* 각각의 식재료 */
+
+        .food {
+
+            position: absolute;
+
+            font-size: 70px;
+
+            opacity: 0.12;
+
+            filter: blur(0.5px);
+
+            user-select: none;
+
+            animation:
+                foodFloat 12s ease-in-out infinite;
+
+        }
+
+
+        /* 위치 */
+
+        .food1 {
+            left: 5%;
+            top: 12%;
+            animation-duration: 11s;
+        }
+
+        .food2 {
+            left: 18%;
+            bottom: 8%;
+            animation-duration: 15s;
+        }
+
+        .food3 {
+            left: 78%;
+            top: 12%;
+            animation-duration: 13s;
+        }
+
+        .food4 {
+            left: 87%;
+            bottom: 20%;
+            animation-duration: 16s;
+        }
+
+        .food5 {
+            left: 7%;
+            top: 65%;
+            animation-duration: 14s;
+        }
+
+        .food6 {
+            left: 90%;
+            top: 48%;
+            animation-duration: 12s;
+        }
+
+        .food7 {
+            left: 28%;
+            top: 5%;
+            animation-duration: 17s;
+        }
+
+        .food8 {
+            left: 70%;
+            bottom: 5%;
+            animation-duration: 14s;
+        }
+
+        .food9 {
+            left: 45%;
+            top: 10%;
+            animation-duration: 18s;
+        }
+
+        .food10 {
+            left: 55%;
+            bottom: 8%;
+            animation-duration: 13s;
+        }
+
+
+        /* =====================================================
+        움직임
+        ===================================================== */
+
+        @keyframes foodFloat {
+
+            0% {
+
+                transform:
+                    translate3d(0, 0, 0)
+                    rotate(0deg)
+                    scale(1);
+
+            }
+
+            25% {
+
+                transform:
+                    translate3d(25px, -35px, 0)
+                    rotate(8deg)
+                    scale(1.08);
+
+            }
+
+            50% {
+
+                transform:
+                    translate3d(-15px, -60px, 0)
+                    rotate(-8deg)
+                    scale(0.94);
+
+            }
+
+            75% {
+
+                transform:
+                    translate3d(-35px, -20px, 0)
+                    rotate(12deg)
+                    scale(1.05);
+
+            }
+
+            100% {
+
+                transform:
+                    translate3d(0, 0, 0)
+                    rotate(0deg)
+                    scale(1);
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="food-background">
+
+    <div class="food food1">🥑</div>
+    <div class="food food2">🍊</div>
+    <div class="food food3">🍅</div>
+    <div class="food food4">🥬</div>
+    <div class="food food5">🥕</div>
+    <div class="food food6">🍋</div>
+    <div class="food food7">🍓</div>
+    <div class="food food8">🧀</div>
+    <div class="food food9">🥚</div>
+    <div class="food food10">🍐</div>
+
+</div>
+
+<div class="login-container">
+
+
+    <!-- =================================================
+         로고
+    ================================================= -->
+
+    <div class="logo-wrapper">
+
+        <div class="logo">
+
+            <div class="fridge"></div>
+
+            <div class="leaf"></div>
+
+            <div class="sparkle"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================================
+         제목
+    ================================================= -->
+
+    <h1>알고먹자</h1>
+
+    <p class="description">
+
+        냉장고 속 식재료를 똑똑하게 관리하고<br>
+        더 맛있는 한 끼를 발견하세요.
+
+    </p>
+
+
+    <!-- =================================================
+         Passkey 로그인
+    ================================================= -->
+
+    <button
+        class="login-button passkey-button"
+        onclick="loginWithPasskey()"
+    >
+
+        <span class="button-icon">◉</span>
+
+        Face ID / Touch ID로 로그인
+
+    </button>
+
+
+    <!-- =================================================
+         PIN 로그인
+    ================================================= -->
+
+    <button
+        class="login-button pin-button"
+        onclick="loginWithPin()"
+    >
+
+        <span class="button-icon">⌘</span>
+
+        6자리 PIN으로 로그인
+
+    </button>
+
+
+    <!-- =================================================
+         회원가입
+    ================================================= -->
+
+    <div class="signup-link">
+
+        아직 회원이 아니신가요?
+
+        <a href="/signup">회원가입</a>
+
+    </div>
+
+
+    <p id="message" class="message"></p>
+
+
+    <div class="brand-caption">
+
+        SMART FRIDGE · SMART FOOD · SMART LIFE
+
+    </div>
+
+
+</div>
+
+
+
+<script>
+
+
+/* =====================================================
+   Passkey 로그인
+===================================================== */
+
+async function loginWithPasskey() {
+
+    try {
+
+        const optionResponse = await fetch(
+            "/api/passkey/login/options",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                }
+            }
+        );
+
+
+        const optionResult =
+            await optionResponse.json();
+
+
+        if (!optionResponse.ok) {
+
+            alert(
+                optionResult.error ||
+                "로그인 옵션을 가져오지 못했습니다."
+            );
+
+            return;
+
+        }
+
+
+        const options =
+            JSON.parse(optionResult.options);
+
+
+        console.log(
+            "로그인 WebAuthn options:",
+            options
+        );
+
+
+        options.challenge =
+            base64urlToUint8Array(
+                options.challenge
+            );
+
+
+        if (options.allowCredentials) {
+
+            options.allowCredentials =
+                options.allowCredentials.map(
+                    credential => ({
+
+                        ...credential,
+
+                        id:
+                            base64urlToUint8Array(
+                                credential.id
+                            )
+
+                    })
+                );
+
+        }
+
+
+        const credential =
+            await navigator.credentials.get({
+
+                publicKey: options
+
+            });
+
+
+        console.log(
+            "Face ID 로그인 credential:",
+            credential
+        );
+
+
+        const credentialData = {
+
+            id: credential.id,
+
+            rawId:
+                arrayBufferToBase64url(
+                    credential.rawId
+                ),
+
+            type: credential.type,
+
+            response: {
+
+                clientDataJSON:
+                    arrayBufferToBase64url(
+                        credential.response.clientDataJSON
+                    ),
+
+                authenticatorData:
+                    arrayBufferToBase64url(
+                        credential.response.authenticatorData
+                    ),
+
+                signature:
+                    arrayBufferToBase64url(
+                        credential.response.signature
+                    ),
+
+                userHandle:
+                    credential.response.userHandle
+                        ? arrayBufferToBase64url(
+                            credential.response.userHandle
+                        )
+                        : null
+
+            }
+
+        };
+
+
+        const completeResponse =
+            await fetch(
+                "/api/passkey/login/complete",
+                {
+                    method: "POST",
+
+                    headers: {
+                        "Content-Type":
+                            "application/json"
+                    },
+
+                    body:
+                        JSON.stringify(
+                            credentialData
+                        )
+
+                }
+            );
+
+
+        const result =
+            await completeResponse.json();
+
+
+        console.log(
+            "로그인 결과:",
+            result
+        );
+
+
+        if (!completeResponse.ok) {
+
+            alert(
+                result.error ||
+                "Face ID 로그인에 실패했습니다."
+            );
+
+            return;
+
+        }
+
+
+        alert(
+            "Face ID 로그인이 성공했습니다! 🔐"
+        );
+
+
+        window.location.href = "/";
+
+
+    } catch (error) {
+
+        console.error(
+            "Face ID 로그인 오류:",
+            error
+        );
+
+        alert(
+            "Face ID 로그인 중 오류가 발생했습니다."
+        );
+
+    }
+
+}
+
+
+
+/* =====================================================
+   PIN 로그인
+===================================================== */
+
+async function loginWithPin() {
+
+    const pin =
+        prompt(
+            "6자리 PIN을 입력해주세요."
+        );
+
+
+    if (!pin) {
+
+        return;
+
+    }
+
+
+    if (!/^\d{6}$/.test(pin)) {
+
+        alert(
+            "PIN은 숫자 6자리여야 합니다."
+        );
+
+        return;
+
+    }
+
+
+    try {
+
+        const userId =
+            localStorage.getItem(
+                "algomeokja_user_id"
+            );
+
+
+        const response =
+            await fetch(
+                "/api/pin/login",
+                {
+
+                    method: "POST",
+
+                    headers: {
+                        "Content-Type":
+                            "application/json"
+                    },
+
+                    body:
+                        JSON.stringify({
+
+                            pin: pin,
+
+                            user_id: userId
+
+                        })
+
+                }
+            );
+
+
+        const result =
+            await response.json();
+
+
+        if (!response.ok) {
+
+            alert(
+                result.error ||
+                "PIN 로그인에 실패했습니다."
+            );
+
+            return;
+
+        }
+
+
+        alert(
+            "PIN 로그인 성공! 🔐"
+        );
+
+
+        window.location.href = "/";
+
+
+    } catch (error) {
+
+        console.error(
+            "PIN 로그인 오류:",
+            error
+        );
+
+        alert(
+            "서버와 연결할 수 없습니다."
+        );
+
+    }
+
+}
+
+
+
+/* =====================================================
+   ArrayBuffer → Base64URL
+===================================================== */
+
+function arrayBufferToBase64url(buffer) {
+
+    const bytes =
+        new Uint8Array(buffer);
+
+    let binary = "";
+
+    for (const byte of bytes) {
+
+        binary +=
+            String.fromCharCode(byte);
+
+    }
+
+
+    return btoa(binary)
+
+        .replace(/\+/g, "-")
+
+        .replace(/\//g, "_")
+
+        .replace(/=+$/, "");
+
+}
+
+
+
+/* =====================================================
+   Base64URL → Uint8Array
+===================================================== */
+
+function base64urlToUint8Array(base64url) {
+
+    const padding =
+        "=".repeat(
+            (4 - base64url.length % 4) % 4
+        );
+
+
+    const base64 =
+        (base64url + padding)
+
+            .replace(/-/g, "+")
+
+            .replace(/_/g, "/");
+
+
+    const rawData =
+        atob(base64);
+
+
+    return Uint8Array.from(
+
+        [...rawData]
+
+            .map(
+                char =>
+                    char.charCodeAt(0)
+            )
+
+    );
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>

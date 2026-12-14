@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>유통기한 테스트</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background: #f5f5ef;
+
+            font-family:
+                Arial,
+                "Noto Sans KR",
+                sans-serif;
+        }
+
+
+        .container {
+            width: 90%;
+            max-width: 520px;
+
+            text-align: center;
+        }
+
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+
+        .description {
+            color: #777;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+
+        .camera-box {
+            position: relative;
+
+            width: 100%;
+            aspect-ratio: 1;
+
+            overflow: hidden;
+
+            border-radius: 24px;
+
+            background: #111;
+        }
+
+
+        #video {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+        }
+
+
+        .scan-frame {
+            position: absolute;
+
+            left: 10%;
+            right: 10%;
+
+            top: 30%;
+
+            height: 40%;
+
+            border: 3px solid white;
+
+            border-radius: 16px;
+
+            pointer-events: none;
+        }
+
+
+        .scan-text {
+            position: absolute;
+
+            left: 0;
+            right: 0;
+
+            bottom: 20px;
+
+            color: white;
+
+            font-size: 14px;
+
+            text-shadow:
+                0 1px 4px rgba(0, 0, 0, 0.8);
+        }
+
+
+        .buttons {
+            display: flex;
+
+            gap: 10px;
+
+            justify-content: center;
+
+            margin-top: 20px;
+        }
+
+
+        button {
+            padding: 14px 20px;
+
+            border: none;
+
+            border-radius: 12px;
+
+            background: #222;
+
+            color: white;
+
+            font-size: 15px;
+
+            cursor: pointer;
+        }
+
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+
+        #file-input {
+            display: none;
+        }
+
+
+        #result {
+            margin-top: 20px;
+
+            padding: 20px;
+
+            background: white;
+
+            border-radius: 16px;
+
+            line-height: 1.7;
+        }
+
+
+        .success {
+            color: #208a4b;
+
+            font-weight: bold;
+
+            font-size: 18px;
+        }
+
+
+        .error {
+            color: #c0392b;
+
+            font-weight: bold;
+        }
+
+
+        .loading {
+            color: #777;
+        }
+
+
+        .date-result {
+            margin-top: 10px;
+
+            font-size: 28px;
+
+            font-weight: bold;
+        }
+
+
+        .preview {
+            width: 100%;
+
+            max-height: 300px;
+
+            object-fit: contain;
+
+            border-radius: 12px;
+
+            margin-top: 15px;
+        }
+
+
+        .info-box {
+            margin-top: 15px;
+
+            padding: 12px;
+
+            background: #f7f7f2;
+
+            border-radius: 10px;
+
+            font-size: 14px;
+
+            color: #666;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <h1>📅 유통기한 테스트</h1>
+
+
+    <p class="description">
+
+        상품의 유통기한 또는 소비기한이<br>
+        잘 보이도록 촬영해주세요.
+
+    </p>
+
+
+
+    <!-- ======================================
+         카메라
+    ======================================= -->
+
+    <div class="camera-box">
+
+        <video
+            id="video"
+            autoplay
+            playsinline>
+        </video>
+
+
+        <div class="scan-frame"></div>
+
+
+        <div class="scan-text">
+            날짜를 화면 가운데에 맞춰주세요.
+        </div>
+
+    </div>
+
+
+
+    <!-- ======================================
+         버튼
+    ======================================= -->
+
+    <div class="buttons">
+
+        <button id="start-button">
+            📷 카메라 시작
+        </button>
+
+
+        <button id="capture-button">
+            📸 날짜 촬영
+        </button>
+
+
+        <button id="upload-button">
+            🖼️ 사진 선택
+        </button>
+
+    </div>
+
+
+    <input
+        type="file"
+        id="file-input"
+        accept="image/*"
+        capture="environment"
+    >
+
+
+
+    <!-- ======================================
+         결과
+    ======================================= -->
+
+    <div id="result">
+
+        아직 날짜를 인식하지 않았어요.
+
+    </div>
+
+
+    <!-- 사진 처리를 위한 canvas -->
+
+    <canvas id="canvas"></canvas>
+
+
+</div>
+
+
+
+<script>
+
+
+    // ==========================================
+    // 요소
+    // ==========================================
+
+    const video =
+        document.getElementById("video");
+
+
+    const canvas =
+        document.getElementById("canvas");
+
+
+    const startButton =
+        document.getElementById("start-button");
+
+
+    const captureButton =
+        document.getElementById("capture-button");
+
+
+    const uploadButton =
+        document.getElementById("upload-button");
+
+
+    const fileInput =
+        document.getElementById("file-input");
+
+
+    const result =
+        document.getElementById("result");
+
+
+
+    let stream = null;
+
+
+
+    // ==========================================
+    // 카메라 시작
+    // ==========================================
+
+    startButton.addEventListener(
+        "click",
+        async () => {
+
+            try {
+
+
+                stream =
+                    await navigator.mediaDevices
+                        .getUserMedia({
+
+                            video: {
+
+                                facingMode:
+                                    "environment"
+
+                            },
+
+                            audio: false
+
+                        });
+
+
+                video.srcObject =
+                    stream;
+
+
+                result.innerHTML = `
+
+                    <div class="success">
+
+                        📷 카메라가 시작되었습니다.
+
+                    </div>
+
+                    <br>
+
+                    유통기한이 보이도록
+                    상품을 카메라에 보여주세요.
+
+                `;
+
+
+            } catch (error) {
+
+
+                console.error(error);
+
+
+                result.innerHTML = `
+
+                    <div class="error">
+
+                        카메라를 사용할 수 없습니다.
+
+                    </div>
+
+                    <br>
+
+                    ${error.message}
+
+                `;
+
+            }
+
+        }
+    );
+
+
+
+    // ==========================================
+    // 사진 촬영
+    // ==========================================
+
+    captureButton.addEventListener(
+        "click",
+        () => {
+
+
+            if (!video.srcObject) {
+
+                result.innerHTML = `
+
+                    <div class="error">
+
+                        먼저 카메라를 시작해주세요.
+
+                    </div>
+
+                `;
+
+                return;
+
+            }
+
+
+            if (
+                video.readyState <
+                HTMLMediaElement.HAVE_CURRENT_DATA
+            ) {
+
+                result.innerHTML = `
+
+                    <div class="error">
+
+                        카메라 화면을 준비하는 중입니다.
+
+                        <br>
+                        잠시 후 다시 눌러주세요.
+
+                    </div>
+
+                `;
+
+                return;
+
+            }
+
+
+
+            // Canvas 크기 설정
+
+            canvas.width =
+                video.videoWidth;
+
+
+            canvas.height =
+                video.videoHeight;
+
+
+
+            const context =
+                canvas.getContext("2d");
+
+
+            context.drawImage(
+
+                video,
+
+                0,
+                0,
+
+                canvas.width,
+                canvas.height
+
+            );
+
+
+
+            // 사진 데이터 생성
+
+            const imageData =
+                canvas.toDataURL(
+                    "image/jpeg",
+                    0.9
+                );
+
+
+
+            showPreview(
+                imageData
+            );
+
+
+            analyzeExpirationDate(
+                imageData
+            );
+
+        }
+    );
+
+
+
+    // ==========================================
+    // 사진 선택
+    // ==========================================
+
+    uploadButton.addEventListener(
+        "click",
+        () => {
+
+            fileInput.click();
+
+        }
+    );
+
+
+
+    fileInput.addEventListener(
+        "change",
+        async (event) => {
+
+
+            const file =
+                event.target.files[0];
+
+
+            if (!file) {
+                return;
+            }
+
+
+
+            const reader =
+                new FileReader();
+
+
+            reader.onload = () => {
+
+                const imageData =
+                    reader.result;
+
+
+                showPreview(
+                    imageData
+                );
+
+
+                analyzeExpirationDate(
+                    imageData
+                );
+
+            };
+
+
+            reader.readAsDataURL(file);
+
+        }
+    );
+
+
+
+    // ==========================================
+    // 사진 미리보기
+    // ==========================================
+
+    function showPreview(imageData) {
+
+
+        result.innerHTML = `
+
+            <div class="loading">
+
+                🔎 날짜를 확인하는 중...
+
+            </div>
+
+            <img
+                class="preview"
+                src="${imageData}"
+            >
+
+        `;
+
+    }
+
+
+
+    // ==========================================
+    // 유통기한 분석
+    // ==========================================
+
+    async function analyzeExpirationDate(imageData) {
+
+        // ======================
+        // 로딩 화면
+        // ======================
+
+        result.innerHTML = `
+
+            <div class="loading">
+
+                📤 사진을 서버로 보내고
+                유통기한을 분석하는 중...
+
+            </div>
+
+            <img
+                class="preview"
+                src="${imageData}"
+            >
+
+        `;
+
+
+        try {
+
+            // ======================
+            // Flask로 사진 전송
+            // ======================
+
+            const response = await fetch(
+                "/api/expiration/analyze",
+                {
+                    method: "POST",
+
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+
+                    body: JSON.stringify({
+                        image: imageData
+                    })
+                }
+            );
+
+
+            // ======================
+            // Flask 응답 받기
+            // ======================
+
+            const data = await response.json();
+
+
+            console.log(
+                "📦 Flask 응답:",
+                data
+            );
+
+
+            // ======================
+            // 서버 오류 확인
+            // ======================
+
+            if (!response.ok || !data.success) {
+
+                throw new Error(
+                    data.message ||
+                    "유통기한 분석에 실패했습니다."
+                );
+
+            }
+
+
+            // ======================
+            // 유통기한을 찾은 경우
+            // ======================
+
+            if (data.found) {
+
+                const confidence =
+                    Math.round(
+                        (data.confidence || 0) * 100
+                    );
+
+
+                result.innerHTML = `
+
+                    <div class="success">
+
+                        ✅ 유통기한 인식 성공!
+
+                    </div>
+
+                    <br>
+
+                    <img
+                        class="preview"
+                        src="${imageData}"
+                    >
+
+                    <div class="info-box">
+
+                        📅 ${data.label || "유통기한"}
+
+                        <br><br>
+
+                        <strong>
+                            ${data.date}
+                        </strong>
+
+                        <br><br>
+
+                        신뢰도:
+                        ${confidence}%
+
+                    </div>
+
+                `;
+
+            }
+
+
+            // ======================
+            // 유통기한을 찾지 못한 경우
+            // ======================
+
+            else {
+
+                result.innerHTML = `
+
+                    <div class="error">
+
+                        ❌ 유통기한을 확인하지 못했습니다.
+
+                    </div>
+
+                    <br>
+
+                    <img
+                        class="preview"
+                        src="${imageData}"
+                    >
+
+                    <div class="info-box">
+
+                        사진에서 유통기한을
+                        정확하게 읽지 못했습니다.
+
+                        <br><br>
+
+                        유통기한 부분을 조금 더 가까이
+                        촬영해 주세요.
+
+                    </div>
+
+                `;
+
+            }
+
+
+        } catch (error) {
+
+            // ======================
+            // 오류 처리
+            // ======================
+
+            console.error(
+                "유통기한 분석 오류:",
+                error
+            );
+
+
+            result.innerHTML = `
+
+                <div class="error">
+
+                    ❌ 유통기한 분석 실패
+
+                </div>
+
+                <br>
+
+                <div class="info-box">
+
+                    ${error.message}
+
+                </div>
+
+            `;
+
+        }
+
+    }
+
+
+</script>
+
+
+</body>
+</html>

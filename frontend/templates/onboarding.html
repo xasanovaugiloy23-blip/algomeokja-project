@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>맞춤 설정 - 알고먹자</title>
+
+    <style>
+        /* =====================================================
+           기본 설정 (#FF8811 오렌지 / 크림 테마)
+        ===================================================== */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, "Noto Sans KR", sans-serif;
+            background: 
+                radial-gradient(
+                    circle at 20% 20%,
+                    rgba(255, 136, 17, 0.14),
+                    transparent 35%
+                ),
+                radial-gradient(
+                    circle at 80% 80%,
+                    rgba(255, 248, 207, 0.5),
+                    transparent 35%
+                ),
+                #FFF8F0;
+            color: #1E1E1E;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .onboarding-container {
+            width: 90%;
+            max-width: 620px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .welcome {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .welcome-icon {
+            font-size: 52px;
+            margin-bottom: 12px;
+            display: inline-block;
+            filter: drop-shadow(0 4px 10px rgba(255, 136, 17, 0.2));
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: #FF8811;
+        }
+
+        .description {
+            color: #767676;
+            line-height: 1.6;
+            margin: 0;
+            font-size: 15px;
+        }
+
+        .onboarding-card {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 28px;
+            padding: 36px 32px;
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 20px 50px rgba(255, 136, 17, 0.12),
+                        0 5px 20px rgba(0, 0, 0, 0.04);
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            color: #1E1E1E;
+        }
+
+        /* 셀렉트 박스 기본 및 포커스 스타일 */
+        select {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid #E2DDD5;
+            border-radius: 14px;
+            font-size: 15px;
+            background: #FFFFFF;
+            color: #1E1E1E;
+            outline: none;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        select:focus {
+            border-color: #FF8811;
+            color: #FF8811;
+            font-weight: 700;
+            box-shadow: 0 0 0 4px rgba(255, 136, 17, 0.15);
+        }
+
+        /* ⭕ 드롭다운 항목 마우스 선택 및 선택된 항목 #FF8811 배경 설정 */
+        option {
+            padding: 10px;
+            background-color: #FFFFFF;
+            color: #1E1E1E;
+        }
+
+        option:hover,
+        option:focus,
+        option:active,
+        option:checked {
+            background-color: #FF8811 !important;
+            background: linear-gradient(0deg, #FF8811 0%, #FF8811 100%) !important;
+            color: #FFFFFF !important;
+        }
+
+        .start-button {
+            width: 100%;
+            padding: 16px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #FF8811, #E07000);
+            color: #FFFFFF;
+            font-size: 16px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 8px 24px rgba(255, 136, 17, 0.28);
+            transition: all 0.25s ease;
+        }
+
+        .start-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(255, 136, 17, 0.38);
+        }
+
+        .start-button:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="onboarding-container">
+
+    <div class="welcome">
+
+        <div class="welcome-icon">
+            🍊
+        </div>
+
+        <h1>환영합니다! 👋</h1>
+
+        <p class="description">
+            나에게 맞는 음식과 레시피를 추천받을 수 있도록<br>
+            간단한 정보를 알려주세요.
+        </p>
+
+    </div>
+
+
+    <div class="onboarding-card">
+
+        <!-- 연령대 -->
+        <div class="form-group">
+
+            <label>연령대</label>
+
+            <select id="age_group">
+
+                <option value="">
+                    선택해주세요
+                </option>
+
+                <option value="10대">
+                    10대
+                </option>
+
+                <option value="20대">
+                    20대
+                </option>
+
+                <option value="30대">
+                    30대
+                </option>
+
+                <option value="40대">
+                    40대
+                </option>
+
+                <option value="50대 이상">
+                    50대 이상
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- 식단 제한 -->
+        <div class="form-group">
+
+            <label>식단 제한</label>
+
+            <select id="dietary_restrictions">
+
+                <option value="">
+                    선택해주세요
+                </option>
+
+                <option value="없음">
+                    없음
+                </option>
+
+                <option value="채식">
+                    채식
+                </option>
+
+                <option value="알레르기">
+                    알레르기
+                </option>
+
+                <option value="기타">
+                    기타
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- 좋아하는 음식 -->
+        <div class="form-group">
+
+            <label>좋아하는 음식</label>
+
+            <select id="favorite_food">
+
+                <option value="">
+                    선택해주세요
+                </option>
+
+                <option value="한식">
+                    한식
+                </option>
+
+                <option value="중식">
+                    중식
+                </option>
+
+                <option value="일식">
+                    일식
+                </option>
+
+                <option value="양식">
+                    양식
+                </option>
+
+                <option value="아무거나">
+                    아무거나
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- 매운맛 -->
+        <div class="form-group">
+
+            <label>매운맛 선호도</label>
+
+            <select id="spicy_level">
+
+                <option value="">
+                    선택해주세요
+                </option>
+
+                <option value="안 매움">
+                    🌱 안 매움
+                </option>
+
+                <option value="약간 매움">
+                    🙂 약간 매움
+                </option>
+
+                <option value="보통">
+                    🌶️ 보통
+                </option>
+
+                <option value="매움">
+                    🌶️🌶️ 매움
+                </option>
+
+                <option value="아주 매움">
+                    🔥 아주 매움
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <button
+            class="start-button"
+            onclick="saveOnboarding()"
+        >
+            ✨ 알고먹자 시작하기
+        </button>
+
+    </div>
+
+</div>
+
+
+<script>
+
+async function saveOnboarding() {
+
+    const profile = {
+
+        age_group:
+            document.getElementById("age_group").value,
+
+        dietary_restrictions:
+            document.getElementById("dietary_restrictions").value,
+
+        favorite_food:
+            document.getElementById("favorite_food").value,
+
+        spicy_level:
+            document.getElementById("spicy_level").value
+
+    };
+
+
+    try {
+
+        const response = await fetch(
+            "/api/onboarding",
+            {
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify(profile)
+            }
+        );
+
+
+        const result =
+            await response.json();
+
+
+        if (!response.ok) {
+
+            alert(
+                result.error ||
+                "정보 저장에 실패했습니다."
+            );
+
+            return;
+        }
+
+
+        alert(
+            "맞춤 설정이 완료되었습니다! 🎉"
+        );
+
+
+        window.location.href = "/";
+
+    } catch (error) {
+
+        console.error(
+            "개인화 설정 오류:",
+            error
+        );
+
+        alert(
+            "서버와 연결할 수 없습니다."
+        );
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>

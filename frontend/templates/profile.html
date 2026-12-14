@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>내 프로필 - 알고먹자</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, "Noto Sans KR", sans-serif;
+            background: #F8FAF7;
+            color: #20251F;
+        }
+
+        .profile-container {
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 30px;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        .profile-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            font-size: 15px;
+        }
+
+        .save-button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 12px;
+            background: #5DAE45;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .save-button:hover {
+            opacity: 0.9;
+        }
+        .passkey-button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 12px;
+            border: 2px solid #5DAE45;
+            border-radius: 12px;
+            background: white;
+            color: #5DAE45;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="profile-container">
+
+    <h1>👤 내 프로필</h1>
+
+    <p class="description">
+        나에게 맞는 음식과 레시피를 추천받기 위해 정보를 입력해주세요.
+    </p>
+
+    <div class="profile-card">
+
+        <div class="form-group">
+            <label>닉네임</label>
+            <input
+                type="text"
+                id="nickname"
+                placeholder="예: 우글러이"
+            >
+        </div>
+
+        <div class="form-group">
+            <label>연령대</label>
+            <select id="age_group">
+                <option value="">선택해주세요</option>
+                <option value="10대">10대</option>
+                <option value="20대">20대</option>
+                <option value="30대">30대</option>
+                <option value="40대">40대</option>
+                <option value="50대 이상">50대 이상</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>식단 제한</label>
+            <select id="dietary_restrictions">
+                <option value="">선택해주세요</option>
+                <option value="없음">없음</option>
+                <option value="채식">채식</option>
+                <option value="알레르기">알레르기</option>
+                <option value="기타">기타</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>좋아하는 음식</label>
+            <select id="favorite_food">
+                <option value="">선택해주세요</option>
+                <option value="한식">한식</option>
+                <option value="중식">중식</option>
+                <option value="일식">일식</option>
+                <option value="양식">양식</option>
+                <option value="아무거나">아무거나</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>매운맛 선호도</label>
+            <select id="spicy_level">
+                <option value="">선택해주세요</option>
+                <option value="안 매움">🌱 안 매움</option>
+                <option value="약간 매움">🙂 약간 매움</option>
+                <option value="보통">🌶️ 보통</option>
+                <option value="매움">🌶️🌶️ 매움</option>
+                <option value="아주 매움">🔥 아주 매움</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>6자리 PIN</label>
+            <input
+                type="password"
+                id="pin"
+                maxlength="6"
+                inputmode="numeric"
+                placeholder="숫자 6자리"
+            >
+        </div>
+
+        <button
+            class="save-button"
+            onclick="saveProfile()"
+        >
+            프로필 저장
+        </button>
+        <button
+            class="passkey-button"
+            onclick="registerPasskey()"
+        >
+            🔐 생체인증 등록
+        </button>
+
+        
+        
+        <button
+            class="passkey-button"
+            onclick="logout()"
+        >
+            🚪 로그아웃
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+async function saveProfile() {
+
+    const profile = {
+        nickname: document.getElementById("nickname").value,
+        age_group: document.getElementById("age_group").value,
+        dietary_restrictions: document.getElementById("dietary_restrictions").value,
+        favorite_food: document.getElementById("favorite_food").value,
+        spicy_level: document.getElementById("spicy_level").value,
+        pin: document.getElementById("pin").value
+    };
+
+    try {
+
+        const response = await fetch("/api/profile", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(profile)
+        });
+
+        const result = await response.json();
+
+        if (!response.ok) {
+            alert(result.error || "프로필 저장에 실패했습니다.");
+            return;
+        }
+
+        alert("프로필이 저장되었습니다! 😊");
+
+    } catch (error) {
+
+        console.error(error);
+        alert("서버와 연결할 수 없습니다.");
+
+    }
+}
+
+
+async function registerPasskey() {
+
+    try {
+
+        const response = await fetch(
+            "/api/passkey/register/options",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                }
+            }
+        );
+
+        const result = await response.json();
+
+        if (!response.ok) {
+            alert(
+                result.error ||
+                "Passkey 등록 옵션을 가져오지 못했습니다."
+            );
+            return;
+        }
+
+        const options = JSON.parse(result.options);
+
+        console.log("WebAuthn options 객체:", options);
+
+        options.challenge =
+            base64urlToUint8Array(options.challenge);
+
+        options.user.id =
+            base64urlToUint8Array(options.user.id);
+
+        const credential =
+            await navigator.credentials.create({
+                publicKey: options
+            });
+
+        console.log("생성된 Passkey:", credential);
+
+        const credentialData = {
+            id: credential.id,
+            rawId: arrayBufferToBase64url(
+                credential.rawId
+            ),
+            type: credential.type,
+            response: {
+                clientDataJSON:
+                    arrayBufferToBase64url(
+                        credential.response.clientDataJSON
+                    ),
+                attestationObject:
+                    arrayBufferToBase64url(
+                        credential.response.attestationObject
+                    )
+            }
+        };
+
+        const saveResponse = await fetch(
+            "/api/passkey/register/complete",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(credentialData)
+            }
+        );
+
+        const saveResult =
+            await saveResponse.json();
+
+        console.log(
+            "Passkey 저장 결과:",
+            saveResult
+        );
+
+        if (!saveResponse.ok) {
+            alert(
+                saveResult.error ||
+                "Passkey 저장에 실패했습니다."
+            );
+            return;
+        }
+
+        alert(
+            "생체인증 등록이 완료되었습니다! 🔐"
+        );
+
+        window.location.href = "/login";
+
+    } catch (error) {
+
+        console.error(
+            "Passkey 오류:",
+            error
+        );
+
+        alert(
+            "생체인증 등록 중 오류가 발생했습니다."
+        );
+    }
+}
+
+async function loginWithPasskey() {
+
+    try {
+
+        // 1. 로그인 옵션 요청
+        const optionResponse = await fetch(
+            "/api/passkey/login/options",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                }
+            }
+        );
+
+        const optionResult = await optionResponse.json();
+
+        if (!optionResponse.ok) {
+            alert(optionResult.error || "로그인 옵션을 가져오지 못했습니다.");
+            return;
+        }
+
+        // JSON 문자열 → 객체
+        const options = JSON.parse(optionResult.options);
+
+        console.log("로그인 WebAuthn options:", options);
+
+        // Base64URL → Uint8Array
+        options.challenge =
+            base64urlToUint8Array(options.challenge);
+
+        if (options.allowCredentials) {
+
+            options.allowCredentials =
+                options.allowCredentials.map(credential => ({
+                    ...credential,
+                    id: base64urlToUint8Array(credential.id)
+                }));
+
+        }
+
+        // 2. Face ID 실행
+        const credential = await navigator.credentials.get({
+            publicKey: options
+        });
+
+        console.log("Face ID 로그인 credential:", credential);
+
+        // 3. 서버로 보낼 데이터
+        const credentialData = {
+
+            id: credential.id,
+
+            rawId:
+                arrayBufferToBase64url(
+                    credential.rawId
+                ),
+
+            type: credential.type,
+
+            response: {
+
+                clientDataJSON:
+                    arrayBufferToBase64url(
+                        credential.response.clientDataJSON
+                    ),
+
+                authenticatorData:
+                    arrayBufferToBase64url(
+                        credential.response.authenticatorData
+                    ),
+
+                signature:
+                    arrayBufferToBase64url(
+                        credential.response.signature
+                    ),
+
+                userHandle:
+                    credential.response.userHandle
+                        ? arrayBufferToBase64url(
+                            credential.response.userHandle
+                        )
+                        : null
+            }
+        };
+
+        // 4. 서버에서 Passkey 검증
+        const completeResponse = await fetch(
+            "/api/passkey/login/complete",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(credentialData)
+            }
+        );
+
+        const result = await completeResponse.json();
+
+        console.log("로그인 결과:", result);
+
+        if (!completeResponse.ok) {
+
+            alert(
+                result.error ||
+                "Face ID 로그인에 실패했습니다."
+            );
+
+            return;
+        }
+
+        alert("Face ID 로그인이 성공했습니다! 🔐");
+
+        window.location.href = "/";
+
+    } catch (error) {
+
+        console.error("Face ID 로그인 오류:", error);
+
+        alert(
+            "Face ID 로그인 중 오류가 발생했습니다."
+        );
+    }
+}
+
+function arrayBufferToBase64url(buffer) {
+
+    const bytes = new Uint8Array(buffer);
+
+    let binary = "";
+
+    for (const byte of bytes) {
+        binary += String.fromCharCode(byte);
+    }
+
+    return btoa(binary)
+        .replace(/\+/g, "-")
+        .replace(/\//g, "_")
+        .replace(/=+$/, "");
+}
+
+function base64urlToUint8Array(base64url) {
+
+    const padding =
+        "=".repeat((4 - base64url.length % 4) % 4);
+
+    const base64 =
+        (base64url + padding)
+        .replace(/-/g, "+")
+        .replace(/_/g, "/");
+
+    const rawData = atob(base64);
+
+    return Uint8Array.from(
+        [...rawData].map(char => char.charCodeAt(0))
+    );
+}
+
+async function logout() {
+
+    try {
+
+        const response = await fetch(
+            "/api/logout",
+            {
+                method: "POST"
+            }
+        );
+
+        const result = await response.json();
+
+        if (!response.ok) {
+            alert(result.error || "로그아웃에 실패했습니다.");
+            return;
+        }
+
+        alert("로그아웃되었습니다.");
+
+        window.location.href = "/login";
+
+    } catch (error) {
+
+        console.error("로그아웃 오류:", error);
+
+        alert("로그아웃 중 오류가 발생했습니다.");
+    }
+}
+
+</script>
+
+</body>
+</html>

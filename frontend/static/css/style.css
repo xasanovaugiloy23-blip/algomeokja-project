@@ -1,0 +1,3219 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, "Noto Sans KR", sans-serif;
+    background: #F8F5EC; /* 크림 배경으로 변경 */
+    color: #1E1E1E;
+}
+
+
+/* =========================Header
+========================= */
+
+.header {
+    height: 78px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(248, 245, 236, 0.9);
+    border-bottom: 1px solid #E2DDD5;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: #F27B35; /* 브랜드 로고 오렌지색 변경 */
+}
+
+.logo-icon {
+    font-size: 27px;
+}
+
+.nav {
+    display: flex;
+    gap: 38px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #767676;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: #F27B35; /* 활성화 메뉴 오렌지색 변경 */
+    font-weight: 600;
+}
+
+.profile-button {
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 50%;
+
+    background: #FFF8CF; /* 연노랑 배경 */
+    cursor: pointer;
+
+    font-size: 17px;
+}
+
+
+/* =========================Hero
+========================= */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 8% 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 610px;
+}
+
+.eyebrow {
+    margin-bottom: 24px;
+
+    color: #F27B35; /* 오렌지색 변경 */
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 70px);
+    line-height: 1.18;
+    letter-spacing: -3px;
+}
+
+.hero h1 span {
+    color: #F27B35; /* 강조 텍스트 오렌지색 변경 */
+}
+
+.hero-description {
+    margin-top: 28px;
+
+    color: #767676;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero-buttons {
+    margin-top: 38px;
+
+    display: flex;
+    gap: 13px;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 15px 24px;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.primary-button {
+    border: none;
+    background: #F27B35; /* 오렌지 메인 버튼 */
+    color: white;
+}
+
+.primary-button:hover {
+    background: #D96522; /* 짙은 오렌지 호버 */
+    transform: translateY(-2px);
+}
+
+.primary-button span {
+    margin-left: 12px;
+}
+
+.secondary-button {
+    border: 1px solid #E2DDD5;
+    background: white;
+    color: #1E1E1E;
+}
+
+.secondary-button:hover {
+    background: #FFF8CF;
+}
+
+
+/* =========================Hero Visual
+========================= */
+
+.hero-visual {
+    width: 430px;
+    height: 430px;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-food {
+    width: 310px;
+    height: 310px;
+
+    border-radius: 50%;
+
+    background: #FFF8CF; /* 소프트 옐로우 원 배경 */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 25px 60px rgba(242, 123, 53, 0.12);
+}
+
+.food-circle {
+    width: 170px;
+    height: 170px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 85px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.food-label {
+    margin-top: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    text-align: center;
+}
+
+.food-label small {
+    color: #767676;
+    font-size: 12px;
+}
+
+.food-label strong {
+    margin-top: 5px;
+    font-size: 18px;
+}
+
+
+/* Ingredient floating cards */
+
+.ingredient-card {
+    position: absolute;
+
+    min-width: 115px;
+    padding: 13px 16px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background: white;
+    border-radius: 15px;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.09);
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.ingredient-card span {
+    font-size: 25px;
+}
+
+.card-one {
+    top: 35px;
+    left: 15px;
+}
+
+.card-two {
+    right: 5px;
+    top: 120px;
+}
+
+.card-three {
+    left: 25px;
+    bottom: 45px;
+}
+
+
+/* =========================Features
+========================= */
+
+.features {
+    padding: 90px 8% 110px;
+
+    background: white;
+}
+
+.section-heading {
+    text-align: center;
+}
+
+.section-heading p {
+    color: #F27B35;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    margin-top: 10px;
+
+    font-size: 34px;
+    letter-spacing: -1.5px;
+}
+
+.feature-grid {
+    max-width: 1100px;
+    margin: 45px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    padding: 32px;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 20px;
+
+    background: #FFF8CF; /* 연노랑 은은한 카드 배경 */
+
+    transition: 0.25s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 40px rgba(242, 123, 53, 0.1);
+}
+
+.feature-icon {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background: #FFFFFF;
+
+    font-size: 25px;
+}
+
+.feature-card h3 {
+    margin-top: 22px;
+
+    font-size: 19px;
+}
+
+.feature-card p {
+    margin-top: 10px;
+
+    color: #767676;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =========================Footer
+========================= */
+
+.footer {
+    padding: 30px;
+
+    text-align: center;
+
+    color: #767676;
+    background: #F8F5EC;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 850px) {
+
+    .nav {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 60px;
+
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 350px;
+        height: 350px;
+    }
+
+    .main-food {
+        width: 260px;
+        height: 260px;
+    }
+
+    .food-circle {
+        width: 140px;
+        height: 140px;
+        font-size: 65px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================================
+   MY FRIDGE PAGE
+========================================= */
+
+.fridge-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 40px 100px;
+}
+
+
+/* Page Header */
+
+.fridge-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+.fridge-header h1 {
+    margin-top: 8px;
+    font-size: 46px;
+    letter-spacing: -2px;
+}
+
+.fridge-description {
+    margin-top: 15px;
+    color: #767676;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* Add Ingredient Button */
+
+.add-ingredient-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 14px 22px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #F27B35; /* 오렌지 메인 버튼 */
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.add-ingredient-button span {
+    font-size: 20px;
+}
+
+.add-ingredient-button:hover {
+    background: #D96522; /* 짙은 오렌지 호버 */
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   Summary Cards
+========================================= */
+
+.fridge-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+
+    margin-bottom: 55px;
+}
+
+.summary-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 25px;
+
+    background: white;
+    border: 1px solid #E2DDD5;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 30px rgba(242, 123, 53, 0.04);
+}
+
+.summary-icon {
+    width: 54px;
+    height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+    background: #FFF8CF; /* 연노랑 은은한 아이콘 배경 */
+
+    font-size: 25px;
+}
+
+.summary-card p {
+    margin-bottom: 4px;
+
+    color: #767676;
+    font-size: 13px;
+}
+
+.summary-card strong {
+    font-size: 27px;
+    letter-spacing: -1px;
+}
+
+.summary-card>div:last-child span {
+    margin-left: 3px;
+
+    color: #767676;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   Category Tabs
+========================================= */
+
+.fridge-content {
+    background: white;
+
+    padding: 32px;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 24px;
+}
+
+.category-tabs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 30px;
+
+    overflow-x: auto;
+}
+
+.category {
+    padding: 10px 18px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #F8F5EC;
+    color: #767676;
+
+    font-size: 14px;
+
+    cursor: pointer;
+    white-space: nowrap;
+
+    transition: 0.2s;
+}
+
+.category:hover {
+    background: #FFF8CF;
+    color: #F27B35;
+}
+
+.category.active {
+    background: #F27B35; /* 오렌지 활성화 카테고리 탭 */
+    color: white;
+}
+
+
+/* =========================================
+   Ingredient Grid
+========================================= */
+
+.ingredient-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 18px;
+}
+
+
+/* Ingredient Card */
+
+.fridge-ingredient-card {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    padding: 18px;
+
+    background: #FFF8CF; /* 연노랑 기본 카드 배경 */
+
+    border: 1px solid #E2DDD5;
+    border-radius: 18px;
+
+    transition: 0.25s;
+}
+
+.fridge-ingredient-card:hover {
+    transform: translateY(-4px);
+
+    background: white;
+
+    box-shadow: 0 15px 35px rgba(242, 123, 53, 0.08);
+}
+
+/* =========================
+   유통기한 상태별 카드
+========================= */
+
+/* 유통기한 지남 */
+.fridge-ingredient-card.expired {
+    background: #FFF5F4;
+    border: 1px solid #E4AAA5;
+}
+
+/* 3일 이하 - 임박 */
+.fridge-ingredient-card.danger {
+    background: #FFF9F6;
+    border: 1px solid #E8B39F;
+}
+
+/* 4~7일 - 주의 */
+.fridge-ingredient-card.warning {
+    background: #FFFDF3;
+    border: 1px solid #E5D59A;
+}
+
+/* 8일 이상 - 신선 */
+.fridge-ingredient-card.safe {
+    background: #F6FAF5;
+    border: 1px solid #BDD4B8;
+}
+
+/* 날짜 정보도 상태에 맞게 */
+.fridge-ingredient-card.expired .expiration {
+    color: #B34F48;
+}
+
+.fridge-ingredient-card.danger .expiration {
+    color: #C56B4F;
+}
+
+.fridge-ingredient-card.warning .expiration {
+    color: #A88A35;
+}
+
+.fridge-ingredient-card.safe .expiration {
+    color: #529939;
+}
+
+
+/* Ingredient Image */
+
+.ingredient-image {
+    width: 72px;
+    height: 72px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 16px;
+
+    background: #FFFFFF;
+
+    font-size: 38px;
+}
+
+
+/* Ingredient Info */
+
+.ingredient-info {
+    min-width: 0;
+    padding-right: 20px;
+}
+
+.ingredient-title {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.ingredient-title h3 {
+    font-size: 17px;
+    letter-spacing: -0.5px;
+}
+
+.quantity {
+    padding: 3px 7px;
+
+    border-radius: 6px;
+
+    background: #FFFFFF;
+
+    color: #D96522;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.expiration {
+    margin-top: 9px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.expiration.safe {
+    color: #529939;
+}
+
+.expiration.warning {
+    color: #A88A35;
+}
+
+.expiration.danger {
+    color: #C56B4F;
+}
+
+
+/* Delete */
+
+.delete-button {
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+
+    width: 25px;
+    height: 25px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: transparent;
+    color: #aaa;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.delete-button:hover {
+    background: #F0F0ED;
+    color: #555;
+}
+
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 900px) {
+
+    .ingredient-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .fridge-summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .fridge-page {
+        padding: 45px 20px 70px;
+    }
+
+    .fridge-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .fridge-header h1 {
+        font-size: 38px;
+    }
+
+    .add-ingredient-button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .fridge-content {
+        padding: 20px;
+    }
+
+    .ingredient-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   AI INGREDIENT UPLOAD PAGE
+========================================= */
+
+.upload-page {
+    min-height: calc(100vh - 78px);
+    padding: 80px 20px 100px;
+
+    background:
+        radial-gradient(circle at 50% 0%, #FFF8CF 0%, transparent 42%),
+        #F8F5EC;
+}
+
+.upload-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   Title
+========================= */
+
+.upload-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.upload-title .eyebrow {
+    margin-bottom: 18px;
+    color: #F27B35;
+}
+
+.upload-title h1 {
+    font-size: clamp(40px, 5vw, 58px);
+    line-height: 1.18;
+    letter-spacing: -3px;
+}
+
+.upload-title h1 span {
+    color: #F27B35; /* 메인 오렌지 강조 */
+}
+
+.upload-title>p:last-child {
+    margin-top: 22px;
+
+    color: #767676;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   Upload Box
+========================= */
+
+.upload-box {
+    position: relative;
+
+    padding: 65px 30px;
+
+    text-align: center;
+
+    background: #FFF8CF; /* 연노랑 박스 배경 */
+
+    border: 1.5px dashed #E5D8A3;
+    border-radius: 28px;
+
+    box-shadow:
+        0 20px 60px rgba(242, 123, 53, 0.07);
+
+    transition: 0.25s;
+}
+
+.upload-box:hover {
+    border-color: #F27B35;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 25px 70px rgba(242, 123, 53, 0.11);
+}
+
+
+/* Camera Icon */
+
+.upload-icon {
+    width: 82px;
+    height: 82px;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 24px;
+
+    background: #FFFFFF;
+
+    font-size: 38px;
+
+    box-shadow: 0 12px 30px rgba(242, 123, 53, 0.08);
+}
+
+.upload-box h2 {
+    font-size: 23px;
+    letter-spacing: -1px;
+}
+
+.upload-box>p:not(.upload-hint) {
+    margin-top: 10px;
+
+    color: #767676;
+    font-size: 14px;
+}
+
+
+/* Upload Button */
+
+.upload-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 27px;
+    padding: 14px 27px;
+
+    border-radius: 12px;
+
+    background: #F27B35; /* 오렌지 메인 버튼 */
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.upload-button:hover {
+    background: #D96522; /* 짙은 오렌지 호버 */
+    transform: translateY(-2px);
+
+    box-shadow: 0 10px 25px rgba(242, 123, 53, 0.25);
+}
+
+.upload-hint {
+    margin-top: 20px;
+
+    color: #A1A7A1;
+    font-size: 12px;
+}
+
+
+/* =========================
+   Image Preview
+========================= */
+
+.image-preview {
+    margin-top: 25px;
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    background: white;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 24px;
+
+    box-shadow: 0 15px 45px rgba(242, 123, 53, 0.07);
+}
+
+.image-preview img {
+    width: 180px;
+    height: 180px;
+
+    flex-shrink: 0;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+}
+
+.preview-info {
+    flex: 1;
+}
+
+.preview-info h3 {
+    font-size: 20px;
+    letter-spacing: -0.7px;
+}
+
+.preview-info p {
+    margin-top: 10px;
+
+    color: #767676;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* Analyze Button */
+
+.analyze-button {
+    margin-top: 22px;
+
+    padding: 14px 22px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #F27B35; /* 오렌지 분석 버튼 */
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.analyze-button:hover {
+    background: #D96522;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   Loading
+========================= */
+
+.analysis-loading {
+    margin-top: 25px;
+    padding: 55px 30px;
+
+    text-align: center;
+
+    background: white;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 24px;
+
+    box-shadow: 0 15px 45px rgba(242, 123, 53, 0.06);
+}
+
+.loading-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #FFF8CF;
+
+    font-size: 32px;
+
+    animation: aiPulse 1.5s infinite;
+}
+
+.analysis-loading h3 {
+    font-size: 19px;
+}
+
+.analysis-loading p {
+    margin-top: 8px;
+
+    color: #767676;
+    font-size: 14px;
+}
+
+@keyframes aiPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.08);
+        opacity: 0.7;
+    }
+}
+
+
+/* =========================
+   Result
+========================= */
+
+.analysis-result {
+    margin-top: 25px;
+    padding: 40px 30px;
+
+    text-align: center;
+
+    background: white;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 24px;
+
+    box-shadow: 0 15px 45px rgba(242, 123, 53, 0.07);
+}
+
+.result-icon {
+    font-size: 35px;
+}
+
+.analysis-result h2 {
+    margin-top: 12px;
+
+    font-size: 25px;
+    letter-spacing: -1px;
+}
+
+#result-list {
+    margin-top: 25px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+
+    text-align: left;
+}
+
+#result-list>* {
+    padding: 15px;
+
+    border-radius: 14px;
+
+    background: #FFF8CF;
+    border: 1px solid #E5D8A3;
+}
+
+.analysis-result .primary-button {
+    margin-top: 25px;
+    background: #F27B35;
+    color: white;
+}
+
+.analysis-result .primary-button:hover {
+    background: #D96522;
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 650px) {
+
+    .upload-page {
+        padding: 55px 18px 70px;
+    }
+
+    .upload-title h1 {
+        font-size: 40px;
+        letter-spacing: -2px;
+    }
+
+    .upload-title>p:last-child {
+        font-size: 14px;
+    }
+
+    .upload-box {
+        padding: 50px 20px;
+    }
+
+    .image-preview {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .image-preview img {
+        width: 100%;
+        height: 220px;
+    }
+
+    #result-list {
+        grid-template-columns: 1fr;
+    }
+
+    .analyze-button {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   Ingredient Add Modal
+========================================= */
+
+.ingredient-modal {
+    position: fixed;
+    inset: 0;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(30, 30, 30, 0.45);
+
+    z-index: 9999;
+}
+
+.ingredient-modal.show {
+    display: flex;
+}
+
+
+/* Modal Box */
+
+.ingredient-modal-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 520px;
+
+    padding: 40px;
+
+    background: white;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.18);
+
+    animation: modalAppear 0.25s ease;
+}
+
+
+/* Modal Animation */
+
+@keyframes modalAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* Close Button */
+
+.modal-close-button {
+    position: absolute;
+
+    top: 18px;
+    right: 18px;
+
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #F8F5EC;
+    color: #666;
+
+    font-size: 24px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.modal-close-button:hover {
+    background: #FFF8CF;
+    color: #333;
+}
+
+
+/* Modal Title */
+
+.ingredient-modal-content .eyebrow {
+    margin-bottom: 12px;
+    color: #F27B35;
+}
+
+.ingredient-modal-content h2 {
+    margin: 0;
+
+    font-size: 28px;
+    letter-spacing: -1.5px;
+    color: #1E1E1E;
+}
+
+.modal-description {
+    margin-top: 10px;
+    margin-bottom: 28px;
+
+    color: #767676;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* Add Method */
+
+.add-method-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+
+/* Method Card */
+
+.add-method-card {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 20px;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 18px;
+
+    background: #FFF8CF;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.add-method-card:hover {
+    transform: translateY(-2px);
+
+    background: white;
+
+    border-color: #F27B35;
+
+    box-shadow:
+        0 12px 30px rgba(242, 123, 53, 0.1);
+}
+
+
+/* Method Icon */
+
+.add-method-icon {
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 16px;
+
+    background: #FFFFFF;
+
+    font-size: 27px;
+}
+
+
+/* Method Text */
+
+.add-method-card h3 {
+    margin: 0 0 5px;
+
+    font-size: 17px;
+    letter-spacing: -0.5px;
+
+    color: #1E1E1E;
+}
+
+.add-method-card p {
+    margin: 0;
+
+    color: #767676;
+
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* Mobile */
+
+@media (max-width: 650px) {
+
+    .ingredient-modal {
+        padding: 16px;
+    }
+
+    .ingredient-modal-content {
+        padding: 32px 22px;
+        border-radius: 20px;
+    }
+
+    .ingredient-modal-content h2 {
+        font-size: 24px;
+    }
+
+    .add-method-card {
+        padding: 16px;
+    }
+
+    .add-method-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+    }
+}
+
+/* =========================
+   Manual Ingredient Form
+========================= */
+
+.manual-form {
+    display: none;
+}
+
+.manual-form.show {
+    display: block;
+}
+
+.manual-back-button {
+    border: none;
+    background: none;
+    padding: 0;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #F27B35;
+    cursor: pointer;
+}
+
+.form-group {
+    margin-top: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1E1E1E;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #E2DDD5;
+    border-radius: 12px;
+    background: #FFF8CF;
+    font-size: 15px;
+    color: #1E1E1E;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #F27B35;
+    background: white;
+}
+
+.manual-save-button {
+    width: 100%;
+    margin-top: 28px;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #F27B35;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.manual-save-button:hover {
+    background: #D96522;
+    opacity: 1;
+}
+
+/* =========================================
+   HOME FRIDGE STATUS
+========================================= */
+
+.home-fridge {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 40px 90px;
+}
+
+.home-fridge-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.home-fridge-header .eyebrow {
+    margin-bottom: 12px;
+    color: #F27B35;
+}
+
+.home-fridge-header h2 {
+    font-size: 34px;
+    letter-spacing: -1.5px;
+}
+
+.home-fridge-header p:last-child {
+    margin-top: 10px;
+    color: #767676;
+    font-size: 14px;
+}
+
+.home-fridge-button {
+    padding: 13px 20px;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 12px;
+
+    background: white;
+    color: #1E1E1E;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.home-fridge-button:hover {
+    background: #FFF8CF;
+    border-color: #F27B35;
+    transform: translateY(-2px);
+}
+
+.home-fridge-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.home-status-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 25px;
+
+    background: white;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 30px rgba(242, 123, 53, 0.04);
+
+    transition: 0.25s;
+}
+
+.home-status-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(242, 123, 53, 0.08);
+}
+
+.home-status-icon {
+    width: 54px;
+    height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 15px;
+
+    background: #FFF8CF;
+
+    font-size: 25px;
+}
+
+.home-status-card p {
+    margin-bottom: 5px;
+
+    color: #767676;
+    font-size: 13px;
+}
+
+.home-status-card strong {
+    font-size: 28px;
+    letter-spacing: -1px;
+}
+
+.home-status-card>div span {
+    margin-left: 3px;
+
+    color: #767676;
+    font-size: 13px;
+}
+
+
+/* Home Fridge Mobile */
+
+@media (max-width: 850px) {
+
+    .home-fridge {
+        padding: 65px 25px 75px;
+    }
+
+    .home-fridge-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .home-fridge-button {
+        width: 100%;
+    }
+
+    .home-fridge-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   FOOD WASTE REDUCTION
+========================================= */
+
+.food-waste {
+    padding: 90px 8% 100px;
+    background: #F8F5EC;
+}
+
+.food-waste-header {
+    max-width: 1100px;
+    margin: 0 auto 40px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.food-waste-header .eyebrow {
+    margin-bottom: 12px;
+    color: #F27B35;
+}
+
+.food-waste-header h2 {
+    font-size: 34px;
+    letter-spacing: -1.5px;
+}
+
+.food-waste-header p:last-child {
+    margin-top: 10px;
+    color: #767676;
+    font-size: 14px;
+}
+
+.food-waste-button {
+    padding: 13px 20px;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 12px;
+
+    background: white;
+    color: #1E1E1E;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.food-waste-button:hover {
+    background: #FFF8CF;
+    border-color: #F27B35;
+    transform: translateY(-2px);
+}
+
+
+/* Waste Section */
+
+.waste-section {
+    max-width: 1100px;
+    margin: 0 auto 18px;
+
+    padding: 25px;
+
+    background: white;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 30px rgba(242, 123, 53, 0.04);
+}
+
+.waste-section-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.waste-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 14px;
+
+    background: #FFF8CF;
+
+    font-size: 22px;
+}
+
+.waste-section-title h3 {
+    font-size: 17px;
+    letter-spacing: -0.5px;
+}
+
+.waste-section-title p {
+    margin-top: 5px;
+
+    color: #767676;
+    font-size: 12px;
+}
+
+
+/* Waste List */
+
+.waste-list {
+    margin-top: 20px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.waste-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    min-width: 190px;
+
+    padding: 13px 16px;
+
+    border-radius: 12px;
+
+    background: #FFF8CF;
+    border: 1px solid #E5D8A3;
+}
+
+.waste-item-name {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.waste-item-days {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.waste-item-days.urgent {
+    color: #F27B35;
+}
+
+.waste-item-days.warning {
+    color: #A88A35;
+}
+
+.waste-item-days.expired {
+    color: #B45F5F;
+}
+
+/* =========================================
+   HOME TODAY'S RECIPES
+========================================= */
+
+.home-recipes {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 40px 80px;
+}
+
+.home-recipes-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.home-recipes-header .eyebrow {
+    margin-bottom: 12px;
+    color: #F27B35;
+}
+
+.home-recipes-header h2 {
+    font-size: 34px;
+    letter-spacing: -1.5px;
+}
+
+.home-recipes-header p:last-child {
+    margin-top: 10px;
+    color: #767676;
+    font-size: 14px;
+}
+
+.home-recipes-button {
+    padding: 13px 20px;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 12px;
+
+    background: white;
+    color: #1E1E1E;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.home-recipes-button:hover {
+    background: #FFF8CF;
+    border-color: #F27B35;
+    transform: translateY(-2px);
+}
+
+
+/* Recipe Grid */
+
+.home-recipes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+
+/* Recipe Card */
+
+.home-recipe-card {
+    overflow: hidden;
+
+    background: white;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 30px rgba(242, 123, 53, 0.04);
+
+    transition: 0.25s;
+}
+
+.home-recipe-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 35px rgba(242, 123, 53, 0.09);
+}
+
+
+/* Image */
+
+.home-recipe-image {
+    width: 100%;
+    height: 180px;
+
+    overflow: hidden;
+
+    background: #FFF8CF;
+}
+
+.home-recipe-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.home-recipe-placeholder {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 45px;
+}
+
+
+/* Info */
+
+.home-recipe-info {
+    padding: 18px;
+}
+
+.home-recipe-info h3 {
+    font-size: 16px;
+    font-weight: 700;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.home-recipe-detail {
+    margin-top: 12px;
+
+    padding: 0;
+
+    border: none;
+    background: none;
+
+    color: #767676;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.home-recipe-detail:hover {
+    color: #F27B35;
+}
+
+
+/* Loading / Empty */
+
+.home-recipe-loading,
+.home-recipe-empty {
+    grid-column: 1 / -1;
+
+    padding: 35px;
+
+    text-align: center;
+
+    color: #767676;
+    font-size: 13px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 950px) {
+
+    .home-recipes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .home-recipes {
+        padding: 65px 25px 70px;
+    }
+
+    .home-recipes-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .home-recipes-button {
+        width: 100%;
+    }
+
+    .home-recipes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-recipe-image {
+        height: 200px;
+    }
+}
+
+/* ==========================================
+   구매 기록 상세 모달
+========================================== */
+
+.batch-detail-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+
+    background: rgba(30, 30, 30, 0.45);
+    backdrop-filter: blur(6px);
+}
+
+
+/* 모달 본체 */
+
+.batch-detail-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 520px;
+    max-height: 80vh;
+
+    overflow-y: auto;
+
+    padding: 36px;
+
+    background: #ffffff;
+    border-radius: 24px;
+
+    box-shadow:
+        0 24px 70px rgba(0, 0, 0, 0.18);
+}
+
+
+/* 닫기 버튼 */
+
+.batch-modal-close {
+    position: absolute;
+
+    top: 18px;
+    right: 18px;
+
+    width: 38px;
+    height: 38px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #F8F5EC;
+
+    font-size: 25px;
+    line-height: 1;
+
+    color: #555;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.batch-modal-close:hover {
+    background: #FFF8CF;
+    transform: rotate(90deg);
+}
+
+
+/* 헤더 */
+
+.batch-header {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    margin-bottom: 30px;
+}
+
+
+.batch-icon {
+    width: 70px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 20px;
+
+    background: #FFF8CF;
+
+    font-size: 38px;
+}
+
+
+.batch-header h2 {
+    margin: 4px 0 5px;
+
+    font-size: 27px;
+
+    color: #1E1E1E;
+}
+
+
+.batch-header p:last-child {
+    margin: 0;
+
+    color: #767676;
+
+    font-size: 15px;
+}
+
+
+/* 구매 기록 목록 */
+
+.batch-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+
+/* 구매 기록 하나 */
+
+.batch-item {
+    padding: 20px;
+
+    border: 1px solid #E2DDD5;
+
+    border-radius: 18px;
+
+    background: #FFF8CF;
+
+    transition: 0.2s ease;
+}
+
+.batch-item:hover {
+    border-color: #F27B35;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 8px 20px rgba(242, 123, 53, 0.08);
+}
+
+
+/* 구매 기록 번호 */
+
+.batch-number {
+    margin-bottom: 12px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: #F27B35;
+}
+
+/* 수량 + 유통기한 */
+
+.batch-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+}
+
+
+.batch-main strong {
+    font-size: 20px;
+
+    color: #1E1E1E;
+}
+
+
+.batch-main span {
+    font-size: 14px;
+
+    color: #767676;
+}
+
+
+/* 상태 */
+
+.batch-status {
+    margin-top: 12px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* 상태별 색상 */
+
+.batch-status.safe {
+    color: #529939;
+}
+
+.batch-status.warning {
+    color: #A88A35;
+}
+
+.batch-status.danger {
+    color: #C56B4F;
+}
+
+.batch-status.expired {
+    color: #767676;
+}
+
+.batch-status.unknown {
+    color: #A1A7A1;
+}
+
+
+/* ==========================================
+   냉장고 카드 클릭 가능 표시
+========================================== */
+
+.fridge-ingredient-card {
+    cursor: pointer;
+}
+
+.fridge-ingredient-card:hover {
+    transform: translateY(-3px);
+}
+
+
+/* 삭제 버튼은 카드 클릭과 분리 */
+
+.fridge-ingredient-card .delete-button {
+    cursor: pointer;
+    z-index: 5;
+}
+
+
+/* ==========================================
+   모바일
+========================================== */
+
+@media (max-width: 600px) {
+
+    .batch-detail-modal {
+        padding: 15px;
+    }
+
+    .batch-detail-content {
+        padding: 28px 20px;
+
+        border-radius: 20px;
+    }
+
+    .batch-header {
+        gap: 13px;
+    }
+
+    .batch-icon {
+        width: 58px;
+        height: 58px;
+
+        font-size: 30px;
+
+        border-radius: 16px;
+    }
+
+    .batch-header h2 {
+        font-size: 23px;
+    }
+
+    .batch-main {
+        align-items: flex-start;
+        flex-direction: column;
+
+        gap: 6px;
+    }
+
+}
+
+/* =========================
+   구매 기록 액션
+========================= */
+
+.batch-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+
+/* 수량 감소 */
+
+.batch-decrease-btn {
+    height: 32px;
+    padding: 0 12px;
+
+    border: 1px solid #E2DDD5;
+    border-radius: 8px;
+
+    background: transparent;
+    color: #767676;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.batch-decrease-btn:hover {
+    background: #FFF8CF;
+    border-color: #F27B35;
+    color: #1E1E1E;
+}
+
+
+/* 기록 삭제 */
+
+.batch-delete-btn {
+    width: 32px;
+    height: 32px;
+
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    background: transparent;
+    color: #A1A7A1;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.batch-delete-btn::before {
+    content: "🗑";
+}
+
+.batch-delete-btn {
+    font-size: 0;
+}
+
+.batch-delete-btn::before {
+    font-size: 14px;
+}
+
+.batch-delete-btn:hover {
+    background: #FFF5F4;
+    color: #B34F48;
+}
+
+
+/* 모바일 */
+
+@media (max-width: 600px) {
+
+    .batch-actions {
+        justify-content: flex-end;
+    }
+
+}
+
+/* =========================
+   구매 기록 상태별 색상
+========================= */
+
+.batch-item {
+    border: 1px solid #E2DDD5;
+    background: #FFF8CF;
+    transition: 0.2s ease;
+}
+
+/* 유통기한 지남 */
+.batch-item.expired {
+    background: #FFF5F4;
+    border-color: #E4AAA5;
+}
+
+/* 0~3일 - 임박 */
+.batch-item.danger {
+    background: #FFF9F6;
+    border-color: #E8B39F;
+}
+
+/* 4~7일 - 주의 */
+.batch-item.warning {
+    background: #FFFDF3;
+    border-color: #E5D59A;
+}
+
+/* 8일 이상 - 신선 */
+.batch-item.safe {
+    background: #F6FAF5;
+    border-color: #BDD4B8;
+}
+
+/* =========================
+   먼저 먹어야 할 재료
+========================= */
+
+.urgent-ingredients {
+    margin-bottom: 42px;
+    padding: 24px 26px;
+
+    background: #FFF8CF;
+    border: 1px solid #E5D8A3;
+    border-radius: 20px;
+}
+
+.urgent-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+
+    margin-bottom: 20px;
+}
+
+.urgent-header h2 {
+    margin-top: 5px;
+
+    font-size: 22px;
+    font-weight: 700;
+    color: #1E1E1E;
+}
+
+.urgent-description {
+    color: #767676;
+    font-size: 13px;
+}
+
+.urgent-ingredient-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.urgent-ingredient-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    min-height: 68px;
+    padding: 12px 14px;
+
+    border: 1px solid;
+    border-radius: 14px;
+
+    transition: 0.2s ease;
+}
+
+.urgent-ingredient-item:hover {
+    transform: translateY(-2px);
+}
+
+.urgent-ingredient-item.danger {
+    background: #FFF9F6;
+    border-color: #E8B39F;
+}
+
+.urgent-ingredient-item.expired {
+    background: #FFF5F4;
+    border-color: #E4AAA5;
+}
+
+.urgent-ingredient-icon {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: white;
+    border-radius: 11px;
+
+    font-size: 22px;
+}
+
+.urgent-ingredient-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+
+    flex: 1;
+}
+
+.urgent-ingredient-info strong {
+    font-size: 14px;
+    color: #1E1E1E;
+}
+
+.urgent-ingredient-info span {
+    font-size: 12px;
+    color: #767676;
+}
+
+.urgent-ingredient-days {
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.urgent-ingredient-item.danger .urgent-ingredient-days {
+    color: #F27B35;
+}
+
+.urgent-ingredient-item.expired .urgent-ingredient-days {
+    color: #B34F48;
+}
+
+.urgent-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 20px;
+
+    color: #767676;
+    font-size: 13px;
+}
+
+@media (max-width: 900px) {
+
+    .urgent-ingredient-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .urgent-ingredients {
+        padding: 20px;
+    }
+
+    .urgent-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .urgent-ingredient-list {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* 반응형 */
+
+@media (max-width: 900px) {
+
+    .urgent-items-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .urgent-items-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================
+   AI 먼저 먹을 재료 추천
+========================= */
+
+.urgent-ai-reason {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 14px;
+    padding: 13px 16px;
+
+    background: #FFF8CF;
+    border: 1px solid #E5D8A3;
+    border-radius: 12px;
+}
+
+.urgent-ai-icon {
+    flex-shrink: 0;
+    font-size: 17px;
+}
+
+.urgent-ai-reason p {
+    margin: 0;
+
+    font-size: 13px;
+    line-height: 1.5;
+    color: #767676;
+}
+
+/* =========================
+   임박 재료 해결 배지
+========================= */
+
+.urgent-recipe-badge {
+    display: inline-flex;
+    align-items: center;
+
+    width: fit-content;
+
+    margin-bottom: 8px;
+    padding: 5px 9px;
+
+    background: #FFF5F4;
+    border: 1px solid #E8B39F;
+    border-radius: 7px;
+
+    color: #F27B35;
+
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* ==========================================================================
+   알고먹자 (Algo Meokja) - Orange Design System
+   ========================================================================== */
+
+:root {
+    /* Color Palette */
+    --primary-color: #F27B35;
+    --primary-hover: #D96522;
+    --primary-light: #FFF8CF;
+    --accent-color: #E5D8A3;
+
+    --bg-main: #F8F5EC;
+    --bg-card: #FFFFFF;
+
+    --text-dark: #1E1E1E;
+    --text-muted: #767676;
+    --text-light: #A1A7A1;
+
+    --border-color: #E2DDD5;
+    --border-radius-lg: 20px;
+    --border-radius-md: 14px;
+    --border-radius-sm: 8px;
+
+    /* Status Colors */
+    --status-urgent: #E05A47;
+    --status-urgent-bg: #FFF5F4;
+    --status-warning: #D99B26;
+    --status-warning-bg: #FFFDF3;
+    --status-expired: #8C857B;
+    --status-expired-bg: #F0EDE6;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 10px 25px -5px rgba(242, 123, 53, 0.08);
+    --shadow-lg: 0 20px 30px -10px rgba(242, 123, 53, 0.12);
+
+    /* Transitions */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Typography Helpers */
+.eyebrow {
+    font-size: 0.825rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+/* Header */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(248, 245, 236, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+.logo-icon {
+    font-size: 1.6rem;
+    background: var(--primary-light);
+    padding: 6px;
+    border-radius: 12px;
+}
+
+.nav {
+    display: flex;
+    gap: 32px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: var(--transition);
+    position: relative;
+    padding: 4px 0;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.nav a.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary-color);
+    border-radius: 2px;
+}
+
+.profile-button {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    transition: var(--transition);
+}
+
+.profile-button:hover {
+    background: var(--primary-light);
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 0;
+}
+
+/* Main & Upload Container */
+.upload-page {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1.5rem;
+}
+
+.upload-container {
+    width: 100%;
+    max-width: 520px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.upload-title {
+    text-align: center;
+}
+
+.upload-title h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    line-height: 1.3;
+    margin-bottom: 1rem;
+}
+
+.upload-title h1 span {
+    color: var(--primary-color);
+}
+
+.upload-title p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   알고먹자 (Algo Meokja) - Palette Matched Design System
+   ========================================================================== */
+
+:root {
+    /* Image-based Color Palette */
+    --primary-color: #F27B35;         /* 메인 주황색 (버튼, 포인트) */
+    --primary-hover: #D96522;         /* 호버 시 짙은 주황 */
+    --primary-light: #FFF8CF;         /* 연노랑 (입력창 배경, 하이라이트) */
+    --accent-color: #C9E4DE;          /* 서브 민트/초록 톤 */
+
+    --bg-main: #F8F5EC;               /* 메인 크림톤 배경 */
+    --bg-card: #FFFFFF;               /* 흰색 카드 배경 */
+
+    --text-dark: #1E1E1E;             /* 짙은 메인 글자색 */
+    --text-muted: #767676;            /* 보조 글자색 */
+    --text-light: #A1A7A1;            /* 옅은 글자색 */
+
+    --border-color: #E2DDD5;          /* 테두리 경계선 */
+    --border-radius-lg: 20px;
+    --border-radius-md: 14px;
+    --border-radius-sm: 8px;
+
+    /* Status Colors */
+    --status-urgent: #E05A47;
+    --status-urgent-bg: #FFF5F4;
+    --status-warning: #D99B26;
+    --status-warning-bg: #FFFDF3;
+    --status-expired: #8C857B;
+    --status-expired-bg: #F0EDE6;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 10px 25px -5px rgba(242, 123, 53, 0.08);
+    --shadow-lg: 0 20px 30px -10px rgba(0, 0, 0, 0.1);
+    --shadow-float: 0 14px 28px rgba(242, 123, 53, 0.2);
+
+    /* Transitions */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    flex: 1;
+}
+
+/* Typography Helpers */
+.eyebrow {
+    font-size: 0.825rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+/* Header */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(248, 245, 236, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+.logo-icon {
+    font-size: 1.6rem;
+    background: var(--primary-light);
+    padding: 6px;
+    border-radius: 12px;
+}
+
+.nav {
+    display: flex;
+    gap: 32px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: var(--transition);
+    position: relative;
+    padding: 4px 0;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: var(--primary-color);
+}
+
+.nav a.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary-color);
+    border-radius: 2px;
+}
+
+.profile-button {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    transition: var(--transition);
+}
+
+.profile-button:hover {
+    background: var(--primary-light);
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+/* Buttons */
+.primary-button,
+.analyze-button,
+.upload-button {
+    background-color: var(--primary-color) !important;
+    color: #ffffff !important;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(242, 123, 53, 0.35);
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.primary-button:hover,
+.analyze-button:hover,
+.upload-button:hover {
+    background-color: var(--primary-hover) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(242, 123, 53, 0.45);
+}
+
+.secondary-button {
+    border: 1px solid var(--border-color);
+    background: var(--bg-card);
+    color: var(--text-dark);
+    padding: 14px 24px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.secondary-button:hover {
+    background: var(--primary-light);
+    border-color: #E5D8A3;
+}
+
+/* Form Inputs (로그인 / 입력폼 용) */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    background-color: var(--primary-light) !important;
+    border: 1px solid #E5D8A3 !important;
+    color: var(--text-dark);
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 0.95rem;
+    transition: var(--transition);
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: var(--primary-color) !important;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(242, 123, 53, 0.15);
+}
+
+/* Upload Box */
+.upload-box {
+    background-color: var(--primary-light) !important;
+    border: 2px dashed #E5D8A3 !important;
+    border-radius: 24px;
+    padding: 60px 30px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.upload-icon {
+    background-color: #ffffff;
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    margin: 0 auto 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.upload-box h2 {
+    font-size: 1.25rem;
+    color: var(--text-dark);
+}
+
+.upload-box p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.upload-hint {
+    font-size: 0.8rem !important;
+    color: var(--text-light) !important;
+}
+
+/* Preview & Dynamic Sections */
+.image-preview,
+.analysis-loading,
+.analysis-result {
+    background-color: var(--bg-card);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.04);
+    border: 1px solid var(--border-color);
+    text-align: center;
+}
+
+#preview-image {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+
+.preview-info h3 {
+    margin-bottom: 0.5rem;
+    color: var(--text-dark);
+}
+
+.preview-info p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.2rem;
+}
+
+.analysis-loading {
+    background-color: var(--primary-light) !important;
+    border: none;
+    border-radius: 24px;
+    padding: 50px 30px;
+}
+
+.loading-icon {
+    background-color: #ffffff;
+    border-radius: 50%;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.analysis-loading h3 {
+    color: var(--primary-hover);
+}
+
+.analysis-loading p {
+    color: var(--text-muted);
+}
+
+.result-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+#result-list {
+    margin: 1.5rem 0;
+    text-align: left;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border-color);
+    background: var(--bg-main);
+}

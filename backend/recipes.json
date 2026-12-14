@@ -1,0 +1,10378 @@
+[
+  {
+    "name": "간장비빔밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "계란",
+      "간장",
+      "참기름",
+      "김"
+    ],
+    "image": "/static/images/recipes/ganjang-bibimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "간장계란밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "계란",
+      "간장",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/ganjang-gyeran-bap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치볶음밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김치볶음밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "참치",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tuna-kimchi-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우볶음밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "새우",
+      "계란",
+      "당근",
+      "대파"
+    ],
+    "image": "/static/images/recipes/shrimp-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기볶음밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "당근",
+      "양파",
+      "계란"
+    ],
+    "image": "/static/images/recipes/beef-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기볶음밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "돼지고기",
+      "양파",
+      "당근",
+      "대파"
+    ],
+    "image": "/static/images/recipes/pork-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "제육덮밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "돼지고기",
+      "양파",
+      "고추장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/jeyuk-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기덮밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "양파",
+      "간장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/bulgogi-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어덮밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "오징어",
+      "양파",
+      "고추장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/ojingeo-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "김",
+      "계란",
+      "당근",
+      "단무지",
+      "시금치"
+    ],
+    "image": "/static/images/recipes/gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "김",
+      "참치",
+      "계란",
+      "당근",
+      "단무지"
+    ],
+    "image": "/static/images/recipes/tuna-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈김밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "김",
+      "치즈",
+      "계란",
+      "당근",
+      "단무지"
+    ],
+    "image": "/static/images/recipes/cheese-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "주먹밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "김",
+      "참기름",
+      "소금"
+    ],
+    "image": "/static/images/recipes/jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치주먹밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "김",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/kimchi-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기",
+    "category": "한식",
+    "ingredients": [
+      "소고기",
+      "양파",
+      "대파",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/bulgogi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소불고기",
+    "category": "한식",
+    "ingredients": [
+      "소고기",
+      "양파",
+      "대파",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/sobulgogi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지불고기",
+    "category": "한식",
+    "ingredients": [
+      "돼지고기",
+      "양파",
+      "대파",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/dwaeji-bulgogi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "제육볶음",
+    "category": "한식",
+    "ingredients": [
+      "돼지고기",
+      "양파",
+      "대파",
+      "고추장",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/jeyuk-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추장삼겹살",
+    "category": "한식",
+    "ingredients": [
+      "삼겹살",
+      "고추장",
+      "고춧가루",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/gochujang-samgyeopsal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "삼겹살구이",
+    "category": "한식",
+    "ingredients": [
+      "삼겹살",
+      "마늘",
+      "상추",
+      "쌈장"
+    ],
+    "image": "/static/images/recipes/samgyeopsal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "목살구이",
+    "category": "한식",
+    "ingredients": [
+      "목살",
+      "마늘",
+      "상추",
+      "쌈장"
+    ],
+    "image": "/static/images/recipes/moksal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기구이",
+    "category": "한식",
+    "ingredients": [
+      "소고기",
+      "마늘",
+      "소금",
+      "후추"
+    ],
+    "image": "/static/images/recipes/beef-grill.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡갈비",
+    "category": "한식",
+    "ingredients": [
+      "소고기",
+      "돼지고기",
+      "양파",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/tteokgalbi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "갈비찜",
+    "category": "한식",
+    "ingredients": [
+      "소갈비",
+      "무",
+      "당근",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/galbijjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지갈비찜",
+    "category": "한식",
+    "ingredients": [
+      "돼지갈비",
+      "감자",
+      "당근",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/dwaeji-galbijjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "찜닭",
+    "category": "한식",
+    "ingredients": [
+      "닭고기",
+      "감자",
+      "당근",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/jjimdak.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭볶음탕",
+    "category": "한식",
+    "ingredients": [
+      "닭고기",
+      "감자",
+      "당근",
+      "양파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/dakbokkeumtang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭갈비",
+    "category": "한식",
+    "ingredients": [
+      "닭고기",
+      "양배추",
+      "고구마",
+      "양파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/dakgalbi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭강정",
+    "category": "한식",
+    "ingredients": [
+      "닭고기",
+      "고추장",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/dakgangjeong.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭튀김",
+    "category": "한식",
+    "ingredients": [
+      "닭고기",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/dak-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭꼬치",
+    "category": "한식",
+    "ingredients": [
+      "닭고기",
+      "대파",
+      "간장",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/dak-kkochi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭백숙",
+    "category": "한식",
+    "ingredients": [
+      "닭고기",
+      "마늘",
+      "대파"
+    ],
+    "image": "/static/images/recipes/dak-baeksuk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "삼계탕",
+    "category": "한식",
+    "ingredients": [
+      "닭고기",
+      "찹쌀",
+      "마늘",
+      "대추"
+    ],
+    "image": "/static/images/recipes/samgyetang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭곰탕",
+    "category": "한식",
+    "ingredients": [
+      "닭고기",
+      "대파",
+      "마늘",
+      "소금"
+    ],
+    "image": "/static/images/recipes/dak-gomtang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "보쌈",
+    "category": "한식",
+    "ingredients": [
+      "돼지고기",
+      "배추",
+      "마늘",
+      "쌈장"
+    ],
+    "image": "/static/images/recipes/bossam.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "수육",
+    "category": "한식",
+    "ingredients": [
+      "돼지고기",
+      "대파",
+      "마늘",
+      "된장"
+    ],
+    "image": "/static/images/recipes/suyuk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "장조림",
+    "category": "한식",
+    "ingredients": [
+      "소고기",
+      "계란",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/jangjorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "메추리알장조림",
+    "category": "한식",
+    "ingredients": [
+      "메추리알",
+      "간장",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/mechurial-jangjorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란장조림",
+    "category": "한식",
+    "ingredients": [
+      "계란",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/gyeran-jangjorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란말이",
+    "category": "한식",
+    "ingredients": [
+      "계란",
+      "대파",
+      "당근"
+    ],
+    "image": "/static/images/recipes/gyeran-mari.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈계란말이",
+    "category": "한식",
+    "ingredients": [
+      "계란",
+      "치즈",
+      "대파"
+    ],
+    "image": "/static/images/recipes/cheese-gyeran-mari.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란찜",
+    "category": "한식",
+    "ingredients": [
+      "계란",
+      "대파",
+      "소금"
+    ],
+    "image": "/static/images/recipes/gyeran-jjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란볶음밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "계란",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/gyeran-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란부침",
+    "category": "한식",
+    "ingredients": [
+      "계란",
+      "대파",
+      "소금"
+    ],
+    "image": "/static/images/recipes/gyeran-buchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부조림",
+    "category": "한식",
+    "ingredients": [
+      "두부",
+      "양파",
+      "대파",
+      "간장",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/dubu-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부부침",
+    "category": "한식",
+    "ingredients": [
+      "두부",
+      "계란",
+      "소금"
+    ],
+    "image": "/static/images/recipes/dubu-buchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부김치",
+    "category": "한식",
+    "ingredients": [
+      "두부",
+      "김치",
+      "돼지고기",
+      "대파"
+    ],
+    "image": "/static/images/recipes/dubu-kimchi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부김치볶음",
+    "category": "한식",
+    "ingredients": [
+      "두부",
+      "김치",
+      "돼지고기",
+      "양파"
+    ],
+    "image": "/static/images/recipes/dubu-kimchi-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치볶음",
+    "category": "한식",
+    "ingredients": [
+      "김치",
+      "대파",
+      "설탕",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/kimchi-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치찜",
+    "category": "한식",
+    "ingredients": [
+      "김치",
+      "돼지고기",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-jjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치전",
+    "category": "한식",
+    "ingredients": [
+      "김치",
+      "밀가루",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈김치전",
+    "category": "한식",
+    "ingredients": [
+      "김치",
+      "밀가루",
+      "치즈",
+      "대파"
+    ],
+    "image": "/static/images/recipes/cheese-kimchi-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "파전",
+    "category": "한식",
+    "ingredients": [
+      "대파",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/pajeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "부추전",
+    "category": "한식",
+    "ingredients": [
+      "부추",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/buchujeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자전",
+    "category": "한식",
+    "ingredients": [
+      "감자",
+      "소금"
+    ],
+    "image": "/static/images/recipes/gamjajeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우전",
+    "category": "한식",
+    "ingredients": [
+      "새우",
+      "계란",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/saewoo-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버섯전",
+    "category": "한식",
+    "ingredients": [
+      "버섯",
+      "계란",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/beoseot-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "애호박전",
+    "category": "한식",
+    "ingredients": [
+      "애호박",
+      "계란",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/aehobak-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자볶음",
+    "category": "한식",
+    "ingredients": [
+      "감자",
+      "양파",
+      "당근"
+    ],
+    "image": "/static/images/recipes/gamja-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자채볶음",
+    "category": "한식",
+    "ingredients": [
+      "감자",
+      "양파",
+      "당근"
+    ],
+    "image": "/static/images/recipes/gamja-chae-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자조림",
+    "category": "한식",
+    "ingredients": [
+      "감자",
+      "간장",
+      "설탕",
+      "양파"
+    ],
+    "image": "/static/images/recipes/gamja-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "애호박볶음",
+    "category": "한식",
+    "ingredients": [
+      "애호박",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/aehobak-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "가지볶음",
+    "category": "한식",
+    "ingredients": [
+      "가지",
+      "양파",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/gaji-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버섯볶음",
+    "category": "한식",
+    "ingredients": [
+      "버섯",
+      "양파",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/beoseot-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "양배추볶음",
+    "category": "한식",
+    "ingredients": [
+      "양배추",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/yangbaechu-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소시지야채볶음",
+    "category": "한식",
+    "ingredients": [
+      "소시지",
+      "양파",
+      "당근",
+      "피망"
+    ],
+    "image": "/static/images/recipes/sausage-yachae-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "어묵볶음",
+    "category": "한식",
+    "ingredients": [
+      "어묵",
+      "양파",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/eomuk-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "멸치볶음",
+    "category": "한식",
+    "ingredients": [
+      "멸치",
+      "간장",
+      "설탕",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/myeolchi-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "진미채볶음",
+    "category": "한식",
+    "ingredients": [
+      "진미채",
+      "고추장",
+      "마요네즈",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/jinmichae-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "연근조림",
+    "category": "한식",
+    "ingredients": [
+      "연근",
+      "간장",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/yeongeun-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "콩나물무침",
+    "category": "한식",
+    "ingredients": [
+      "콩나물",
+      "대파",
+      "마늘",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/kongnamul-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "시금치나물",
+    "category": "한식",
+    "ingredients": [
+      "시금치",
+      "마늘",
+      "참기름",
+      "소금"
+    ],
+    "image": "/static/images/recipes/sigeumchi-namul.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "시금치무침",
+    "category": "한식",
+    "ingredients": [
+      "시금치",
+      "마늘",
+      "참기름",
+      "간장"
+    ],
+    "image": "/static/images/recipes/sigeumchi-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오이무침",
+    "category": "한식",
+    "ingredients": [
+      "오이",
+      "고춧가루",
+      "식초",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/oi-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "무생채",
+    "category": "한식",
+    "ingredients": [
+      "무",
+      "고춧가루",
+      "식초",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/mu-saengchae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "브로콜리무침",
+    "category": "한식",
+    "ingredients": [
+      "브로콜리",
+      "마늘",
+      "참기름",
+      "소금"
+    ],
+    "image": "/static/images/recipes/broccoli-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "양배추쌈",
+    "category": "한식",
+    "ingredients": [
+      "양배추",
+      "쌈장"
+    ],
+    "image": "/static/images/recipes/yangbaechu-ssam.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "잡채",
+    "category": "한식",
+    "ingredients": [
+      "당면",
+      "소고기",
+      "당근",
+      "양파",
+      "시금치"
+    ],
+    "image": "/static/images/recipes/japchae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "잔치국수",
+    "category": "한식",
+    "ingredients": [
+      "소면",
+      "계란",
+      "애호박",
+      "당근",
+      "대파"
+    ],
+    "image": "/static/images/recipes/janchi-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "비빔국수",
+    "category": "한식",
+    "ingredients": [
+      "소면",
+      "고추장",
+      "오이",
+      "김치"
+    ],
+    "image": "/static/images/recipes/bibim-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치말이국수",
+    "category": "한식",
+    "ingredients": [
+      "소면",
+      "김치",
+      "오이",
+      "김"
+    ],
+    "image": "/static/images/recipes/kimchi-mari-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "칼국수",
+    "category": "한식",
+    "ingredients": [
+      "칼국수면",
+      "애호박",
+      "감자",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kalguksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "수제비",
+    "category": "한식",
+    "ingredients": [
+      "밀가루",
+      "감자",
+      "애호박",
+      "대파"
+    ],
+    "image": "/static/images/recipes/sujebi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "냉면",
+    "category": "한식",
+    "ingredients": [
+      "냉면",
+      "오이",
+      "계란",
+      "무"
+    ],
+    "image": "/static/images/recipes/naengmyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "라면",
+    "category": "한식",
+    "ingredients": [
+      "라면",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈라면",
+    "category": "한식",
+    "ingredients": [
+      "라면",
+      "치즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/cheese-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "볶음라면",
+    "category": "한식",
+    "ingredients": [
+      "라면",
+      "대파",
+      "계란"
+    ],
+    "image": "/static/images/recipes/bokkeum-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "라볶이",
+    "category": "한식",
+    "ingredients": [
+      "라면",
+      "떡",
+      "고추장",
+      "어묵"
+    ],
+    "image": "/static/images/recipes/rabokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡볶이",
+    "category": "한식",
+    "ingredients": [
+      "떡",
+      "어묵",
+      "고추장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "궁중떡볶이",
+    "category": "한식",
+    "ingredients": [
+      "떡",
+      "소고기",
+      "당근",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/gungjung-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡꼬치",
+    "category": "한식",
+    "ingredients": [
+      "떡",
+      "고추장",
+      "케첩",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/tteok-kkochi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치만두",
+    "category": "한식",
+    "ingredients": [
+      "만두피",
+      "김치",
+      "돼지고기",
+      "두부"
+    ],
+    "image": "/static/images/recipes/kimchi-mandu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고기만두",
+    "category": "한식",
+    "ingredients": [
+      "만두피",
+      "돼지고기",
+      "두부",
+      "부추"
+    ],
+    "image": "/static/images/recipes/gogi-mandu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치만두전골",
+    "category": "한식",
+    "ingredients": [
+      "김치만두",
+      "김치",
+      "두부",
+      "대파",
+      "버섯"
+    ],
+    "image": "/static/images/recipes/kimchi-mandu-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버섯전골",
+    "category": "한식",
+    "ingredients": [
+      "버섯",
+      "두부",
+      "소고기",
+      "대파"
+    ],
+    "image": "/static/images/recipes/beoseot-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고등어구이",
+    "category": "한식",
+    "ingredients": [
+      "고등어",
+      "소금"
+    ],
+    "image": "/static/images/recipes/godeungeo-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고등어조림",
+    "category": "한식",
+    "ingredients": [
+      "고등어",
+      "무",
+      "양파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/godeungeo-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "갈치조림",
+    "category": "한식",
+    "ingredients": [
+      "갈치",
+      "무",
+      "양파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/galchi-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "연어구이",
+    "category": "한식",
+    "ingredients": [
+      "연어",
+      "소금",
+      "후추"
+    ],
+    "image": "/static/images/recipes/yeoneo-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어볶음",
+    "category": "한식",
+    "ingredients": [
+      "오징어",
+      "양파",
+      "대파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/ojingeo-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어무침",
+    "category": "한식",
+    "ingredients": [
+      "오징어",
+      "오이",
+      "양파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/ojingeo-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "낙지볶음",
+    "category": "한식",
+    "ingredients": [
+      "낙지",
+      "양파",
+      "대파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/nakji-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우볶음",
+    "category": "한식",
+    "ingredients": [
+      "새우",
+      "마늘",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/saewoo-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "마파두부",
+    "category": "한식",
+    "ingredients": [
+      "두부",
+      "돼지고기",
+      "대파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/mapo-dubu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치밥",
+    "category": "한식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "계란",
+      "김"
+    ],
+    "image": "/static/images/recipes/kimchi-bap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치삼겹살",
+    "category": "한식",
+    "ingredients": [
+      "삼겹살",
+      "김치",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-samgyeopsal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부김치전골",
+    "category": "한식",
+    "ingredients": [
+      "두부",
+      "김치",
+      "돼지고기",
+      "대파"
+    ],
+    "image": "/static/images/recipes/dubu-kimchi-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고기전",
+    "category": "한식",
+    "ingredients": [
+      "돼지고기",
+      "두부",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gogi-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "동그랑땡",
+    "category": "한식",
+    "ingredients": [
+      "돼지고기",
+      "두부",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/donggeurangttaeng.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "육개장",
+    "category": "한식",
+    "ingredients": [
+      "소고기",
+      "대파",
+      "고사리",
+      "숙주",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/yukgaejang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "갈비탕",
+    "category": "한식",
+    "ingredients": [
+      "소갈비",
+      "무",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/galbitang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "설렁탕",
+    "category": "한식",
+    "ingredients": [
+      "소고기",
+      "대파"
+    ],
+    "image": "/static/images/recipes/seolleongtang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "곰탕",
+    "category": "한식",
+    "ingredients": [
+      "소고기",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/gomtang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자탕",
+    "category": "한식",
+    "ingredients": [
+      "돼지등뼈",
+      "감자",
+      "우거지",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gamjatang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭도리탕",
+    "category": "한식",
+    "ingredients": [
+      "닭고기",
+      "감자",
+      "당근",
+      "양파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/dakdoritang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추장불고기",
+    "category": "한식",
+    "ingredients": [
+      "돼지고기",
+      "고추장",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gochujang-bulgogi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "간장불고기",
+    "category": "한식",
+    "ingredients": [
+      "돼지고기",
+      "간장",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/ganjang-bulgogi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡볶이",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "어묵",
+      "고추장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈떡볶이",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "어묵",
+      "고추장",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/cheese-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "라볶이",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "라면",
+      "어묵",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/rabokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈라볶이",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "라면",
+      "치즈",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/cheese-rabokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "궁중떡볶이",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "소고기",
+      "당근",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/gungjung-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "간장떡볶이",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "간장",
+      "대파",
+      "양파"
+    ],
+    "image": "/static/images/recipes/ganjang-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "짜장떡볶이",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "어묵",
+      "짜장소스",
+      "양파"
+    ],
+    "image": "/static/images/recipes/jjajang-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "로제떡볶이",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "우유",
+      "생크림",
+      "고추장",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/rose-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "마라떡볶이",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "어묵",
+      "마라소스",
+      "대파"
+    ],
+    "image": "/static/images/recipes/mala-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "국물떡볶이",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "어묵",
+      "고추장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gukmul-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "즉석떡볶이",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "어묵",
+      "라면",
+      "양배추",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/instant-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡꼬치",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "고추장",
+      "케첩",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/tteok-kkochi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈떡꼬치",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "치즈",
+      "고추장",
+      "케첩"
+    ],
+    "image": "/static/images/recipes/cheese-tteok-kkochi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "순대",
+    "category": "분식",
+    "ingredients": [
+      "순대",
+      "소금"
+    ],
+    "image": "/static/images/recipes/sundae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "순대볶음",
+    "category": "분식",
+    "ingredients": [
+      "순대",
+      "양배추",
+      "양파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/sundae-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "백순대볶음",
+    "category": "분식",
+    "ingredients": [
+      "순대",
+      "양배추",
+      "양파",
+      "들깨가루"
+    ],
+    "image": "/static/images/recipes/baeksundae-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "튀김",
+    "category": "분식",
+    "ingredients": [
+      "고구마",
+      "오징어",
+      "새우",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고구마튀김",
+    "category": "분식",
+    "ingredients": [
+      "고구마",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/goguma-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김말이튀김",
+    "category": "분식",
+    "ingredients": [
+      "김",
+      "당면",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/gimmari-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어튀김",
+    "category": "분식",
+    "ingredients": [
+      "오징어",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/ojingeo-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우튀김",
+    "category": "분식",
+    "ingredients": [
+      "새우",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/saewoo-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "야채튀김",
+    "category": "분식",
+    "ingredients": [
+      "고구마",
+      "당근",
+      "양파",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/yachae-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추튀김",
+    "category": "분식",
+    "ingredients": [
+      "고추",
+      "돼지고기",
+      "두부",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/gochu-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "만두튀김",
+    "category": "분식",
+    "ingredients": [
+      "만두",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/mandu-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡튀김",
+    "category": "분식",
+    "ingredients": [
+      "떡",
+      "식용유",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/tteok-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치만두",
+    "category": "분식",
+    "ingredients": [
+      "만두피",
+      "김치",
+      "돼지고기",
+      "두부"
+    ],
+    "image": "/static/images/recipes/kimchi-mandu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고기만두",
+    "category": "분식",
+    "ingredients": [
+      "만두피",
+      "돼지고기",
+      "두부",
+      "부추"
+    ],
+    "image": "/static/images/recipes/gogi-mandu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치만두튀김",
+    "category": "분식",
+    "ingredients": [
+      "김치만두",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/kimchi-mandu-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "비빔만두",
+    "category": "분식",
+    "ingredients": [
+      "만두",
+      "양배추",
+      "오이",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/bibim-mandu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "물만두",
+    "category": "분식",
+    "ingredients": [
+      "만두",
+      "대파"
+    ],
+    "image": "/static/images/recipes/mul-mandu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "군만두",
+    "category": "분식",
+    "ingredients": [
+      "만두",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/gun-mandu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "계란",
+      "당근",
+      "단무지",
+      "시금치"
+    ],
+    "image": "/static/images/recipes/gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "참치",
+      "계란",
+      "당근",
+      "단무지"
+    ],
+    "image": "/static/images/recipes/tuna-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈김밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "치즈",
+      "계란",
+      "당근",
+      "단무지"
+    ],
+    "image": "/static/images/recipes/cheese-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돈까스김밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "돈까스",
+      "계란",
+      "단무지"
+    ],
+    "image": "/static/images/recipes/donkatsu-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "제육김밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "돼지고기",
+      "계란",
+      "상추"
+    ],
+    "image": "/static/images/recipes/jeyuk-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기김밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "소고기",
+      "계란",
+      "당근"
+    ],
+    "image": "/static/images/recipes/bulgogi-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "멸치김밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "멸치",
+      "계란",
+      "당근"
+    ],
+    "image": "/static/images/recipes/myeolchi-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치김밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "김치",
+      "계란",
+      "당근"
+    ],
+    "image": "/static/images/recipes/kimchi-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "누드김밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "계란",
+      "당근",
+      "단무지"
+    ],
+    "image": "/static/images/recipes/nude-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "꼬마김밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "당근",
+      "단무지"
+    ],
+    "image": "/static/images/recipes/kkomagimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡꼬치김밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "떡",
+      "계란"
+    ],
+    "image": "/static/images/recipes/tteok-kkochi-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "주먹밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김",
+      "참기름",
+      "소금"
+    ],
+    "image": "/static/images/recipes/jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치마요주먹밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "참치",
+      "마요네즈",
+      "김"
+    ],
+    "image": "/static/images/recipes/tuna-mayo-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치주먹밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "김",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/kimchi-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "어묵꼬치",
+    "category": "분식",
+    "ingredients": [
+      "어묵",
+      "무",
+      "대파"
+    ],
+    "image": "/static/images/recipes/eomuk-kkochi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "어묵볶음",
+    "category": "분식",
+    "ingredients": [
+      "어묵",
+      "양파",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/eomuk-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "핫도그",
+    "category": "분식",
+    "ingredients": [
+      "소시지",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/hotdog.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈핫도그",
+    "category": "분식",
+    "ingredients": [
+      "소시지",
+      "치즈",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/cheese-hotdog.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자핫도그",
+    "category": "분식",
+    "ingredients": [
+      "소시지",
+      "감자",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/potato-hotdog.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란빵",
+    "category": "분식",
+    "ingredients": [
+      "계란",
+      "밀가루",
+      "우유"
+    ],
+    "image": "/static/images/recipes/gyeran-bbang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "토스트",
+    "category": "분식",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "햄",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "길거리토스트",
+    "category": "분식",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "양배추",
+      "햄",
+      "케첩"
+    ],
+    "image": "/static/images/recipes/street-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란토스트",
+    "category": "분식",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/egg-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈토스트",
+    "category": "분식",
+    "ingredients": [
+      "식빵",
+      "치즈",
+      "버터"
+    ],
+    "image": "/static/images/recipes/cheese-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "샌드위치",
+    "category": "분식",
+    "ingredients": [
+      "식빵",
+      "햄",
+      "치즈",
+      "양상추",
+      "토마토"
+    ],
+    "image": "/static/images/recipes/sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란샌드위치",
+    "category": "분식",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "마요네즈",
+      "양상추"
+    ],
+    "image": "/static/images/recipes/egg-sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치샌드위치",
+    "category": "분식",
+    "ingredients": [
+      "식빵",
+      "참치",
+      "마요네즈",
+      "양상추"
+    ],
+    "image": "/static/images/recipes/tuna-sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "햄치즈샌드위치",
+    "category": "분식",
+    "ingredients": [
+      "식빵",
+      "햄",
+      "치즈",
+      "양상추"
+    ],
+    "image": "/static/images/recipes/ham-cheese-sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치볶음밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "볶음우동",
+    "category": "분식",
+    "ingredients": [
+      "우동면",
+      "양배추",
+      "양파",
+      "어묵"
+    ],
+    "image": "/static/images/recipes/bokkeum-udon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치볶음우동",
+    "category": "분식",
+    "ingredients": [
+      "우동면",
+      "김치",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-bokkeum-udon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈볶음밥",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "치즈",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/cheese-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치마요",
+    "category": "분식",
+    "ingredients": [
+      "밥",
+      "참치",
+      "마요네즈",
+      "김"
+    ],
+    "image": "/static/images/recipes/tuna-mayo.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소불고기",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "양파",
+      "대파",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/sobulgogi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지불고기",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "양파",
+      "대파",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/dwaeji-bulgogi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추장불고기",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "고추장",
+      "양파",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/gochujang-bulgogi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "간장불고기",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "간장",
+      "양파",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/ganjang-bulgogi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "제육볶음",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "고추장",
+      "고춧가루",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/jeyuk-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "매운돼지갈비",
+    "category": "고기",
+    "ingredients": [
+      "돼지갈비",
+      "고추장",
+      "고춧가루",
+      "양파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/spicy-pork-ribs.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지갈비찜",
+    "category": "고기",
+    "ingredients": [
+      "돼지갈비",
+      "감자",
+      "당근",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/dwaeji-galbijjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "갈비찜",
+    "category": "고기",
+    "ingredients": [
+      "소갈비",
+      "무",
+      "당근",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/galbijjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소갈비구이",
+    "category": "고기",
+    "ingredients": [
+      "소갈비",
+      "간장",
+      "마늘",
+      "양파"
+    ],
+    "image": "/static/images/recipes/beef-ribs.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "LA갈비",
+    "category": "고기",
+    "ingredients": [
+      "소갈비",
+      "간장",
+      "배",
+      "양파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/la-galbi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "삼겹살구이",
+    "category": "고기",
+    "ingredients": [
+      "삼겹살",
+      "마늘",
+      "상추",
+      "쌈장"
+    ],
+    "image": "/static/images/recipes/samgyeopsal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추장삼겹살",
+    "category": "고기",
+    "ingredients": [
+      "삼겹살",
+      "고추장",
+      "고춧가루",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/gochujang-samgyeopsal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치삼겹살",
+    "category": "고기",
+    "ingredients": [
+      "삼겹살",
+      "김치",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-samgyeopsal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "목살구이",
+    "category": "고기",
+    "ingredients": [
+      "목살",
+      "마늘",
+      "상추",
+      "쌈장"
+    ],
+    "image": "/static/images/recipes/moksal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "목살스테이크",
+    "category": "고기",
+    "ingredients": [
+      "목살",
+      "양파",
+      "마늘",
+      "버터"
+    ],
+    "image": "/static/images/recipes/pork-neck-steak.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기구이",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "소금",
+      "후추",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/beef-grill.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기스테이크",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "버터",
+      "마늘",
+      "소금",
+      "후추"
+    ],
+    "image": "/static/images/recipes/beef-steak.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "찹스테이크",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "양파",
+      "피망",
+      "버섯",
+      "버터"
+    ],
+    "image": "/static/images/recipes/chop-steak.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기장조림",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "간장",
+      "마늘",
+      "계란"
+    ],
+    "image": "/static/images/recipes/beef-jangjorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "장조림",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "계란",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/jangjorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "수육",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "대파",
+      "마늘",
+      "된장"
+    ],
+    "image": "/static/images/recipes/suyuk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "보쌈",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "배추",
+      "마늘",
+      "쌈장"
+    ],
+    "image": "/static/images/recipes/bossam.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지족발",
+    "category": "고기",
+    "ingredients": [
+      "돼지족발",
+      "간장",
+      "마늘",
+      "생강"
+    ],
+    "image": "/static/images/recipes/jokbal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭볶음탕",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "감자",
+      "당근",
+      "양파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/dakbokkeumtang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭갈비",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "양배추",
+      "고구마",
+      "양파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/dakgalbi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "찜닭",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "감자",
+      "당근",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/jjimdak.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭강정",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "고추장",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/dakgangjeong.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭튀김",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/dak-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭꼬치",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "대파",
+      "간장",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/dak-kkochi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭백숙",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "마늘",
+      "대파"
+    ],
+    "image": "/static/images/recipes/dak-baeksuk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "삼계탕",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "찹쌀",
+      "마늘",
+      "대추"
+    ],
+    "image": "/static/images/recipes/samgyetang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭곰탕",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "대파",
+      "마늘",
+      "소금"
+    ],
+    "image": "/static/images/recipes/dak-gomtang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭도리탕",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "감자",
+      "당근",
+      "양파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/dakdoritang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭간장조림",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "간장",
+      "마늘",
+      "양파"
+    ],
+    "image": "/static/images/recipes/soy-chicken.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭고기볶음",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "양파",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/chicken-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭불고기",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "간장",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/chicken-bulgogi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭매운찜",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "감자",
+      "고추장",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/spicy-chicken-jjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기김치찜",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "김치",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/pork-kimchi-jjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기김치찌개",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "김치",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/pork-kimchi-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기무국",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "무",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/sogogi-mu-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기미역국",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "미역",
+      "마늘",
+      "국간장"
+    ],
+    "image": "/static/images/recipes/sogogi-miyeok-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "육개장",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "대파",
+      "고사리",
+      "숙주",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/yukgaejang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "갈비탕",
+    "category": "고기",
+    "ingredients": [
+      "소갈비",
+      "무",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/galbitang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자탕",
+    "category": "고기",
+    "ingredients": [
+      "돼지등뼈",
+      "감자",
+      "우거지",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gamjatang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지불백",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "간장",
+      "마늘",
+      "양파"
+    ],
+    "image": "/static/images/recipes/dwaeji-bulbaek.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소불고기전골",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "버섯",
+      "양파",
+      "대파",
+      "당면"
+    ],
+    "image": "/static/images/recipes/bulgogi-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기숙주볶음",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "숙주",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/pork-sukju-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기버섯볶음",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "버섯",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/beef-mushroom-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기두루치기",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "김치",
+      "양파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/pork-duruchigi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기두루치기",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "양파",
+      "대파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/beef-duruchigi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기볶음",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "양파",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/bulgogi-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기고추장볶음",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "고추장",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/pork-gochujang-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기떡볶음",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "떡",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/beef-tteok-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭고기떡볶음",
+    "category": "고기",
+    "ingredients": [
+      "닭고기",
+      "떡",
+      "고추장",
+      "양파"
+    ],
+    "image": "/static/images/recipes/chicken-tteok-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고기완자",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "소고기",
+      "두부",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gogi-wanja.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "동그랑땡",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "두부",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/donggeurangttaeng.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡갈비",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "돼지고기",
+      "양파",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/tteokgalbi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기전",
+    "category": "고기",
+    "ingredients": [
+      "소고기",
+      "계란",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/beef-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기전",
+    "category": "고기",
+    "ingredients": [
+      "돼지고기",
+      "계란",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/pork-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭가슴살구이",
+    "category": "고기",
+    "ingredients": [
+      "닭가슴살",
+      "소금",
+      "후추",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/chicken-breast-grill.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭가슴살볶음",
+    "category": "고기",
+    "ingredients": [
+      "닭가슴살",
+      "양파",
+      "당근",
+      "대파"
+    ],
+    "image": "/static/images/recipes/chicken-breast-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고등어구이",
+    "category": "해산물",
+    "ingredients": [
+      "고등어",
+      "소금",
+      "레몬"
+    ],
+    "image": "/static/images/recipes/godeungeo-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고등어조림",
+    "category": "해산물",
+    "ingredients": [
+      "고등어",
+      "무",
+      "양파",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/godeungeo-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "갈치구이",
+    "category": "해산물",
+    "ingredients": [
+      "갈치",
+      "소금"
+    ],
+    "image": "/static/images/recipes/galchi-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "갈치조림",
+    "category": "해산물",
+    "ingredients": [
+      "갈치",
+      "무",
+      "양파",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/galchi-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "삼치구이",
+    "category": "해산물",
+    "ingredients": [
+      "삼치",
+      "소금",
+      "레몬"
+    ],
+    "image": "/static/images/recipes/samchi-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "삼치조림",
+    "category": "해산물",
+    "ingredients": [
+      "삼치",
+      "무",
+      "양파",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/samchi-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "연어구이",
+    "category": "해산물",
+    "ingredients": [
+      "연어",
+      "소금",
+      "후추",
+      "레몬"
+    ],
+    "image": "/static/images/recipes/yeoneo-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "연어간장구이",
+    "category": "해산물",
+    "ingredients": [
+      "연어",
+      "간장",
+      "마늘",
+      "레몬"
+    ],
+    "image": "/static/images/recipes/soy-salmon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "연어조림",
+    "category": "해산물",
+    "ingredients": [
+      "연어",
+      "간장",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/yeoneo-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "연어스테이크",
+    "category": "해산물",
+    "ingredients": [
+      "연어",
+      "버터",
+      "마늘",
+      "레몬"
+    ],
+    "image": "/static/images/recipes/salmon-steak.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어볶음",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "양파",
+      "대파",
+      "고추장",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/ojingeo-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어무침",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "오이",
+      "양파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/ojingeo-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어숙회",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "초고추장"
+    ],
+    "image": "/static/images/recipes/ojingeo-sukhoe.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어튀김",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/ojingeo-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어전",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "계란",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/ojingeo-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어국",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "무",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/ojingeo-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어찌개",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "두부",
+      "양파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/ojingeo-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "낙지볶음",
+    "category": "해산물",
+    "ingredients": [
+      "낙지",
+      "양파",
+      "대파",
+      "고추장",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/nakji-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "낙지전골",
+    "category": "해산물",
+    "ingredients": [
+      "낙지",
+      "두부",
+      "버섯",
+      "대파",
+      "양파"
+    ],
+    "image": "/static/images/recipes/nakji-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "낙지볶음밥",
+    "category": "해산물",
+    "ingredients": [
+      "낙지",
+      "밥",
+      "양파",
+      "대파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/nakji-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "문어숙회",
+    "category": "해산물",
+    "ingredients": [
+      "문어",
+      "초고추장"
+    ],
+    "image": "/static/images/recipes/muneo-sukhoe.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "문어볶음",
+    "category": "해산물",
+    "ingredients": [
+      "문어",
+      "양파",
+      "대파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/muneo-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "문어초무침",
+    "category": "해산물",
+    "ingredients": [
+      "문어",
+      "오이",
+      "양파",
+      "초고추장"
+    ],
+    "image": "/static/images/recipes/muneo-chomuchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우볶음",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "마늘",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/saewoo-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우튀김",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/saewoo-twigim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우전",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "계란",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/saewoo-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우전골",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "두부",
+      "버섯",
+      "대파"
+    ],
+    "image": "/static/images/recipes/saewoo-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우계란볶음",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/saewoo-gyeran-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우볶음밥",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "밥",
+      "계란",
+      "당근",
+      "대파"
+    ],
+    "image": "/static/images/recipes/saewoo-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우김치볶음밥",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "밥",
+      "김치",
+      "계란"
+    ],
+    "image": "/static/images/recipes/saewoo-kimchi-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우감바스",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "마늘",
+      "올리브오일",
+      "고추"
+    ],
+    "image": "/static/images/recipes/saewoo-gambas.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우구이",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "소금",
+      "버터"
+    ],
+    "image": "/static/images/recipes/saewoo-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "꽃게찜",
+    "category": "해산물",
+    "ingredients": [
+      "꽃게",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kkochge-jjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "꽃게탕",
+    "category": "해산물",
+    "ingredients": [
+      "꽃게",
+      "무",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/kkochge-tang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "꽃게된장찌개",
+    "category": "해산물",
+    "ingredients": [
+      "꽃게",
+      "된장",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kkochge-doenjang-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "꽃게무침",
+    "category": "해산물",
+    "ingredients": [
+      "꽃게",
+      "고춧가루",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kkochge-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "조개탕",
+    "category": "해산물",
+    "ingredients": [
+      "조개",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/jogae-tang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바지락칼국수",
+    "category": "해산물",
+    "ingredients": [
+      "바지락",
+      "칼국수면",
+      "애호박",
+      "대파"
+    ],
+    "image": "/static/images/recipes/bajirak-kalguksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바지락술찜",
+    "category": "해산물",
+    "ingredients": [
+      "바지락",
+      "마늘",
+      "대파"
+    ],
+    "image": "/static/images/recipes/bajirak-suljjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바지락된장찌개",
+    "category": "해산물",
+    "ingredients": [
+      "바지락",
+      "된장",
+      "두부",
+      "애호박"
+    ],
+    "image": "/static/images/recipes/bajirak-doenjang-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "홍합탕",
+    "category": "해산물",
+    "ingredients": [
+      "홍합",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/honghap-tang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "홍합찜",
+    "category": "해산물",
+    "ingredients": [
+      "홍합",
+      "마늘",
+      "대파"
+    ],
+    "image": "/static/images/recipes/honghap-jjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "홍합볶음",
+    "category": "해산물",
+    "ingredients": [
+      "홍합",
+      "양파",
+      "대파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/honghap-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "전복구이",
+    "category": "해산물",
+    "ingredients": [
+      "전복",
+      "버터",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/jeonbok-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "전복죽",
+    "category": "해산물",
+    "ingredients": [
+      "전복",
+      "쌀",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/jeonbok-juk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "전복버터구이",
+    "category": "해산물",
+    "ingredients": [
+      "전복",
+      "버터",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/jeonbok-butter.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "멸치볶음",
+    "category": "해산물",
+    "ingredients": [
+      "멸치",
+      "간장",
+      "설탕",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/myeolchi-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "멸치주먹밥",
+    "category": "해산물",
+    "ingredients": [
+      "멸치",
+      "밥",
+      "김",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/myeolchi-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김치찌개",
+    "category": "해산물",
+    "ingredients": [
+      "참치",
+      "김치",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tuna-kimchi-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치전",
+    "category": "해산물",
+    "ingredients": [
+      "참치",
+      "계란",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tuna-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김치볶음",
+    "category": "해산물",
+    "ingredients": [
+      "참치",
+      "김치",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tuna-kimchi-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치마요",
+    "category": "해산물",
+    "ingredients": [
+      "참치",
+      "마요네즈",
+      "밥",
+      "김"
+    ],
+    "image": "/static/images/recipes/tuna-mayo.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김밥",
+    "category": "해산물",
+    "ingredients": [
+      "참치",
+      "밥",
+      "김",
+      "계란",
+      "당근"
+    ],
+    "image": "/static/images/recipes/tuna-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치비빔밥",
+    "category": "해산물",
+    "ingredients": [
+      "참치",
+      "밥",
+      "계란",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/tuna-bibimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물파전",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "새우",
+      "대파",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/haemul-pajeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물순두부찌개",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "오징어",
+      "순두부",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/haemul-sundubu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물탕",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "오징어",
+      "꽃게",
+      "무",
+      "대파"
+    ],
+    "image": "/static/images/recipes/haemultang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물찜",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "새우",
+      "홍합",
+      "콩나물",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/haemul-jjim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물볶음",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "새우",
+      "양파",
+      "대파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/haemul-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물볶음밥",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "오징어",
+      "밥",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/haemul-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물라면",
+    "category": "해산물",
+    "ingredients": [
+      "라면",
+      "새우",
+      "오징어",
+      "대파"
+    ],
+    "image": "/static/images/recipes/haemul-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물우동",
+    "category": "해산물",
+    "ingredients": [
+      "우동면",
+      "새우",
+      "오징어",
+      "양배추"
+    ],
+    "image": "/static/images/recipes/haemul-udon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어볶음밥",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "밥",
+      "양파",
+      "대파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/ojingeo-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우김치전",
+    "category": "해산물",
+    "ingredients": [
+      "새우",
+      "김치",
+      "밀가루",
+      "대파"
+    ],
+    "image": "/static/images/recipes/saewoo-kimchi-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어김치전",
+    "category": "해산물",
+    "ingredients": [
+      "오징어",
+      "김치",
+      "밀가루",
+      "대파"
+    ],
+    "image": "/static/images/recipes/ojingeo-kimchi-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "대파",
+      "계란"
+    ],
+    "image": "/static/images/recipes/ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "치즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/cheese-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gyeran-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "김치",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "떡",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tteok-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "만두라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "만두",
+      "대파"
+    ],
+    "image": "/static/images/recipes/mandu-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "새우",
+      "오징어",
+      "대파"
+    ],
+    "image": "/static/images/recipes/haemul-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "부대라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "햄",
+      "소시지",
+      "김치"
+    ],
+    "image": "/static/images/recipes/budae-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불닭볶음면",
+    "category": "면",
+    "ingredients": [
+      "불닭볶음면",
+      "치즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/buldak-bokkeummyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "볶음라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "양파",
+      "대파",
+      "계란"
+    ],
+    "image": "/static/images/recipes/bokkeum-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치볶음라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "김치",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-bokkeum-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "짜장라면",
+    "category": "면",
+    "ingredients": [
+      "짜장라면",
+      "계란",
+      "오이"
+    ],
+    "image": "/static/images/recipes/jjajang-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "냉라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "오이",
+      "계란",
+      "얼음"
+    ],
+    "image": "/static/images/recipes/naeng-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "비빔라면",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "오이",
+      "계란",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/bibim-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "잔치국수",
+    "category": "면",
+    "ingredients": [
+      "소면",
+      "멸치",
+      "대파",
+      "계란"
+    ],
+    "image": "/static/images/recipes/janchi-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "멸치국수",
+    "category": "면",
+    "ingredients": [
+      "소면",
+      "멸치",
+      "대파",
+      "김"
+    ],
+    "image": "/static/images/recipes/myeolchi-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "비빔국수",
+    "category": "면",
+    "ingredients": [
+      "소면",
+      "고추장",
+      "오이",
+      "김치"
+    ],
+    "image": "/static/images/recipes/bibim-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치비빔국수",
+    "category": "면",
+    "ingredients": [
+      "소면",
+      "김치",
+      "고추장",
+      "오이"
+    ],
+    "image": "/static/images/recipes/kimchi-bibim-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "간장비빔국수",
+    "category": "면",
+    "ingredients": [
+      "소면",
+      "간장",
+      "참기름",
+      "김"
+    ],
+    "image": "/static/images/recipes/ganjang-bibim-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치비빔국수",
+    "category": "면",
+    "ingredients": [
+      "소면",
+      "참치",
+      "고추장",
+      "오이"
+    ],
+    "image": "/static/images/recipes/tuna-bibim-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "열무국수",
+    "category": "면",
+    "ingredients": [
+      "소면",
+      "열무김치",
+      "오이",
+      "계란"
+    ],
+    "image": "/static/images/recipes/yeolmu-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치말이국수",
+    "category": "면",
+    "ingredients": [
+      "소면",
+      "김치",
+      "오이",
+      "김치국물"
+    ],
+    "image": "/static/images/recipes/kimchi-mari-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "콩국수",
+    "category": "면",
+    "ingredients": [
+      "소면",
+      "콩",
+      "오이",
+      "깨"
+    ],
+    "image": "/static/images/recipes/kongguksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "들기름국수",
+    "category": "면",
+    "ingredients": [
+      "소면",
+      "들기름",
+      "김",
+      "깨"
+    ],
+    "image": "/static/images/recipes/deulgireum-guksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "칼국수",
+    "category": "면",
+    "ingredients": [
+      "칼국수면",
+      "애호박",
+      "감자",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kalguksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바지락칼국수",
+    "category": "면",
+    "ingredients": [
+      "칼국수면",
+      "바지락",
+      "애호박",
+      "대파"
+    ],
+    "image": "/static/images/recipes/bajirak-kalguksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭칼국수",
+    "category": "면",
+    "ingredients": [
+      "칼국수면",
+      "닭고기",
+      "대파",
+      "감자"
+    ],
+    "image": "/static/images/recipes/dak-kalguksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물칼국수",
+    "category": "면",
+    "ingredients": [
+      "칼국수면",
+      "새우",
+      "오징어",
+      "바지락"
+    ],
+    "image": "/static/images/recipes/haemul-kalguksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "들깨칼국수",
+    "category": "면",
+    "ingredients": [
+      "칼국수면",
+      "들깨가루",
+      "애호박",
+      "대파"
+    ],
+    "image": "/static/images/recipes/deulkkae-kalguksu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "수제비",
+    "category": "면",
+    "ingredients": [
+      "밀가루",
+      "감자",
+      "애호박",
+      "대파"
+    ],
+    "image": "/static/images/recipes/sujebi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "들깨수제비",
+    "category": "면",
+    "ingredients": [
+      "밀가루",
+      "들깨가루",
+      "감자",
+      "애호박"
+    ],
+    "image": "/static/images/recipes/deulkkae-sujebi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물수제비",
+    "category": "면",
+    "ingredients": [
+      "밀가루",
+      "새우",
+      "오징어",
+      "애호박"
+    ],
+    "image": "/static/images/recipes/haemul-sujebi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "냉면",
+    "category": "면",
+    "ingredients": [
+      "냉면",
+      "오이",
+      "계란",
+      "배"
+    ],
+    "image": "/static/images/recipes/naengmyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "비빔냉면",
+    "category": "면",
+    "ingredients": [
+      "냉면",
+      "오이",
+      "계란",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/bibim-naengmyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "물냉면",
+    "category": "면",
+    "ingredients": [
+      "냉면",
+      "오이",
+      "계란",
+      "배"
+    ],
+    "image": "/static/images/recipes/mul-naengmyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "쫄면",
+    "category": "면",
+    "ingredients": [
+      "쫄면",
+      "양배추",
+      "오이",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/jjolmyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "골뱅이무침소면",
+    "category": "면",
+    "ingredients": [
+      "소면",
+      "골뱅이",
+      "오이",
+      "양파"
+    ],
+    "image": "/static/images/recipes/golbaengi-somyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "볶음우동",
+    "category": "면",
+    "ingredients": [
+      "우동면",
+      "양배추",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/bokkeum-udon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치볶음우동",
+    "category": "면",
+    "ingredients": [
+      "우동면",
+      "김치",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-bokkeum-udon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물우동",
+    "category": "면",
+    "ingredients": [
+      "우동면",
+      "새우",
+      "오징어",
+      "양배추"
+    ],
+    "image": "/static/images/recipes/haemul-udon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "어묵우동",
+    "category": "면",
+    "ingredients": [
+      "우동면",
+      "어묵",
+      "대파",
+      "무"
+    ],
+    "image": "/static/images/recipes/eomuk-udon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "유부우동",
+    "category": "면",
+    "ingredients": [
+      "우동면",
+      "유부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/yubu-udon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "카레우동",
+    "category": "면",
+    "ingredients": [
+      "우동면",
+      "카레",
+      "양파",
+      "감자"
+    ],
+    "image": "/static/images/recipes/curry-udon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "냉우동",
+    "category": "면",
+    "ingredients": [
+      "우동면",
+      "오이",
+      "계란",
+      "쯔유"
+    ],
+    "image": "/static/images/recipes/cold-udon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "크림우동",
+    "category": "면",
+    "ingredients": [
+      "우동면",
+      "생크림",
+      "우유",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/cream-udon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "알리오올리오",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "마늘",
+      "올리브오일",
+      "페페론치노"
+    ],
+    "image": "/static/images/recipes/aglio-olio.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "토마토파스타",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "토마토",
+      "토마토소스",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/tomato-pasta.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "크림파스타",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "생크림",
+      "우유",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/cream-pasta.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "까르보나라",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "계란",
+      "베이컨",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/carbonara.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우파스타",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "새우",
+      "마늘",
+      "올리브오일"
+    ],
+    "image": "/static/images/recipes/shrimp-pasta.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물파스타",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "새우",
+      "오징어",
+      "홍합"
+    ],
+    "image": "/static/images/recipes/seafood-pasta.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "로제파스타",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "토마토소스",
+      "생크림",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/rose-pasta.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바질파스타",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "바질",
+      "올리브오일",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/basil-pasta.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버섯크림파스타",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "버섯",
+      "생크림",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/mushroom-cream-pasta.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "베이컨크림파스타",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "베이컨",
+      "생크림",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/bacon-cream-pasta.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "명란파스타",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "명란",
+      "버터",
+      "김"
+    ],
+    "image": "/static/images/recipes/myeongran-pasta.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치파스타",
+    "category": "면",
+    "ingredients": [
+      "스파게티면",
+      "김치",
+      "베이컨",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/kimchi-pasta.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "라볶이",
+    "category": "면",
+    "ingredients": [
+      "라면",
+      "떡",
+      "고추장",
+      "어묵"
+    ],
+    "image": "/static/images/recipes/rabokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "짜장면",
+    "category": "면",
+    "ingredients": [
+      "중화면",
+      "춘장",
+      "돼지고기",
+      "양파"
+    ],
+    "image": "/static/images/recipes/jjajangmyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "짬뽕",
+    "category": "면",
+    "ingredients": [
+      "중화면",
+      "오징어",
+      "새우",
+      "배추"
+    ],
+    "image": "/static/images/recipes/jjamppong.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "볶음짬뽕",
+    "category": "면",
+    "ingredients": [
+      "중화면",
+      "오징어",
+      "새우",
+      "양배추"
+    ],
+    "image": "/static/images/recipes/bokkeum-jjamppong.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "마제소바",
+    "category": "면",
+    "ingredients": [
+      "중화면",
+      "돼지고기",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/maze-soba.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "비빔밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "시금치",
+      "당근",
+      "고사리",
+      "계란",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/bibimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돌솥비빔밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "시금치",
+      "당근",
+      "고사리",
+      "계란",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/dolsot-bibimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치비빔밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "참치",
+      "계란",
+      "고추장",
+      "김"
+    ],
+    "image": "/static/images/recipes/tuna-bibimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "간장비빔밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "계란",
+      "간장",
+      "참기름",
+      "김"
+    ],
+    "image": "/static/images/recipes/ganjang-bibimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란비빔밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "계란",
+      "간장",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/gyeran-bibimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김치",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김치볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김치",
+      "참치",
+      "계란"
+    ],
+    "image": "/static/images/recipes/tuna-kimchi-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈김치볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김치",
+      "치즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/cheese-kimchi-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "베이컨김치볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김치",
+      "베이컨",
+      "계란"
+    ],
+    "image": "/static/images/recipes/bacon-kimchi-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "새우",
+      "계란",
+      "당근",
+      "대파"
+    ],
+    "image": "/static/images/recipes/saewoo-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "새우",
+      "오징어",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/haemul-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "당근",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/beef-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "돼지고기",
+      "양파",
+      "당근",
+      "대파"
+    ],
+    "image": "/static/images/recipes/pork-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "햄볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "햄",
+      "계란",
+      "당근",
+      "대파"
+    ],
+    "image": "/static/images/recipes/ham-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "계란",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/gyeran-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "야채볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "당근",
+      "양파",
+      "애호박",
+      "대파"
+    ],
+    "image": "/static/images/recipes/vegetable-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버섯볶음밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "버섯",
+      "양파",
+      "대파",
+      "계란"
+    ],
+    "image": "/static/images/recipes/mushroom-bokkeumbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김치",
+      "대파",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/kimchi-bap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치치즈밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김치",
+      "치즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/kimchi-cheese-bap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "양파",
+      "간장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/beef-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "불고기",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/bulgogi-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "제육덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "돼지고기",
+      "양파",
+      "고추장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/jeyuk-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "돼지고기",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/pork-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭고기덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "닭고기",
+      "양파",
+      "간장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/chicken-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치킨마요덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "닭고기",
+      "계란",
+      "마요네즈"
+    ],
+    "image": "/static/images/recipes/chicken-mayo-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치마요덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "참치",
+      "계란",
+      "마요네즈"
+    ],
+    "image": "/static/images/recipes/tuna-mayo-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "연어덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "연어",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/salmon-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "새우",
+      "계란",
+      "양파"
+    ],
+    "image": "/static/images/recipes/shrimp-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "장어덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "장어",
+      "간장",
+      "계란"
+    ],
+    "image": "/static/images/recipes/eel-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "오징어",
+      "양파",
+      "고추장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/ojingeo-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "낙지덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "낙지",
+      "양파",
+      "고추장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/nakji-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "카레라이스",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "카레",
+      "감자",
+      "당근",
+      "양파"
+    ],
+    "image": "/static/images/recipes/curry-rice.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기카레",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "카레",
+      "돼지고기",
+      "감자",
+      "당근"
+    ],
+    "image": "/static/images/recipes/pork-curry-rice.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치킨카레",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "카레",
+      "닭고기",
+      "감자",
+      "당근"
+    ],
+    "image": "/static/images/recipes/chicken-curry-rice.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오므라이스",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "계란",
+      "햄",
+      "양파",
+      "케첩"
+    ],
+    "image": "/static/images/recipes/omurice.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈오므라이스",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "계란",
+      "치즈",
+      "햄",
+      "케첩"
+    ],
+    "image": "/static/images/recipes/cheese-omurice.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김",
+      "계란",
+      "당근",
+      "단무지"
+    ],
+    "image": "/static/images/recipes/gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김",
+      "참치",
+      "계란",
+      "당근"
+    ],
+    "image": "/static/images/recipes/tuna-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈김밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김",
+      "치즈",
+      "계란",
+      "당근"
+    ],
+    "image": "/static/images/recipes/cheese-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기김밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김",
+      "불고기",
+      "계란",
+      "당근"
+    ],
+    "image": "/static/images/recipes/bulgogi-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치김밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김",
+      "김치",
+      "계란",
+      "당근"
+    ],
+    "image": "/static/images/recipes/kimchi-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "햄김밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김",
+      "햄",
+      "계란",
+      "단무지"
+    ],
+    "image": "/static/images/recipes/ham-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "야채김밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김",
+      "당근",
+      "시금치",
+      "계란"
+    ],
+    "image": "/static/images/recipes/vegetable-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돈가스김밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김",
+      "돈가스",
+      "계란",
+      "양배추"
+    ],
+    "image": "/static/images/recipes/donkatsu-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "주먹밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김",
+      "참기름",
+      "깨"
+    ],
+    "image": "/static/images/recipes/jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치주먹밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "참치",
+      "마요네즈",
+      "김"
+    ],
+    "image": "/static/images/recipes/tuna-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치주먹밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김치",
+      "김",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/kimchi-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "멸치주먹밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "멸치",
+      "김",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/myeolchi-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기주먹밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "김",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/beef-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "날치알주먹밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "날치알",
+      "김",
+      "마요네즈"
+    ],
+    "image": "/static/images/recipes/flying-fish-roe-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "유부초밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "유부",
+      "식초",
+      "깨"
+    ],
+    "image": "/static/images/recipes/yubu-chobap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치유부초밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "유부",
+      "참치",
+      "마요네즈"
+    ],
+    "image": "/static/images/recipes/tuna-yubu-chobap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치유부초밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "유부",
+      "김치",
+      "깨"
+    ],
+    "image": "/static/images/recipes/kimchi-yubu-chobap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "계란",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/gyeran-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "스팸덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "스팸",
+      "계란",
+      "김"
+    ],
+    "image": "/static/images/recipes/spam-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "스팸김치덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "스팸",
+      "김치",
+      "계란"
+    ],
+    "image": "/static/images/recipes/spam-kimchi-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치참치덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "김치",
+      "참치",
+      "계란"
+    ],
+    "image": "/static/images/recipes/kimchi-tuna-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "마파두부덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "두부",
+      "돼지고기",
+      "대파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/mapo-tofu-rice.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버섯덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "버섯",
+      "양파",
+      "간장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/mushroom-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "두부",
+      "간장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tofu-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "가지덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "가지",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/gaji-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고등어덮밥",
+    "category": "밥",
+    "ingredients": [
+      "밥",
+      "고등어",
+      "무",
+      "간장"
+    ],
+    "image": "/static/images/recipes/godeungeo-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "김치",
+      "돼지고기",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김치찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "김치",
+      "참치",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tuna-kimchi-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고등어김치찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "김치",
+      "고등어",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/mackerel-kimchi-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기김치찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "김치",
+      "돼지고기",
+      "양파",
+      "두부"
+    ],
+    "image": "/static/images/recipes/pork-kimchi-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "묵은지김치찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "묵은지",
+      "돼지고기",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/mukeunji-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "된장찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "된장",
+      "두부",
+      "애호박",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/doenjang-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "차돌박이 된장찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "된장",
+      "차돌박이",
+      "두부",
+      "애호박",
+      "양파"
+    ],
+    "image": "/static/images/recipes/chadol-doenjang-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바지락 된장찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "된장",
+      "바지락",
+      "두부",
+      "애호박"
+    ],
+    "image": "/static/images/recipes/bajirak-doenjang-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "꽃게 된장찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "된장",
+      "꽃게",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kkochge-doenjang-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "우렁이 된장찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "된장",
+      "우렁이",
+      "두부",
+      "애호박"
+    ],
+    "image": "/static/images/recipes/ureongi-doenjang-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "순두부찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "순두부",
+      "계란",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/sundubu-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물순두부찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "순두부",
+      "새우",
+      "오징어",
+      "계란"
+    ],
+    "image": "/static/images/recipes/haemul-sundubu-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기 순두부찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "순두부",
+      "돼지고기",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/pork-sundubu-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바지락 순두부찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "순두부",
+      "바지락",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/bajirak-sundubu-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추장찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "고추장",
+      "돼지고기",
+      "감자",
+      "양파",
+      "두부"
+    ],
+    "image": "/static/images/recipes/gochujang-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기 고추장찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "고추장",
+      "돼지고기",
+      "감자",
+      "애호박"
+    ],
+    "image": "/static/images/recipes/pork-gochujang-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치 고추장찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "고추장",
+      "참치",
+      "감자",
+      "양파"
+    ],
+    "image": "/static/images/recipes/tuna-gochujang-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "청국장찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "청국장",
+      "두부",
+      "김치",
+      "대파"
+    ],
+    "image": "/static/images/recipes/cheonggukjang-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버섯찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "버섯",
+      "두부",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/mushroom-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "두부",
+      "양파",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/tofu-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란국",
+    "category": "국/찌개",
+    "ingredients": [
+      "계란",
+      "대파",
+      "멸치"
+    ],
+    "image": "/static/images/recipes/gyeran-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "부추계란국",
+    "category": "국/찌개",
+    "ingredients": [
+      "계란",
+      "부추",
+      "대파"
+    ],
+    "image": "/static/images/recipes/buchu-gyeran-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부계란국",
+    "category": "국/찌개",
+    "ingredients": [
+      "두부",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tofu-gyeran-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "미역국",
+    "category": "국/찌개",
+    "ingredients": [
+      "미역",
+      "소고기",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/miyeok-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기미역국",
+    "category": "국/찌개",
+    "ingredients": [
+      "미역",
+      "소고기",
+      "참기름",
+      "국간장"
+    ],
+    "image": "/static/images/recipes/beef-miyeok-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치미역국",
+    "category": "국/찌개",
+    "ingredients": [
+      "미역",
+      "참치",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/tuna-miyeok-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "황태미역국",
+    "category": "국/찌개",
+    "ingredients": [
+      "미역",
+      "황태",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/hwangtae-miyeok-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기무국",
+    "category": "국/찌개",
+    "ingredients": [
+      "소고기",
+      "무",
+      "대파",
+      "국간장"
+    ],
+    "image": "/static/images/recipes/beef-mu-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "콩나물국",
+    "category": "국/찌개",
+    "ingredients": [
+      "콩나물",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/kongnamul-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "콩나물김치국",
+    "category": "국/찌개",
+    "ingredients": [
+      "콩나물",
+      "김치",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kongnamul-kimchi-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "북엇국",
+    "category": "국/찌개",
+    "ingredients": [
+      "북어",
+      "계란",
+      "대파",
+      "무"
+    ],
+    "image": "/static/images/recipes/bugeot-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "황태국",
+    "category": "국/찌개",
+    "ingredients": [
+      "황태",
+      "무",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/hwangtae-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "어묵국",
+    "category": "국/찌개",
+    "ingredients": [
+      "어묵",
+      "무",
+      "대파"
+    ],
+    "image": "/static/images/recipes/eomuk-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어국",
+    "category": "국/찌개",
+    "ingredients": [
+      "오징어",
+      "무",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/ojingeo-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "조개탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "조개",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/jogae-tang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바지락탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "바지락",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/bajirak-tang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "홍합탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "홍합",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/honghap-tang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "꽃게탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "꽃게",
+      "무",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/kkochge-tang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "꽃게",
+      "새우",
+      "오징어",
+      "무"
+    ],
+    "image": "/static/images/recipes/haemultang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "동태찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "동태",
+      "무",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/dongtae-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "동태탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "동태",
+      "무",
+      "콩나물",
+      "대파"
+    ],
+    "image": "/static/images/recipes/dongtae-tang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "대구탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "대구",
+      "무",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/daegu-tang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "알탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "명란",
+      "곤이",
+      "무",
+      "대파"
+    ],
+    "image": "/static/images/recipes/altang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "매운탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "생선",
+      "무",
+      "두부",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/maeuntang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭곰탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "닭고기",
+      "대파",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/dakgomtang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭개장",
+    "category": "국/찌개",
+    "ingredients": [
+      "닭고기",
+      "대파",
+      "고사리",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/dakgaejang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "육개장",
+    "category": "국/찌개",
+    "ingredients": [
+      "소고기",
+      "대파",
+      "고사리",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/yukgaejang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "갈비탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "소갈비",
+      "무",
+      "대파",
+      "계란"
+    ],
+    "image": "/static/images/recipes/galbitang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "설렁탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "소고기",
+      "대파",
+      "소면"
+    ],
+    "image": "/static/images/recipes/seolleongtang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "곰탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "소고기",
+      "대파",
+      "무"
+    ],
+    "image": "/static/images/recipes/gomtang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자탕",
+    "category": "국/찌개",
+    "ingredients": [
+      "돼지등뼈",
+      "감자",
+      "우거지",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gamjatang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "부대찌개",
+    "category": "국/찌개",
+    "ingredients": [
+      "햄",
+      "소시지",
+      "김치",
+      "두부"
+    ],
+    "image": "/static/images/recipes/budae-jjigae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부전골",
+    "category": "국/찌개",
+    "ingredients": [
+      "두부",
+      "버섯",
+      "소고기",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tofu-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버섯전골",
+    "category": "국/찌개",
+    "ingredients": [
+      "버섯",
+      "두부",
+      "소고기",
+      "대파"
+    ],
+    "image": "/static/images/recipes/mushroom-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기전골",
+    "category": "국/찌개",
+    "ingredients": [
+      "소고기",
+      "버섯",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/bulgogi-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "만두전골",
+    "category": "국/찌개",
+    "ingredients": [
+      "만두",
+      "두부",
+      "버섯",
+      "대파"
+    ],
+    "image": "/static/images/recipes/mandu-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치전골",
+    "category": "국/찌개",
+    "ingredients": [
+      "김치",
+      "돼지고기",
+      "두부",
+      "버섯"
+    ],
+    "image": "/static/images/recipes/kimchi-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡국",
+    "category": "국/찌개",
+    "ingredients": [
+      "떡",
+      "소고기",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tteokguk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡만두국",
+    "category": "국/찌개",
+    "ingredients": [
+      "떡",
+      "만두",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tteok-manduguk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "만두국",
+    "category": "국/찌개",
+    "ingredients": [
+      "만두",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/manduguk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "시래기국",
+    "category": "국/찌개",
+    "ingredients": [
+      "시래기",
+      "된장",
+      "대파",
+      "두부"
+    ],
+    "image": "/static/images/recipes/siraegi-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자국",
+    "category": "국/찌개",
+    "ingredients": [
+      "감자",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gamja-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "배추된장국",
+    "category": "국/찌개",
+    "ingredients": [
+      "배추",
+      "된장",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/baechu-doenjang-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "아욱국",
+    "category": "국/찌개",
+    "ingredients": [
+      "아욱",
+      "된장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/aouk-guk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "콩나물무침",
+    "category": "반찬",
+    "ingredients": [
+      "콩나물",
+      "대파",
+      "마늘",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/kongnamul-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "시금치나물",
+    "category": "반찬",
+    "ingredients": [
+      "시금치",
+      "마늘",
+      "참기름",
+      "깨"
+    ],
+    "image": "/static/images/recipes/sigeumchi-namul.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "숙주나물무침",
+    "category": "반찬",
+    "ingredients": [
+      "숙주",
+      "대파",
+      "마늘",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/sukju-namul.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고사리나물",
+    "category": "반찬",
+    "ingredients": [
+      "고사리",
+      "대파",
+      "마늘",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/gosari-namul.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "도라지나물",
+    "category": "반찬",
+    "ingredients": [
+      "도라지",
+      "대파",
+      "마늘",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/doraji-namul.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "취나물무침",
+    "category": "반찬",
+    "ingredients": [
+      "취나물",
+      "된장",
+      "마늘",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/chwinamul-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참나물무침",
+    "category": "반찬",
+    "ingredients": [
+      "참나물",
+      "간장",
+      "마늘",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/chamnamul-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "미나리무침",
+    "category": "반찬",
+    "ingredients": [
+      "미나리",
+      "고춧가루",
+      "식초",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/minari-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오이무침",
+    "category": "반찬",
+    "ingredients": [
+      "오이",
+      "고춧가루",
+      "식초",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/oi-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오이소박이",
+    "category": "반찬",
+    "ingredients": [
+      "오이",
+      "부추",
+      "고춧가루",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/oi-sobagi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "무생채",
+    "category": "반찬",
+    "ingredients": [
+      "무",
+      "고춧가루",
+      "식초",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/mu-saengchae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "도토리묵무침",
+    "category": "반찬",
+    "ingredients": [
+      "도토리묵",
+      "오이",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/dotorimuk-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "상추겉절이",
+    "category": "반찬",
+    "ingredients": [
+      "상추",
+      "고춧가루",
+      "간장",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/sangchu-geotjeori.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "부추무침",
+    "category": "반찬",
+    "ingredients": [
+      "부추",
+      "고춧가루",
+      "식초",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/buchu-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "양배추무침",
+    "category": "반찬",
+    "ingredients": [
+      "양배추",
+      "고춧가루",
+      "식초",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/yangbaechu-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "브로콜리무침",
+    "category": "반찬",
+    "ingredients": [
+      "브로콜리",
+      "참기름",
+      "마늘",
+      "깨"
+    ],
+    "image": "/static/images/recipes/broccoli-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "가지무침",
+    "category": "반찬",
+    "ingredients": [
+      "가지",
+      "간장",
+      "마늘",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/gaji-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "가지볶음",
+    "category": "반찬",
+    "ingredients": [
+      "가지",
+      "양파",
+      "간장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gaji-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자볶음",
+    "category": "반찬",
+    "ingredients": [
+      "감자",
+      "양파",
+      "당근",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gamja-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자채볶음",
+    "category": "반찬",
+    "ingredients": [
+      "감자",
+      "당근",
+      "양파",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/gamja-chae-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "어묵볶음",
+    "category": "반찬",
+    "ingredients": [
+      "어묵",
+      "양파",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/eomuk-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "매콤어묵볶음",
+    "category": "반찬",
+    "ingredients": [
+      "어묵",
+      "고춧가루",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/spicy-eomuk-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "멸치볶음",
+    "category": "반찬",
+    "ingredients": [
+      "멸치",
+      "간장",
+      "설탕",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/myeolchi-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추장멸치볶음",
+    "category": "반찬",
+    "ingredients": [
+      "멸치",
+      "고추장",
+      "올리고당",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/gochujang-myeolchi-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "진미채볶음",
+    "category": "반찬",
+    "ingredients": [
+      "진미채",
+      "고추장",
+      "마요네즈",
+      "올리고당"
+    ],
+    "image": "/static/images/recipes/jinmichae-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소시지야채볶음",
+    "category": "반찬",
+    "ingredients": [
+      "소시지",
+      "양파",
+      "피망",
+      "케첩"
+    ],
+    "image": "/static/images/recipes/sausage-vegetable-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버섯볶음",
+    "category": "반찬",
+    "ingredients": [
+      "버섯",
+      "양파",
+      "마늘",
+      "간장"
+    ],
+    "image": "/static/images/recipes/mushroom-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새송이버섯볶음",
+    "category": "반찬",
+    "ingredients": [
+      "새송이버섯",
+      "양파",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/saesongi-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "마늘쫑볶음",
+    "category": "반찬",
+    "ingredients": [
+      "마늘쫑",
+      "간장",
+      "고춧가루",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/maneuljong-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추볶음",
+    "category": "반찬",
+    "ingredients": [
+      "풋고추",
+      "간장",
+      "마늘",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/gochu-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부조림",
+    "category": "반찬",
+    "ingredients": [
+      "두부",
+      "간장",
+      "고춧가루",
+      "대파"
+    ],
+    "image": "/static/images/recipes/dubu-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "매콤두부조림",
+    "category": "반찬",
+    "ingredients": [
+      "두부",
+      "고춧가루",
+      "간장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/spicy-dubu-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자조림",
+    "category": "반찬",
+    "ingredients": [
+      "감자",
+      "간장",
+      "설탕",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gamja-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "알감자조림",
+    "category": "반찬",
+    "ingredients": [
+      "알감자",
+      "간장",
+      "올리고당",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/algamja-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "연근조림",
+    "category": "반찬",
+    "ingredients": [
+      "연근",
+      "간장",
+      "설탕",
+      "올리고당"
+    ],
+    "image": "/static/images/recipes/yeongeun-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "우엉조림",
+    "category": "반찬",
+    "ingredients": [
+      "우엉",
+      "간장",
+      "설탕",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/ueong-jorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "장조림",
+    "category": "반찬",
+    "ingredients": [
+      "소고기",
+      "간장",
+      "계란",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/jangjorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란장조림",
+    "category": "반찬",
+    "ingredients": [
+      "계란",
+      "간장",
+      "마늘",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/gyeran-jangjorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "메추리알장조림",
+    "category": "반찬",
+    "ingredients": [
+      "메추리알",
+      "간장",
+      "마늘",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/mechurial-jangjorim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "콩자반",
+    "category": "반찬",
+    "ingredients": [
+      "검은콩",
+      "간장",
+      "설탕",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/kongjaban.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "연근전",
+    "category": "반찬",
+    "ingredients": [
+      "연근",
+      "계란",
+      "밀가루",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/yeongeun-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "호박전",
+    "category": "반찬",
+    "ingredients": [
+      "애호박",
+      "계란",
+      "밀가루",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/hobak-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버섯전",
+    "category": "반찬",
+    "ingredients": [
+      "버섯",
+      "계란",
+      "밀가루",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/mushroom-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부부침",
+    "category": "반찬",
+    "ingredients": [
+      "두부",
+      "계란",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/dubu-buchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "깻잎전",
+    "category": "반찬",
+    "ingredients": [
+      "깻잎",
+      "다진고기",
+      "계란",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/kkaennip-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추전",
+    "category": "반찬",
+    "ingredients": [
+      "고추",
+      "다진고기",
+      "계란",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/gochu-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "동그랑땡",
+    "category": "반찬",
+    "ingredients": [
+      "돼지고기",
+      "두부",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/donggeurangttaeng.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란말이",
+    "category": "반찬",
+    "ingredients": [
+      "계란",
+      "대파",
+      "당근"
+    ],
+    "image": "/static/images/recipes/gyeran-mari.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈계란말이",
+    "category": "반찬",
+    "ingredients": [
+      "계란",
+      "치즈",
+      "대파"
+    ],
+    "image": "/static/images/recipes/cheese-gyeran-mari.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치계란전",
+    "category": "반찬",
+    "ingredients": [
+      "참치",
+      "계란",
+      "대파",
+      "양파"
+    ],
+    "image": "/static/images/recipes/tuna-gyeran-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김구이",
+    "category": "반찬",
+    "ingredients": [
+      "김",
+      "참기름",
+      "소금"
+    ],
+    "image": "/static/images/recipes/gim-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "단무지무침",
+    "category": "반찬",
+    "ingredients": [
+      "단무지",
+      "고춧가루",
+      "참기름",
+      "깨"
+    ],
+    "image": "/static/images/recipes/danmuji-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "무말랭이무침",
+    "category": "반찬",
+    "ingredients": [
+      "무말랭이",
+      "고춧가루",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/mumallaengi-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "마늘장아찌",
+    "category": "반찬",
+    "ingredients": [
+      "마늘",
+      "간장",
+      "식초",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/maneul-jangajji.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추장아찌",
+    "category": "반찬",
+    "ingredients": [
+      "고추",
+      "간장",
+      "식초",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/gochu-jangajji.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "양파장아찌",
+    "category": "반찬",
+    "ingredients": [
+      "양파",
+      "간장",
+      "식초",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/yangpa-jangajji.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "깻잎장아찌",
+    "category": "반찬",
+    "ingredients": [
+      "깻잎",
+      "간장",
+      "고춧가루",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/kkaennip-jangajji.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "배추김치",
+    "category": "반찬",
+    "ingredients": [
+      "배추",
+      "고춧가루",
+      "마늘",
+      "생강"
+    ],
+    "image": "/static/images/recipes/baechu-kimchi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "깍두기",
+    "category": "반찬",
+    "ingredients": [
+      "무",
+      "고춧가루",
+      "마늘",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kkakdugi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "백김치",
+    "category": "반찬",
+    "ingredients": [
+      "배추",
+      "무",
+      "마늘",
+      "배"
+    ],
+    "image": "/static/images/recipes/baek-kimchi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "파김치",
+    "category": "반찬",
+    "ingredients": [
+      "쪽파",
+      "고춧가루",
+      "멸치액젓",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/pa-kimchi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "열무김치",
+    "category": "반찬",
+    "ingredients": [
+      "열무",
+      "고춧가루",
+      "마늘",
+      "양파"
+    ],
+    "image": "/static/images/recipes/yeolmu-kimchi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어채무침",
+    "category": "반찬",
+    "ingredients": [
+      "오징어채",
+      "고추장",
+      "마늘",
+      "올리고당"
+    ],
+    "image": "/static/images/recipes/ojingeochae-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "어묵잡채무침",
+    "category": "반찬",
+    "ingredients": [
+      "어묵",
+      "당면",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/eomuk-japchae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치마요 삼각김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "참치",
+      "마요네즈",
+      "김"
+    ],
+    "image": "/static/images/recipes/tuna-mayo-samgak-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치참치 삼각김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "참치",
+      "김"
+    ],
+    "image": "/static/images/recipes/kimchi-tuna-samgak-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기 삼각김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "간장",
+      "김"
+    ],
+    "image": "/static/images/recipes/bulgogi-samgak-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "제육 삼각김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "돼지고기",
+      "고추장",
+      "김"
+    ],
+    "image": "/static/images/recipes/jeyuk-samgak-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "멸치마요 삼각김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "멸치",
+      "마요네즈",
+      "김"
+    ],
+    "image": "/static/images/recipes/myeolchi-mayo-samgak-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기고추장 삼각김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "고추장",
+      "김"
+    ],
+    "image": "/static/images/recipes/beef-gochujang-samgak-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란마요 삼각김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "계란",
+      "마요네즈",
+      "김"
+    ],
+    "image": "/static/images/recipes/egg-mayo-samgak-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈김치 삼각김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "치즈",
+      "김"
+    ],
+    "image": "/static/images/recipes/cheese-kimchi-samgak-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "스팸마요 삼각김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "스팸",
+      "마요네즈",
+      "김"
+    ],
+    "image": "/static/images/recipes/spam-mayo-samgak-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "참치",
+      "계란",
+      "단무지",
+      "김"
+    ],
+    "image": "/static/images/recipes/tuna-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "치즈",
+      "계란",
+      "단무지",
+      "김"
+    ],
+    "image": "/static/images/recipes/cheese-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돈까스김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "돈까스",
+      "계란",
+      "단무지",
+      "김"
+    ],
+    "image": "/static/images/recipes/pork-cutlet-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "계란",
+      "당근",
+      "김"
+    ],
+    "image": "/static/images/recipes/bulgogi-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "계란",
+      "당근",
+      "김"
+    ],
+    "image": "/static/images/recipes/egg-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "계란",
+      "단무지",
+      "김"
+    ],
+    "image": "/static/images/recipes/kimchi-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "야채김밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "당근",
+      "시금치",
+      "계란",
+      "김"
+    ],
+    "image": "/static/images/recipes/vegetable-gimbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "주먹밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "김",
+      "참기름",
+      "소금"
+    ],
+    "image": "/static/images/recipes/jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치주먹밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "참치",
+      "마요네즈",
+      "김"
+    ],
+    "image": "/static/images/recipes/tuna-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치주먹밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "참기름",
+      "김"
+    ],
+    "image": "/static/images/recipes/kimchi-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기주먹밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "간장",
+      "김"
+    ],
+    "image": "/static/images/recipes/beef-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "스팸주먹밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "스팸",
+      "김",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/spam-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란주먹밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "계란",
+      "김",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/egg-jumeokbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "햄치즈 샌드위치",
+    "category": "간편식",
+    "ingredients": [
+      "식빵",
+      "햄",
+      "치즈",
+      "상추"
+    ],
+    "image": "/static/images/recipes/ham-cheese-sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란 샌드위치",
+    "category": "간편식",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "마요네즈",
+      "상추"
+    ],
+    "image": "/static/images/recipes/egg-sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치 샌드위치",
+    "category": "간편식",
+    "ingredients": [
+      "식빵",
+      "참치",
+      "마요네즈",
+      "상추"
+    ],
+    "image": "/static/images/recipes/tuna-sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치킨 샌드위치",
+    "category": "간편식",
+    "ingredients": [
+      "식빵",
+      "닭고기",
+      "상추",
+      "토마토"
+    ],
+    "image": "/static/images/recipes/chicken-sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기 샌드위치",
+    "category": "간편식",
+    "ingredients": [
+      "식빵",
+      "소고기",
+      "양파",
+      "상추"
+    ],
+    "image": "/static/images/recipes/bulgogi-sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈 토스트",
+    "category": "간편식",
+    "ingredients": [
+      "식빵",
+      "치즈",
+      "버터"
+    ],
+    "image": "/static/images/recipes/cheese-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "햄치즈 토스트",
+    "category": "간편식",
+    "ingredients": [
+      "식빵",
+      "햄",
+      "치즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/ham-cheese-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란 토스트",
+    "category": "간편식",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "버터"
+    ],
+    "image": "/static/images/recipes/egg-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "길거리 토스트",
+    "category": "간편식",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "양배추",
+      "햄"
+    ],
+    "image": "/static/images/recipes/street-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치마요 토스트",
+    "category": "간편식",
+    "ingredients": [
+      "식빵",
+      "참치",
+      "마요네즈",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/tuna-mayo-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자샐러드 샌드위치",
+    "category": "간편식",
+    "ingredients": [
+      "식빵",
+      "감자",
+      "계란",
+      "마요네즈"
+    ],
+    "image": "/static/images/recipes/potato-salad-sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭가슴살 샐러드",
+    "category": "간편식",
+    "ingredients": [
+      "닭가슴살",
+      "상추",
+      "토마토",
+      "오이"
+    ],
+    "image": "/static/images/recipes/chicken-breast-salad.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치 샐러드",
+    "category": "간편식",
+    "ingredients": [
+      "참치",
+      "상추",
+      "토마토",
+      "오이"
+    ],
+    "image": "/static/images/recipes/tuna-salad.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란 샐러드",
+    "category": "간편식",
+    "ingredients": [
+      "계란",
+      "상추",
+      "토마토",
+      "마요네즈"
+    ],
+    "image": "/static/images/recipes/egg-salad.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "과일 샐러드",
+    "category": "간편식",
+    "ingredients": [
+      "사과",
+      "바나나",
+      "오렌지",
+      "요거트"
+    ],
+    "image": "/static/images/recipes/fruit-salad.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭가슴살 도시락",
+    "category": "간편식",
+    "ingredients": [
+      "닭가슴살",
+      "밥",
+      "계란",
+      "브로콜리"
+    ],
+    "image": "/static/images/recipes/chicken-lunchbox.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기 도시락",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "계란",
+      "김치"
+    ],
+    "image": "/static/images/recipes/bulgogi-lunchbox.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "제육볶음 도시락",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "돼지고기",
+      "김치",
+      "계란"
+    ],
+    "image": "/static/images/recipes/jeyuk-lunchbox.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치킨 도시락",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "닭고기",
+      "계란",
+      "단무지"
+    ],
+    "image": "/static/images/recipes/chicken-lunchbox.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "햄 도시락",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "햄",
+      "계란",
+      "김치"
+    ],
+    "image": "/static/images/recipes/ham-lunchbox.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치 컵밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "참치",
+      "마요네즈",
+      "김"
+    ],
+    "image": "/static/images/recipes/tuna-cupbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "제육 컵밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "돼지고기",
+      "고추장",
+      "계란"
+    ],
+    "image": "/static/images/recipes/jeyuk-cupbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기 컵밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "간장",
+      "계란"
+    ],
+    "image": "/static/images/recipes/bulgogi-cupbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치볶음밥 컵밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "계란",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/kimchi-fried-rice-cupbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란 컵밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "계란",
+      "간장",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/egg-cupbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치마요 덮밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "참치",
+      "마요네즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/tuna-mayo-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "스팸마요 덮밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "스팸",
+      "마요네즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/spam-mayo-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치킨마요 덮밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "닭고기",
+      "마요네즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/chicken-mayo-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기 덮밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "양파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/bulgogi-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란 덮밥",
+    "category": "간편식",
+    "ingredients": [
+      "밥",
+      "계란",
+      "간장",
+      "대파"
+    ],
+    "image": "/static/images/recipes/egg-deopbap.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "만두 간편식",
+    "category": "간편식",
+    "ingredients": [
+      "만두",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/mandu-quick-meal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "군만두",
+    "category": "간편식",
+    "ingredients": [
+      "만두",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/gunmandu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "만두국 간편식",
+    "category": "간편식",
+    "ingredients": [
+      "만두",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/mandu-guk-quick.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "핫도그",
+    "category": "간편식",
+    "ingredients": [
+      "소시지",
+      "빵",
+      "케첩",
+      "머스터드"
+    ],
+    "image": "/static/images/recipes/hotdog.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈 핫도그",
+    "category": "간편식",
+    "ingredients": [
+      "소시지",
+      "빵",
+      "치즈",
+      "케첩"
+    ],
+    "image": "/static/images/recipes/cheese-hotdog.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치킨버거",
+    "category": "간편식",
+    "ingredients": [
+      "닭고기",
+      "햄버거빵",
+      "상추",
+      "토마토"
+    ],
+    "image": "/static/images/recipes/chicken-burger.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기버거",
+    "category": "간편식",
+    "ingredients": [
+      "소고기",
+      "햄버거빵",
+      "양파",
+      "상추"
+    ],
+    "image": "/static/images/recipes/bulgogi-burger.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란버거",
+    "category": "간편식",
+    "ingredients": [
+      "계란",
+      "햄버거빵",
+      "치즈",
+      "상추"
+    ],
+    "image": "/static/images/recipes/egg-burger.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "간편 떡볶이",
+    "category": "간편식",
+    "ingredients": [
+      "떡",
+      "고추장",
+      "어묵",
+      "대파"
+    ],
+    "image": "/static/images/recipes/quick-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "야식 치킨",
+    "category": "야식",
+    "ingredients": [
+      "닭고기",
+      "밀가루",
+      "계란",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/night-chicken.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "후라이드 치킨",
+    "category": "야식",
+    "ingredients": [
+      "닭고기",
+      "밀가루",
+      "전분",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/fried-chicken.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "양념치킨",
+    "category": "야식",
+    "ingredients": [
+      "닭고기",
+      "고추장",
+      "케첩",
+      "올리고당"
+    ],
+    "image": "/static/images/recipes/yangnyeom-chicken.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "간장치킨",
+    "category": "야식",
+    "ingredients": [
+      "닭고기",
+      "간장",
+      "마늘",
+      "올리고당"
+    ],
+    "image": "/static/images/recipes/soy-sauce-chicken.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "마늘치킨",
+    "category": "야식",
+    "ingredients": [
+      "닭고기",
+      "마늘",
+      "간장",
+      "올리고당"
+    ],
+    "image": "/static/images/recipes/garlic-chicken.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭강정",
+    "category": "야식",
+    "ingredients": [
+      "닭고기",
+      "전분",
+      "고추장",
+      "올리고당"
+    ],
+    "image": "/static/images/recipes/dakgangjeong.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭꼬치",
+    "category": "야식",
+    "ingredients": [
+      "닭고기",
+      "대파",
+      "간장",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/dak-kkochi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭날개구이",
+    "category": "야식",
+    "ingredients": [
+      "닭날개",
+      "간장",
+      "마늘",
+      "후추"
+    ],
+    "image": "/static/images/recipes/chicken-wings.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭봉구이",
+    "category": "야식",
+    "ingredients": [
+      "닭봉",
+      "간장",
+      "마늘",
+      "올리고당"
+    ],
+    "image": "/static/images/recipes/chicken-drumettes.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "매콤 닭볶음",
+    "category": "야식",
+    "ingredients": [
+      "닭고기",
+      "고추장",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/spicy-chicken-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡볶이",
+    "category": "야식",
+    "ingredients": [
+      "떡",
+      "고추장",
+      "어묵",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tteokbokki-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈 떡볶이",
+    "category": "야식",
+    "ingredients": [
+      "떡",
+      "고추장",
+      "치즈",
+      "어묵"
+    ],
+    "image": "/static/images/recipes/cheese-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "라볶이",
+    "category": "야식",
+    "ingredients": [
+      "떡",
+      "라면",
+      "고추장",
+      "어묵"
+    ],
+    "image": "/static/images/recipes/rabokki-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "짜장떡볶이",
+    "category": "야식",
+    "ingredients": [
+      "떡",
+      "짜장소스",
+      "어묵",
+      "양파"
+    ],
+    "image": "/static/images/recipes/jjajang-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "국물떡볶이",
+    "category": "야식",
+    "ingredients": [
+      "떡",
+      "고추장",
+      "어묵",
+      "대파"
+    ],
+    "image": "/static/images/recipes/soup-tteokbokki.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "라면",
+    "category": "야식",
+    "ingredients": [
+      "라면",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/ramyeon-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈라면",
+    "category": "야식",
+    "ingredients": [
+      "라면",
+      "치즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/cheese-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란라면",
+    "category": "야식",
+    "ingredients": [
+      "라면",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/egg-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치라면",
+    "category": "야식",
+    "ingredients": [
+      "라면",
+      "김치",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "만두라면",
+    "category": "야식",
+    "ingredients": [
+      "라면",
+      "만두",
+      "대파"
+    ],
+    "image": "/static/images/recipes/mandu-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡라면",
+    "category": "야식",
+    "ingredients": [
+      "라면",
+      "떡",
+      "계란"
+    ],
+    "image": "/static/images/recipes/tteok-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "볶음라면",
+    "category": "야식",
+    "ingredients": [
+      "라면",
+      "대파",
+      "계란",
+      "간장"
+    ],
+    "image": "/static/images/recipes/bokkeum-ramyeon-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불닭볶음면",
+    "category": "야식",
+    "ingredients": [
+      "라면",
+      "고추장",
+      "치즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/buldak-ramyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치볶음면",
+    "category": "야식",
+    "ingredients": [
+      "면",
+      "김치",
+      "대파",
+      "계란"
+    ],
+    "image": "/static/images/recipes/kimchi-noodle.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치볶음밥",
+    "category": "야식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-fried-rice-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "스팸김치볶음밥",
+    "category": "야식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "스팸",
+      "계란"
+    ],
+    "image": "/static/images/recipes/spam-kimchi-fried-rice.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김치볶음밥",
+    "category": "야식",
+    "ingredients": [
+      "밥",
+      "김치",
+      "참치",
+      "계란"
+    ],
+    "image": "/static/images/recipes/tuna-kimchi-fried-rice.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란볶음밥",
+    "category": "야식",
+    "ingredients": [
+      "밥",
+      "계란",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/egg-fried-rice-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치마요덮밥",
+    "category": "야식",
+    "ingredients": [
+      "밥",
+      "참치",
+      "마요네즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/tuna-mayo-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "스팸마요덮밥",
+    "category": "야식",
+    "ingredients": [
+      "밥",
+      "스팸",
+      "마요네즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/spam-mayo-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "제육덮밥",
+    "category": "야식",
+    "ingredients": [
+      "밥",
+      "돼지고기",
+      "고추장",
+      "양파"
+    ],
+    "image": "/static/images/recipes/jeyuk-deopbap-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불고기덮밥",
+    "category": "야식",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "간장",
+      "양파"
+    ],
+    "image": "/static/images/recipes/bulgogi-deopbap-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어볶음",
+    "category": "야식",
+    "ingredients": [
+      "오징어",
+      "고추장",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/ojingeo-bokkeum-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "낙지볶음",
+    "category": "야식",
+    "ingredients": [
+      "낙지",
+      "고추장",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/nakji-bokkeum-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "제육볶음",
+    "category": "야식",
+    "ingredients": [
+      "돼지고기",
+      "고추장",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/jeyuk-bokkeum-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭갈비",
+    "category": "야식",
+    "ingredients": [
+      "닭고기",
+      "고추장",
+      "양배추",
+      "고구마"
+    ],
+    "image": "/static/images/recipes/dakgalbi-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭볶음탕",
+    "category": "야식",
+    "ingredients": [
+      "닭고기",
+      "감자",
+      "고추장",
+      "양파"
+    ],
+    "image": "/static/images/recipes/dakbokkeumtang-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소시지야채볶음",
+    "category": "야식",
+    "ingredients": [
+      "소시지",
+      "양파",
+      "피망",
+      "케첩"
+    ],
+    "image": "/static/images/recipes/sausage-vegetable-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소시지볶음",
+    "category": "야식",
+    "ingredients": [
+      "소시지",
+      "양파",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/sausage-bokkeum-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자튀김",
+    "category": "야식",
+    "ingredients": [
+      "감자",
+      "식용유",
+      "소금"
+    ],
+    "image": "/static/images/recipes/french-fries-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고구마튀김",
+    "category": "야식",
+    "ingredients": [
+      "고구마",
+      "튀김가루",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/sweet-potato-fry-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어튀김",
+    "category": "야식",
+    "ingredients": [
+      "오징어",
+      "튀김가루",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/fried-squid-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우튀김",
+    "category": "야식",
+    "ingredients": [
+      "새우",
+      "튀김가루",
+      "계란",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/fried-shrimp-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김말이튀김",
+    "category": "야식",
+    "ingredients": [
+      "김",
+      "당면",
+      "튀김가루",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/gimmari-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추튀김",
+    "category": "야식",
+    "ingredients": [
+      "고추",
+      "다진고기",
+      "튀김가루",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/gochu-fry-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈스틱",
+    "category": "야식",
+    "ingredients": [
+      "치즈",
+      "빵가루",
+      "계란",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/cheese-stick-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈볼",
+    "category": "야식",
+    "ingredients": [
+      "치즈",
+      "밀가루",
+      "계란",
+      "빵가루"
+    ],
+    "image": "/static/images/recipes/cheese-ball-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자전",
+    "category": "야식",
+    "ingredients": [
+      "감자",
+      "소금",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/gamjajeon-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치전",
+    "category": "야식",
+    "ingredients": [
+      "김치",
+      "밀가루",
+      "대파",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/kimchijeon-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물파전",
+    "category": "야식",
+    "ingredients": [
+      "오징어",
+      "새우",
+      "대파",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/haemul-pajeon-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈김치전",
+    "category": "야식",
+    "ingredients": [
+      "김치",
+      "치즈",
+      "밀가루",
+      "대파"
+    ],
+    "image": "/static/images/recipes/cheese-kimchi-jeon-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치만두",
+    "category": "야식",
+    "ingredients": [
+      "만두피",
+      "김치",
+      "돼지고기",
+      "두부"
+    ],
+    "image": "/static/images/recipes/kimchi-mandu-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고기만두",
+    "category": "야식",
+    "ingredients": [
+      "만두피",
+      "돼지고기",
+      "두부",
+      "부추"
+    ],
+    "image": "/static/images/recipes/meat-mandu-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "군만두",
+    "category": "야식",
+    "ingredients": [
+      "만두",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/gunmandu-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡꼬치",
+    "category": "야식",
+    "ingredients": [
+      "떡",
+      "고추장",
+      "케첩",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/tteok-kkochi-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소떡소떡",
+    "category": "야식",
+    "ingredients": [
+      "떡",
+      "소시지",
+      "고추장",
+      "케첩"
+    ],
+    "image": "/static/images/recipes/sotteok-sotteok-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "핫도그",
+    "category": "야식",
+    "ingredients": [
+      "소시지",
+      "빵",
+      "케첩",
+      "머스터드"
+    ],
+    "image": "/static/images/recipes/hotdog-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "콘치즈",
+    "category": "야식",
+    "ingredients": [
+      "옥수수",
+      "치즈",
+      "마요네즈"
+    ],
+    "image": "/static/images/recipes/corn-cheese-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈계란찜",
+    "category": "야식",
+    "ingredients": [
+      "계란",
+      "치즈",
+      "대파"
+    ],
+    "image": "/static/images/recipes/cheese-gyeranjjim-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란찜",
+    "category": "야식",
+    "ingredients": [
+      "계란",
+      "대파",
+      "소금"
+    ],
+    "image": "/static/images/recipes/gyeranjjim-night.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "불닭 치즈볶음밥",
+    "category": "야식",
+    "ingredients": [
+      "밥",
+      "불닭소스",
+      "치즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/buldak-cheese-fried-rice.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "골뱅이무침",
+    "category": "안주",
+    "ingredients": [
+      "골뱅이",
+      "오이",
+      "양파",
+      "소면",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/golbaengi-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "골뱅이소면",
+    "category": "안주",
+    "ingredients": [
+      "골뱅이",
+      "소면",
+      "오이",
+      "양파"
+    ],
+    "image": "/static/images/recipes/golbaengi-somyeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어무침",
+    "category": "안주",
+    "ingredients": [
+      "오징어",
+      "오이",
+      "양파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/ojingeo-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어숙회",
+    "category": "안주",
+    "ingredients": [
+      "오징어",
+      "초고추장",
+      "오이"
+    ],
+    "image": "/static/images/recipes/ojingeo-sukhoe.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "문어숙회",
+    "category": "안주",
+    "ingredients": [
+      "문어",
+      "초고추장",
+      "오이"
+    ],
+    "image": "/static/images/recipes/muneo-sukhoe.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "한치회무침",
+    "category": "안주",
+    "ingredients": [
+      "한치",
+      "오이",
+      "양파",
+      "초고추장"
+    ],
+    "image": "/static/images/recipes/hanchi-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "회무침",
+    "category": "안주",
+    "ingredients": [
+      "회",
+      "오이",
+      "양파",
+      "초고추장"
+    ],
+    "image": "/static/images/recipes/hoe-muchim.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "육회",
+    "category": "안주",
+    "ingredients": [
+      "소고기",
+      "배",
+      "계란",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/yukhoe.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "육사시미",
+    "category": "안주",
+    "ingredients": [
+      "소고기",
+      "마늘",
+      "참기름",
+      "소금"
+    ],
+    "image": "/static/images/recipes/yuksashimi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부김치",
+    "category": "안주",
+    "ingredients": [
+      "두부",
+      "김치",
+      "돼지고기",
+      "대파"
+    ],
+    "image": "/static/images/recipes/dubu-kimchi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부김치볶음",
+    "category": "안주",
+    "ingredients": [
+      "두부",
+      "김치",
+      "돼지고기",
+      "양파"
+    ],
+    "image": "/static/images/recipes/dubu-kimchi-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지고기 김치볶음",
+    "category": "안주",
+    "ingredients": [
+      "돼지고기",
+      "김치",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/pork-kimchi-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭똥집볶음",
+    "category": "안주",
+    "ingredients": [
+      "닭똥집",
+      "마늘",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/dak-ttongjip-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "마늘 닭똥집볶음",
+    "category": "안주",
+    "ingredients": [
+      "닭똥집",
+      "마늘",
+      "청양고추",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/garlic-dak-ttongjip.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭발볶음",
+    "category": "안주",
+    "ingredients": [
+      "닭발",
+      "고추장",
+      "고춧가루",
+      "대파"
+    ],
+    "image": "/static/images/recipes/dakbal-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "무뼈닭발",
+    "category": "안주",
+    "ingredients": [
+      "닭발",
+      "고추장",
+      "마늘",
+      "청양고추"
+    ],
+    "image": "/static/images/recipes/boneless-dakbal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "매운돼지껍데기",
+    "category": "안주",
+    "ingredients": [
+      "돼지껍데기",
+      "고추장",
+      "고춧가루",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/spicy-pork-skin.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지껍데기구이",
+    "category": "안주",
+    "ingredients": [
+      "돼지껍데기",
+      "소금",
+      "후추",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/pork-skin-grill.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "삼겹살구이",
+    "category": "안주",
+    "ingredients": [
+      "삼겹살",
+      "마늘",
+      "상추",
+      "쌈장"
+    ],
+    "image": "/static/images/recipes/samgyeopsal-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추장삼겹살",
+    "category": "안주",
+    "ingredients": [
+      "삼겹살",
+      "고추장",
+      "마늘",
+      "양파"
+    ],
+    "image": "/static/images/recipes/gochujang-samgyeopsal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "막창구이",
+    "category": "안주",
+    "ingredients": [
+      "막창",
+      "마늘",
+      "소금",
+      "후추"
+    ],
+    "image": "/static/images/recipes/makchang-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "곱창볶음",
+    "category": "안주",
+    "ingredients": [
+      "곱창",
+      "양배추",
+      "양파",
+      "고추장"
+    ],
+    "image": "/static/images/recipes/gopchang-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "곱창전골",
+    "category": "안주",
+    "ingredients": [
+      "곱창",
+      "버섯",
+      "두부",
+      "대파"
+    ],
+    "image": "/static/images/recipes/gopchang-jeongol.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오돌뼈볶음",
+    "category": "안주",
+    "ingredients": [
+      "오돌뼈",
+      "양파",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/odolppyeo-bokkeum.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지불고기",
+    "category": "안주",
+    "ingredients": [
+      "돼지고기",
+      "간장",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/pork-bulgogi-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소불고기",
+    "category": "안주",
+    "ingredients": [
+      "소고기",
+      "간장",
+      "양파",
+      "버섯"
+    ],
+    "image": "/static/images/recipes/beef-bulgogi-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "떡갈비",
+    "category": "안주",
+    "ingredients": [
+      "소고기",
+      "돼지고기",
+      "양파",
+      "대파"
+    ],
+    "image": "/static/images/recipes/tteokgalbi-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "LA갈비",
+    "category": "안주",
+    "ingredients": [
+      "소갈비",
+      "간장",
+      "배",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/la-galbi-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "돼지갈비구이",
+    "category": "안주",
+    "ingredients": [
+      "돼지갈비",
+      "간장",
+      "마늘",
+      "양파"
+    ],
+    "image": "/static/images/recipes/pork-ribs-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고등어구이",
+    "category": "안주",
+    "ingredients": [
+      "고등어",
+      "소금",
+      "레몬"
+    ],
+    "image": "/static/images/recipes/mackerel-gui-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "갈치구이",
+    "category": "안주",
+    "ingredients": [
+      "갈치",
+      "소금",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/cutlassfish-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "연어구이",
+    "category": "안주",
+    "ingredients": [
+      "연어",
+      "소금",
+      "후추",
+      "레몬"
+    ],
+    "image": "/static/images/recipes/salmon-gui-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우구이",
+    "category": "안주",
+    "ingredients": [
+      "새우",
+      "마늘",
+      "버터",
+      "소금"
+    ],
+    "image": "/static/images/recipes/shrimp-gui-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버터새우",
+    "category": "안주",
+    "ingredients": [
+      "새우",
+      "버터",
+      "마늘",
+      "후추"
+    ],
+    "image": "/static/images/recipes/butter-shrimp-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어버터구이",
+    "category": "안주",
+    "ingredients": [
+      "오징어",
+      "버터",
+      "마늘",
+      "소금"
+    ],
+    "image": "/static/images/recipes/butter-squid.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "반건조 오징어구이",
+    "category": "안주",
+    "ingredients": [
+      "반건조오징어",
+      "버터",
+      "마요네즈"
+    ],
+    "image": "/static/images/recipes/semi-dried-squid.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "먹태구이",
+    "category": "안주",
+    "ingredients": [
+      "먹태",
+      "마요네즈",
+      "청양고추"
+    ],
+    "image": "/static/images/recipes/meoktae.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "황태구이",
+    "category": "안주",
+    "ingredients": [
+      "황태",
+      "고추장",
+      "간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/hwangtae-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "노가리구이",
+    "category": "안주",
+    "ingredients": [
+      "노가리",
+      "마요네즈",
+      "청양고추"
+    ],
+    "image": "/static/images/recipes/nogari-gui.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "어묵탕",
+    "category": "안주",
+    "ingredients": [
+      "어묵",
+      "무",
+      "대파",
+      "멸치"
+    ],
+    "image": "/static/images/recipes/eomuk-tang-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "매운 어묵탕",
+    "category": "안주",
+    "ingredients": [
+      "어묵",
+      "고춧가루",
+      "무",
+      "대파"
+    ],
+    "image": "/static/images/recipes/spicy-eomuk-tang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "조개탕",
+    "category": "안주",
+    "ingredients": [
+      "조개",
+      "대파",
+      "마늘",
+      "청양고추"
+    ],
+    "image": "/static/images/recipes/jogae-tang-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "홍합탕",
+    "category": "안주",
+    "ingredients": [
+      "홍합",
+      "대파",
+      "마늘",
+      "청양고추"
+    ],
+    "image": "/static/images/recipes/honghap-tang-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "골뱅이탕",
+    "category": "안주",
+    "ingredients": [
+      "골뱅이",
+      "무",
+      "대파",
+      "고춧가루"
+    ],
+    "image": "/static/images/recipes/golbaengi-tang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부전",
+    "category": "안주",
+    "ingredients": [
+      "두부",
+      "계란",
+      "밀가루",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/dubu-jeon-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치전",
+    "category": "안주",
+    "ingredients": [
+      "김치",
+      "밀가루",
+      "대파",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/kimchi-jeon-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "해물파전",
+    "category": "안주",
+    "ingredients": [
+      "오징어",
+      "새우",
+      "대파",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/haemul-pajeon-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "파전",
+    "category": "안주",
+    "ingredients": [
+      "대파",
+      "밀가루",
+      "계란",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/pajeon-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "부추전",
+    "category": "안주",
+    "ingredients": [
+      "부추",
+      "밀가루",
+      "계란",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/buchujeon-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자전",
+    "category": "안주",
+    "ingredients": [
+      "감자",
+      "소금",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/gamjajeon-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오징어전",
+    "category": "안주",
+    "ingredients": [
+      "오징어",
+      "계란",
+      "밀가루",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/ojingeo-jeon.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "새우전",
+    "category": "안주",
+    "ingredients": [
+      "새우",
+      "계란",
+      "밀가루",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/saewoo-jeon-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "깻잎전",
+    "category": "안주",
+    "ingredients": [
+      "깻잎",
+      "다진고기",
+      "계란",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/kkaennip-jeon-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고추전",
+    "category": "안주",
+    "ingredients": [
+      "고추",
+      "다진고기",
+      "계란",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/gochu-jeon-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "동그랑땡",
+    "category": "안주",
+    "ingredients": [
+      "돼지고기",
+      "두부",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/donggeurangttaeng-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "콘치즈",
+    "category": "안주",
+    "ingredients": [
+      "옥수수",
+      "치즈",
+      "마요네즈"
+    ],
+    "image": "/static/images/recipes/corn-cheese-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란말이",
+    "category": "안주",
+    "ingredients": [
+      "계란",
+      "대파",
+      "당근"
+    ],
+    "image": "/static/images/recipes/gyeran-mari-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈계란말이",
+    "category": "안주",
+    "ingredients": [
+      "계란",
+      "치즈",
+      "대파"
+    ],
+    "image": "/static/images/recipes/cheese-gyeran-mari-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소시지야채볶음",
+    "category": "안주",
+    "ingredients": [
+      "소시지",
+      "양파",
+      "피망",
+      "케첩"
+    ],
+    "image": "/static/images/recipes/sausage-vegetable-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버터구이 감자",
+    "category": "안주",
+    "ingredients": [
+      "감자",
+      "버터",
+      "소금",
+      "후추"
+    ],
+    "image": "/static/images/recipes/butter-potato.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "매운 떡볶이",
+    "category": "안주",
+    "ingredients": [
+      "떡",
+      "고추장",
+      "어묵",
+      "대파"
+    ],
+    "image": "/static/images/recipes/spicy-tteokbokki-anju.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "팬케이크",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "계란",
+      "우유",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/pancake.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바나나 팬케이크",
+    "category": "디저트",
+    "ingredients": [
+      "바나나",
+      "밀가루",
+      "계란",
+      "우유"
+    ],
+    "image": "/static/images/recipes/banana-pancake.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "딸기 팬케이크",
+    "category": "디저트",
+    "ingredients": [
+      "딸기",
+      "밀가루",
+      "계란",
+      "우유"
+    ],
+    "image": "/static/images/recipes/strawberry-pancake.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "프렌치토스트",
+    "category": "디저트",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "우유",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/french-toast-dessert.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "시나몬 토스트",
+    "category": "디저트",
+    "ingredients": [
+      "식빵",
+      "버터",
+      "설탕",
+      "계피"
+    ],
+    "image": "/static/images/recipes/cinnamon-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "허니브레드",
+    "category": "디저트",
+    "ingredients": [
+      "식빵",
+      "버터",
+      "꿀",
+      "생크림"
+    ],
+    "image": "/static/images/recipes/honey-bread.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "딸기 생크림 케이크",
+    "category": "디저트",
+    "ingredients": [
+      "딸기",
+      "생크림",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/strawberry-cream-cake.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "초코 케이크",
+    "category": "디저트",
+    "ingredients": [
+      "초콜릿",
+      "밀가루",
+      "계란",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/chocolate-cake.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈케이크",
+    "category": "디저트",
+    "ingredients": [
+      "크림치즈",
+      "계란",
+      "설탕",
+      "버터"
+    ],
+    "image": "/static/images/recipes/cheesecake.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "레몬 치즈케이크",
+    "category": "디저트",
+    "ingredients": [
+      "크림치즈",
+      "레몬",
+      "계란",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/lemon-cheesecake.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "티라미수",
+    "category": "디저트",
+    "ingredients": [
+      "마스카포네치즈",
+      "커피",
+      "계란",
+      "코코아가루"
+    ],
+    "image": "/static/images/recipes/tiramisu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "초코 브라우니",
+    "category": "디저트",
+    "ingredients": [
+      "초콜릿",
+      "버터",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/chocolate-brownie.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "호두 브라우니",
+    "category": "디저트",
+    "ingredients": [
+      "초콜릿",
+      "호두",
+      "밀가루",
+      "계란"
+    ],
+    "image": "/static/images/recipes/walnut-brownie.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "초코칩 쿠키",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "버터",
+      "설탕",
+      "초콜릿"
+    ],
+    "image": "/static/images/recipes/chocolate-chip-cookie.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버터 쿠키",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "버터",
+      "설탕",
+      "계란"
+    ],
+    "image": "/static/images/recipes/butter-cookie.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오트밀 쿠키",
+    "category": "디저트",
+    "ingredients": [
+      "오트밀",
+      "밀가루",
+      "버터",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/oatmeal-cookie.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "땅콩버터 쿠키",
+    "category": "디저트",
+    "ingredients": [
+      "땅콩버터",
+      "밀가루",
+      "계란",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/peanut-butter-cookie.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "마들렌",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "계란",
+      "버터",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/madeleine.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "휘낭시에",
+    "category": "디저트",
+    "ingredients": [
+      "아몬드가루",
+      "버터",
+      "계란",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/financier.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "머핀",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "계란",
+      "우유",
+      "버터"
+    ],
+    "image": "/static/images/recipes/muffin.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "초코 머핀",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "초콜릿",
+      "계란",
+      "우유"
+    ],
+    "image": "/static/images/recipes/chocolate-muffin.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바나나 머핀",
+    "category": "디저트",
+    "ingredients": [
+      "바나나",
+      "밀가루",
+      "계란",
+      "우유"
+    ],
+    "image": "/static/images/recipes/banana-muffin.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "카스텔라",
+    "category": "디저트",
+    "ingredients": [
+      "계란",
+      "밀가루",
+      "설탕",
+      "꿀"
+    ],
+    "image": "/static/images/recipes/castella.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란빵",
+    "category": "디저트",
+    "ingredients": [
+      "계란",
+      "밀가루",
+      "우유",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/gyeran-bbang-dessert.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소보로빵",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "버터",
+      "설탕",
+      "계란"
+    ],
+    "image": "/static/images/recipes/soboro-bread.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "팥빵",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "팥앙금",
+      "설탕",
+      "버터"
+    ],
+    "image": "/static/images/recipes/red-bean-bread.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "크림빵",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "생크림",
+      "계란",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/cream-bread.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "도넛",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "계란",
+      "우유",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/donut.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "초코 도넛",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "초콜릿",
+      "계란",
+      "우유"
+    ],
+    "image": "/static/images/recipes/chocolate-donut.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "츄러스",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "버터",
+      "설탕",
+      "계피"
+    ],
+    "image": "/static/images/recipes/churros.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "호떡",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "설탕",
+      "땅콩",
+      "계피"
+    ],
+    "image": "/static/images/recipes/hotteok-dessert.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "붕어빵",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "팥앙금",
+      "설탕",
+      "우유"
+    ],
+    "image": "/static/images/recipes/bungeoppang.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "약과",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "꿀",
+      "참기름",
+      "생강"
+    ],
+    "image": "/static/images/recipes/yakgwa.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "인절미",
+    "category": "디저트",
+    "ingredients": [
+      "찹쌀",
+      "콩가루",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/injeolmi.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "찹쌀떡",
+    "category": "디저트",
+    "ingredients": [
+      "찹쌀가루",
+      "팥앙금",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/chapssaltteok.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "경단",
+    "category": "디저트",
+    "ingredients": [
+      "찹쌀가루",
+      "콩가루",
+      "팥앙금",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/gyeongdan.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "팥빙수",
+    "category": "디저트",
+    "ingredients": [
+      "팥",
+      "얼음",
+      "연유",
+      "떡"
+    ],
+    "image": "/static/images/recipes/patbingsu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "망고빙수",
+    "category": "디저트",
+    "ingredients": [
+      "망고",
+      "얼음",
+      "연유",
+      "우유"
+    ],
+    "image": "/static/images/recipes/mango-bingsu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "딸기빙수",
+    "category": "디저트",
+    "ingredients": [
+      "딸기",
+      "얼음",
+      "연유",
+      "우유"
+    ],
+    "image": "/static/images/recipes/strawberry-bingsu.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "요거트볼",
+    "category": "디저트",
+    "ingredients": [
+      "요거트",
+      "바나나",
+      "딸기",
+      "그래놀라"
+    ],
+    "image": "/static/images/recipes/yogurt-bowl.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "그릭요거트 과일볼",
+    "category": "디저트",
+    "ingredients": [
+      "그릭요거트",
+      "딸기",
+      "바나나",
+      "블루베리"
+    ],
+    "image": "/static/images/recipes/greek-yogurt-fruit.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "과일샐러드",
+    "category": "디저트",
+    "ingredients": [
+      "사과",
+      "바나나",
+      "딸기",
+      "오렌지"
+    ],
+    "image": "/static/images/recipes/fruit-salad-dessert.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "딸기우유",
+    "category": "디저트",
+    "ingredients": [
+      "딸기",
+      "우유",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/strawberry-milk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바나나우유",
+    "category": "디저트",
+    "ingredients": [
+      "바나나",
+      "우유",
+      "꿀"
+    ],
+    "image": "/static/images/recipes/banana-milk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "딸기요거트",
+    "category": "디저트",
+    "ingredients": [
+      "딸기",
+      "요거트",
+      "꿀"
+    ],
+    "image": "/static/images/recipes/strawberry-yogurt.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바나나 아이스크림",
+    "category": "디저트",
+    "ingredients": [
+      "바나나",
+      "우유",
+      "생크림"
+    ],
+    "image": "/static/images/recipes/banana-ice-cream.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "딸기 아이스크림",
+    "category": "디저트",
+    "ingredients": [
+      "딸기",
+      "생크림",
+      "우유",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/strawberry-ice-cream.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "초코 아이스크림",
+    "category": "디저트",
+    "ingredients": [
+      "초콜릿",
+      "우유",
+      "생크림",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/chocolate-ice-cream.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "푸딩",
+    "category": "디저트",
+    "ingredients": [
+      "계란",
+      "우유",
+      "설탕",
+      "바닐라"
+    ],
+    "image": "/static/images/recipes/pudding.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "커스터드 푸딩",
+    "category": "디저트",
+    "ingredients": [
+      "계란",
+      "우유",
+      "설탕",
+      "바닐라"
+    ],
+    "image": "/static/images/recipes/custard-pudding.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "초코 푸딩",
+    "category": "디저트",
+    "ingredients": [
+      "초콜릿",
+      "우유",
+      "계란",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/chocolate-pudding.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "초코 무스",
+    "category": "디저트",
+    "ingredients": [
+      "초콜릿",
+      "생크림",
+      "계란",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/chocolate-mousse.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "딸기 무스",
+    "category": "디저트",
+    "ingredients": [
+      "딸기",
+      "생크림",
+      "설탕",
+      "젤라틴"
+    ],
+    "image": "/static/images/recipes/strawberry-mousse.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "크렘브륄레",
+    "category": "디저트",
+    "ingredients": [
+      "계란",
+      "생크림",
+      "설탕",
+      "바닐라"
+    ],
+    "image": "/static/images/recipes/creme-brulee.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "에그타르트",
+    "category": "디저트",
+    "ingredients": [
+      "계란",
+      "우유",
+      "생크림",
+      "밀가루"
+    ],
+    "image": "/static/images/recipes/egg-tart.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "애플파이",
+    "category": "디저트",
+    "ingredients": [
+      "사과",
+      "밀가루",
+      "버터",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/apple-pie.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "블루베리 파이",
+    "category": "디저트",
+    "ingredients": [
+      "블루베리",
+      "밀가루",
+      "버터",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/blueberry-pie.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바나나 브레드",
+    "category": "디저트",
+    "ingredients": [
+      "바나나",
+      "밀가루",
+      "계란",
+      "버터"
+    ],
+    "image": "/static/images/recipes/banana-bread.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "시나몬롤",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "버터",
+      "설탕",
+      "계피"
+    ],
+    "image": "/static/images/recipes/cinnamon-roll.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "크로플",
+    "category": "디저트",
+    "ingredients": [
+      "크루아상 생지",
+      "버터",
+      "꿀",
+      "아이스크림"
+    ],
+    "image": "/static/images/recipes/croffle.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "와플",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "계란",
+      "우유",
+      "버터"
+    ],
+    "image": "/static/images/recipes/waffle.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "초코 와플",
+    "category": "디저트",
+    "ingredients": [
+      "밀가루",
+      "초콜릿",
+      "계란",
+      "우유"
+    ],
+    "image": "/static/images/recipes/chocolate-waffle.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란후라이",
+    "category": "아침",
+    "ingredients": [
+      "계란",
+      "소금",
+      "식용유"
+    ],
+    "image": "/static/images/recipes/fried-egg-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "스크램블 에그",
+    "category": "아침",
+    "ingredients": [
+      "계란",
+      "우유",
+      "버터",
+      "소금"
+    ],
+    "image": "/static/images/recipes/scrambled-egg-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "삶은 계란",
+    "category": "아침",
+    "ingredients": [
+      "계란",
+      "소금"
+    ],
+    "image": "/static/images/recipes/boiled-egg-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "반숙 계란",
+    "category": "아침",
+    "ingredients": [
+      "계란",
+      "소금"
+    ],
+    "image": "/static/images/recipes/soft-boiled-egg.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란찜",
+    "category": "아침",
+    "ingredients": [
+      "계란",
+      "대파",
+      "소금",
+      "물"
+    ],
+    "image": "/static/images/recipes/gyeran-jjim-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란말이",
+    "category": "아침",
+    "ingredients": [
+      "계란",
+      "대파",
+      "당근",
+      "소금"
+    ],
+    "image": "/static/images/recipes/gyeran-mari-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈계란말이",
+    "category": "아침",
+    "ingredients": [
+      "계란",
+      "치즈",
+      "대파"
+    ],
+    "image": "/static/images/recipes/cheese-gyeran-mari-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란토스트",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "우유",
+      "버터"
+    ],
+    "image": "/static/images/recipes/egg-toast-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "햄치즈토스트",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "햄",
+      "치즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/ham-cheese-toast-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치즈토스트",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "치즈",
+      "버터"
+    ],
+    "image": "/static/images/recipes/cheese-toast-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버터토스트",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "버터",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/butter-toast-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "아보카도 토스트",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "아보카도",
+      "계란",
+      "소금"
+    ],
+    "image": "/static/images/recipes/avocado-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "프렌치토스트",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "우유",
+      "설탕"
+    ],
+    "image": "/static/images/recipes/french-toast-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "에그마요 토스트",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "마요네즈",
+      "소금"
+    ],
+    "image": "/static/images/recipes/egg-mayo-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치마요 토스트",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "참치",
+      "마요네즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/tuna-mayo-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "감자토스트",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "감자",
+      "계란",
+      "치즈"
+    ],
+    "image": "/static/images/recipes/potato-toast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "길거리토스트",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "양배추",
+      "햄"
+    ],
+    "image": "/static/images/recipes/street-toast-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란샌드위치",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "계란",
+      "마요네즈",
+      "양상추"
+    ],
+    "image": "/static/images/recipes/egg-sandwich-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "햄치즈샌드위치",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "햄",
+      "치즈",
+      "양상추"
+    ],
+    "image": "/static/images/recipes/ham-cheese-sandwich-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "치킨샌드위치",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "닭가슴살",
+      "양상추",
+      "토마토"
+    ],
+    "image": "/static/images/recipes/chicken-sandwich-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치샌드위치",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "참치",
+      "마요네즈",
+      "양상추"
+    ],
+    "image": "/static/images/recipes/tuna-sandwich-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "아보카도 샌드위치",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "아보카도",
+      "계란",
+      "토마토"
+    ],
+    "image": "/static/images/recipes/avocado-sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭가슴살 샌드위치",
+    "category": "아침",
+    "ingredients": [
+      "식빵",
+      "닭가슴살",
+      "토마토",
+      "오이"
+    ],
+    "image": "/static/images/recipes/chicken-breast-sandwich.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "요거트 과일볼",
+    "category": "아침",
+    "ingredients": [
+      "요거트",
+      "바나나",
+      "딸기",
+      "그래놀라"
+    ],
+    "image": "/static/images/recipes/yogurt-fruit-bowl-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "그릭요거트볼",
+    "category": "아침",
+    "ingredients": [
+      "그릭요거트",
+      "블루베리",
+      "바나나",
+      "견과류"
+    ],
+    "image": "/static/images/recipes/greek-yogurt-bowl.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "과일요거트",
+    "category": "아침",
+    "ingredients": [
+      "요거트",
+      "사과",
+      "바나나",
+      "딸기"
+    ],
+    "image": "/static/images/recipes/fruit-yogurt-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "오트밀",
+    "category": "아침",
+    "ingredients": [
+      "오트밀",
+      "우유",
+      "바나나",
+      "꿀"
+    ],
+    "image": "/static/images/recipes/oatmeal-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바나나 오트밀",
+    "category": "아침",
+    "ingredients": [
+      "오트밀",
+      "바나나",
+      "우유",
+      "꿀"
+    ],
+    "image": "/static/images/recipes/banana-oatmeal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "딸기 오트밀",
+    "category": "아침",
+    "ingredients": [
+      "오트밀",
+      "딸기",
+      "우유",
+      "꿀"
+    ],
+    "image": "/static/images/recipes/strawberry-oatmeal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "초코 오트밀",
+    "category": "아침",
+    "ingredients": [
+      "오트밀",
+      "우유",
+      "코코아가루",
+      "바나나"
+    ],
+    "image": "/static/images/recipes/chocolate-oatmeal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "그래놀라 요거트",
+    "category": "아침",
+    "ingredients": [
+      "그래놀라",
+      "요거트",
+      "바나나",
+      "꿀"
+    ],
+    "image": "/static/images/recipes/granola-yogurt.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "시리얼 우유",
+    "category": "아침",
+    "ingredients": [
+      "시리얼",
+      "우유"
+    ],
+    "image": "/static/images/recipes/cereal-milk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "과일 시리얼",
+    "category": "아침",
+    "ingredients": [
+      "시리얼",
+      "우유",
+      "바나나",
+      "딸기"
+    ],
+    "image": "/static/images/recipes/fruit-cereal.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "콘플레이크",
+    "category": "아침",
+    "ingredients": [
+      "콘플레이크",
+      "우유",
+      "바나나"
+    ],
+    "image": "/static/images/recipes/cornflakes-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "에그샐러드",
+    "category": "아침",
+    "ingredients": [
+      "계란",
+      "마요네즈",
+      "양상추",
+      "오이"
+    ],
+    "image": "/static/images/recipes/egg-salad-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭가슴살 샐러드",
+    "category": "아침",
+    "ingredients": [
+      "닭가슴살",
+      "양상추",
+      "토마토",
+      "오이"
+    ],
+    "image": "/static/images/recipes/chicken-salad-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "토마토 계란볶음",
+    "category": "아침",
+    "ingredients": [
+      "토마토",
+      "계란",
+      "대파",
+      "소금"
+    ],
+    "image": "/static/images/recipes/tomato-egg-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "버섯 계란볶음",
+    "category": "아침",
+    "ingredients": [
+      "버섯",
+      "계란",
+      "대파",
+      "소금"
+    ],
+    "image": "/static/images/recipes/mushroom-egg-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "햄 계란볶음",
+    "category": "아침",
+    "ingredients": [
+      "햄",
+      "계란",
+      "대파",
+      "후추"
+    ],
+    "image": "/static/images/recipes/ham-egg-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치 계란볶음",
+    "category": "아침",
+    "ingredients": [
+      "참치",
+      "계란",
+      "대파",
+      "소금"
+    ],
+    "image": "/static/images/recipes/tuna-egg-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "간장계란밥",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "계란",
+      "간장",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/soy-egg-rice-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치마요덮밥",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "참치",
+      "마요네즈",
+      "계란"
+    ],
+    "image": "/static/images/recipes/tuna-mayo-rice-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란볶음밥",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "계란",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/egg-fried-rice-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "햄볶음밥",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "햄",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/ham-fried-rice-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치볶음밥",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "참치",
+      "대파",
+      "간장"
+    ],
+    "image": "/static/images/recipes/tuna-fried-rice-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김치볶음밥",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "김치",
+      "계란",
+      "대파"
+    ],
+    "image": "/static/images/recipes/kimchi-fried-rice-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기죽",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "소고기",
+      "당근",
+      "대파"
+    ],
+    "image": "/static/images/recipes/beef-porridge-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "닭죽",
+    "category": "아침",
+    "ingredients": [
+      "닭가슴살",
+      "밥",
+      "당근",
+      "대파"
+    ],
+    "image": "/static/images/recipes/chicken-porridge-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치죽",
+    "category": "아침",
+    "ingredients": [
+      "참치",
+      "밥",
+      "당근",
+      "양파"
+    ],
+    "image": "/static/images/recipes/tuna-porridge-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란죽",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "계란",
+      "대파",
+      "참기름"
+    ],
+    "image": "/static/images/recipes/egg-porridge-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "야채죽",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "당근",
+      "양파",
+      "애호박"
+    ],
+    "image": "/static/images/recipes/vegetable-porridge-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "전복죽",
+    "category": "아침",
+    "ingredients": [
+      "전복",
+      "쌀",
+      "참기름",
+      "소금"
+    ],
+    "image": "/static/images/recipes/abalone-porridge-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "소고기미역국",
+    "category": "아침",
+    "ingredients": [
+      "소고기",
+      "미역",
+      "국간장",
+      "마늘"
+    ],
+    "image": "/static/images/recipes/beef-seaweed-soup-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "계란국",
+    "category": "아침",
+    "ingredients": [
+      "계란",
+      "대파",
+      "국간장",
+      "물"
+    ],
+    "image": "/static/images/recipes/egg-soup-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "콩나물국",
+    "category": "아침",
+    "ingredients": [
+      "콩나물",
+      "대파",
+      "마늘",
+      "소금"
+    ],
+    "image": "/static/images/recipes/bean-sprout-soup-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "북엇국",
+    "category": "아침",
+    "ingredients": [
+      "북어",
+      "계란",
+      "대파",
+      "무"
+    ],
+    "image": "/static/images/recipes/bugeo-guk-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "두부계란국",
+    "category": "아침",
+    "ingredients": [
+      "두부",
+      "계란",
+      "대파",
+      "국간장"
+    ],
+    "image": "/static/images/recipes/tofu-egg-soup-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "김밥",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "김",
+      "계란",
+      "당근"
+    ],
+    "image": "/static/images/recipes/gimbap-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "참치김밥",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "김",
+      "참치",
+      "계란"
+    ],
+    "image": "/static/images/recipes/tuna-gimbap-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "주먹밥",
+    "category": "아침",
+    "ingredients": [
+      "밥",
+      "김",
+      "참기름",
+      "소금"
+    ],
+    "image": "/static/images/recipes/rice-ball-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "고구마 우유",
+    "category": "아침",
+    "ingredients": [
+      "고구마",
+      "우유"
+    ],
+    "image": "/static/images/recipes/sweet-potato-milk.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "바나나 우유",
+    "category": "아침",
+    "ingredients": [
+      "바나나",
+      "우유",
+      "꿀"
+    ],
+    "image": "/static/images/recipes/banana-milk-breakfast.jpg",
+    "youtube_link": ""
+  },
+  {
+    "name": "아침 과일 플레이트",
+    "category": "아침",
+    "ingredients": [
+      "사과",
+      "바나나",
+      "오렌지",
+      "딸기"
+    ],
+    "image": "/static/images/recipes/breakfast-fruit-plate.jpg",
+    "youtube_link": ""
+  }
+]
